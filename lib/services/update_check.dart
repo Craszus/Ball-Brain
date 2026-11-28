@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/foundation.dart' show kDebugMode;
+import 'package:flutter/foundation.dart' show kDebugMode, kIsWeb;
 import 'package:package_info_plus/package_info_plus.dart';
 
 /// Hvor «siste bygg» ligger. `python tools/release.py` bygger en ny APK og oppdaterer denne
@@ -42,7 +42,8 @@ AppUpdate? parseLatestRelease(Map<String, dynamic> json, int installedBuild) {
 /// Spør GitHub om det finnes en nyere versjon. Gir null ved ingen oppdatering, ingen nett eller
 /// feil, og alltid null utenfor Android (der APK-en ikke kan installeres) og i feilsøkingsmodus.
 Future<AppUpdate?> checkForUpdate({bool force = false}) async {
-  if (!force && (kDebugMode || !Platform.isAndroid)) return null;
+  // nettversjonen oppdaterer seg selv
+  if (kIsWeb || (!force && (kDebugMode || !Platform.isAndroid))) return null;
   final client = HttpClient()..connectionTimeout = const Duration(seconds: 6);
   try {
     final installed = int.tryParse((await PackageInfo.fromPlatform()).buildNumber) ?? 0;

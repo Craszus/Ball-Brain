@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/material.dart' as m show Text;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -57,7 +58,7 @@ class SettingsScreen extends ConsumerWidget {
             ),
           ]),
           _group('Varsler og kamper', [
-            const _PushSwitch(),
+            if (!kIsWeb) const _PushSwitch(), // ingen pushvarsler i nettversjonen
             SwitchListTile(
               secondary: const Icon(Icons.sports_mma),
               title: const Text('Ta imot 1v1-utfordringer'),
@@ -90,7 +91,7 @@ class SettingsScreen extends ConsumerWidget {
               onTap: () => Navigator.of(context)
                   .push(MaterialPageRoute(builder: (_) => const ShareScreen())),
             ),
-            FutureBuilder<String?>(
+            if (!kIsWeb) FutureBuilder<String?>(
               future: installedVersionLabel(),
               builder: (context, snap) => ListTile(
                 leading: const Icon(Icons.system_update),

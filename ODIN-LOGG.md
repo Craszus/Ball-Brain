@@ -426,3 +426,13 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Strøm: nettsjekkene på tidtaker (1v1, klubb, quizkveld, forsiden) hoppes over når appen ligger i bakgrunnen, og pulseringen på «Kamper» stopper etter fem pulser. 125 tester grønne. Ikke installert eller gitt ut. Målt før endringen: ca. 0,5 % av én kjerne på forsiden i ro, nær null i bakgrunnen.
 - Strømendringene installert på telefonen. Ikke gitt ut.
 - Gitt ut som bygg 11 (2026-11-27): strømendringene. 125 tester grønne.
+- Sikkerhetskopi av signeringsmappen lagt på en annen disk i samme PC og kontrollert. Gjenstår: en kopi utenfor PC-en.
+- Sikkerhetskopi av signeringsmappen også lagt på ekstern USB-disk og kontrollert.
+- Fristene flyttet fire uker; notert som beslutning i PROJECT.md.
+
+## 2026-11-28
+- iPhone i testrunden, samme opplegg som Logica: nettversjon av appen (web/), råd i Safari om å lagre på Hjem-skjermen, «Del appen» med Android- og iPhone-faner, tools/release_web.py (legger ut på grenen gh-pages).
+- Nettversjonen har ikke pushvarsler eller oppdateringssjekk. 125 tester grønne. Prøvd lokalt uten databasekobling: avatarvalg, forside, Fotballskolen med tegneserie og geografikartet.
+- Ikke publisert. Ikke prøvd: pålogging, rangering og 1v1 i nettleser, og ingen ekte iPhone.
+- Neste: publisere etter ja, slå på GitHub Pages og prøve på en iPhone.
+- Publisert 2026-11-28: nettversjonen på https://craszus.github.io/Ball-Brain/ (GitHub Pages, grenen gh-pages) og APK bygg 12 med iPhone-fanen i «Del appen».

@@ -19,6 +19,12 @@ void main() {
     expect(find.text('https://example.com/ball-brain'), findsOneWidget);
     expect(find.text('Kopier lenke'), findsOneWidget);
     expect(tester.takeException(), isNull);
+    // iPhone har egen lenke til nettversjonen
+    await tester.tap(find.text('iPhone'));
+    await tester.pumpAndSettle();
+    expect(find.text(iphoneShareUrl), findsOneWidget);
+    expect(find.byType(QrImageView), findsOneWidget);
+    expect(tester.takeException(), isNull);
   });
 
   test('standardlenken peker til siste utgave på GitHub', () {

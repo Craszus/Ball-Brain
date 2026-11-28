@@ -85,7 +85,7 @@ class PrivacyScreen extends StatelessWidget {
           _Section('Kartet og bilder',
               'Kartet vises fra data som ligger i appen og krever ingen posisjon fra deg. Bilder av spillere og stadioner kommer fra Wikimedia Commons med fri lisens (se Bildekreditering).'),
           _Section('Deling med tredjeparter',
-              'Vi selger ikke data og viser ikke personrettet reklame. Databasen drives av Supabase og varslene av Google (Firebase). Når appen ser etter en ny versjon, kontaktes GitHub, som da ser IP-adressen din slik et vanlig nettsted gjør. Feilrapportering og ytelsesmåling (planlagt via Firebase Crashlytics) vil samle tekniske data, ikke profilen din.'),
+              'Vi selger ikke data og viser ikke personrettet reklame. Databasen drives av Supabase og varslene av Google (Firebase). Når appen ser etter en ny versjon, kontaktes GitHub, som da ser IP-adressen din slik et vanlig nettsted gjør. Det samme gjelder nettversjonen (iPhone), som ligger hos GitHub. Feilrapportering og ytelsesmåling (planlagt via Firebase Crashlytics) vil samle tekniske data, ikke profilen din.'),
           _Section('Dine rettigheter',
               'Du kan når som helst se, rette og slette dataene dine. «Slett all min data» i Innstillinger fjerner alt fra telefonen, og sletter profilen, poengene, kampene og klubbmedlemskapene dine fra serveren. Den anonyme innloggings-ID-en, uten navn eller e-post, kan bli liggende. Du har rett til å klage til Datatilsynet.'),
           _Section('Lagring og sletting',

@@ -5,6 +5,7 @@ import 'dart:io';
 
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -33,7 +34,7 @@ class Push {
   static Future<bool> _init() async {
     if (_ready) return true;
     try {
-      if (!Platform.isAndroid) return false;
+      if (kIsWeb || !Platform.isAndroid) return false;
       await Firebase.initializeApp();
       _ready = true;
     } catch (_) {}

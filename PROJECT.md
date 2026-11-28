@@ -180,3 +180,5 @@ Skriv beslutninger som punkter her (`- Valgte X fordi Y`). Odin henter dem inn s
 - Fotballskolen (2026-11-27): åpnes med et rundt symbol øverst på forsiden, ved siden av pokalen, ikke med en knapp i lista.
 - Tegneserier (2026-11-27): lages lokalt med Krea 2 i ComfyUI, uten tekst i bildene; appen legger på tekst. Likhet med virkelige spillere må vurderes juridisk før butikklansering.
 - 2026-11-27: Tegneseriene i «Store øyeblikk» skal være med i neste utgave. Rettighetene rundt navn og likhet er ikke juridisk avklart.
+- Fristene flyttet fire uker (2026-11-27, erstatter datoene fra 2026-11-26): personvern/monetisering (#252) 26. februar, betatest (#251) 26. mars, lansering (#253) og MVP-mål 28. april 2027. Frister og mål må endres i Odin.
+- 2026-11-28: iPhone i testrunden dekkes med nettversjonen (Safari, lagt på Hjem-skjermen), som i Logica. Ekte iOS-app tas senere. Pushvarsler virker ikke i nettversjonen.

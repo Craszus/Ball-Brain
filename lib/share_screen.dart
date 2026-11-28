@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/services.dart';
 import 'package:qr_flutter/qr_flutter.dart';
@@ -12,20 +13,46 @@ import 'ui/theme.dart';
 const appShareUrl = String.fromEnvironment('APP_SHARE_URL',
     defaultValue: 'https://github.com/Craszus/Ball-Brain/releases/latest');
 
+/// Nettversjonen, som brukes på iPhone (legges på Hjem-skjermen).
+const iphoneShareUrl = String.fromEnvironment('IPHONE_SHARE_URL',
+    defaultValue: 'https://craszus.github.io/Ball-Brain/');
+
 /// «Del appen»: en QR-kode vennene kan skanne, og en lenke som kan kopieres.
-class ShareScreen extends StatelessWidget {
-  const ShareScreen({super.key, this.url = appShareUrl});
+class ShareScreen extends StatefulWidget {
+  const ShareScreen({super.key, this.url = appShareUrl, this.iphoneUrl = iphoneShareUrl});
 
   final String url;
+  final String iphoneUrl;
+
+  @override
+  State<ShareScreen> createState() => _ShareScreenState();
+}
+
+class _ShareScreenState extends State<ShareScreen> {
+  // nettversjonen brukes mest på iPhone, så den starter der
+  bool _iphone = kIsWeb;
 
   @override
   Widget build(BuildContext context) {
+    final url = _iphone ? widget.iphoneUrl : widget.url;
     return PitchScaffold(
       title: 'Del appen',
       body: ListView(
         padding: const EdgeInsets.all(24),
         children: [
-          const Text('La en venn skanne koden for å laste ned Ball Brain.',
+          SegmentedButton<bool>(
+            segments: const [
+              ButtonSegment(value: false, icon: Icon(Icons.android), label: Text('Android')),
+              ButtonSegment(value: true, icon: Icon(Icons.phone_iphone), label: Text('iPhone')),
+            ],
+            selected: {_iphone},
+            onSelectionChanged: (v) => setState(() => _iphone = v.first),
+          ),
+          const SizedBox(height: 18),
+          Text(
+              _iphone
+                  ? 'Skann med kameraet på iPhone, trykk Del og velg «Legg til på Hjem-skjerm».'
+                  : 'La en venn skanne koden for å laste ned Ball Brain.',
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, height: 1.3)),
           const SizedBox(height: 22),
