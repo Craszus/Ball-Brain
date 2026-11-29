@@ -252,6 +252,25 @@ final trophies = <Trophy>[
       TrophyGroup.practice, (s) => s.count('packsPlayed') >= 4),
 ];
 
+/// Nye pokaler som ikke er feiret ennå. Vises ett kort om gangen (lib/ui/trophy_celebration.dart).
+class TrophyQueue extends Notifier<List<Trophy>> {
+  @override
+  List<Trophy> build() => const [];
+
+  void add(List<Trophy> next) {
+    if (next.isNotEmpty) state = [...state, ...next];
+  }
+
+  /// Henter alle og tømmer køen, så ingen pokal vises to ganger.
+  List<Trophy> take() {
+    final all = state;
+    if (all.isNotEmpty) state = const [];
+    return all;
+  }
+}
+
+final trophyQueueProvider = NotifierProvider<TrophyQueue, List<Trophy>>(TrophyQueue.new);
+
 class StatsController extends Notifier<Stats> {
   @override
   Stats build() {
@@ -271,11 +290,12 @@ class StatsController extends Notifier<Stats> {
   Set<String> _earned() => {for (final t in trophies) if (t.earned(state)) t.id};
 
   void _addUnlocked(Set<String> before) {
-    lastUnlocked = [
-      ...lastUnlocked,
+    final next = [
       for (final t in trophies)
         if (t.earned(state) && !before.contains(t.id)) t,
     ];
+    lastUnlocked = [...lastUnlocked, ...next];
+    ref.read(trophyQueueProvider.notifier).add(next);
   }
 
   /// Starter en ny runde uten XP (øving), så gamle pokaler ikke vises igjen.
@@ -376,6 +396,7 @@ class StatsController extends Notifier<Stats> {
   /// Nullstiller all fremgang på enheten (brukes fra innstillinger).
   Future<void> reset() async {
     state = const Stats();
+    ref.read(trophyQueueProvider.notifier).take();
     try {
       final p = await SharedPreferences.getInstance();
       for (final k in _keys) {
@@ -409,7 +430,9 @@ class StatsController extends Notifier<Stats> {
   }
 
   Future<void> addBonus(int points) async {
+    final before = _earned();
     state = state.withBonus(points);
+    _addUnlocked(before);
     try {
       final p = await SharedPreferences.getInstance();
       await p.setInt('totalPoints', state.totalPoints);
@@ -418,7 +441,9 @@ class StatsController extends Notifier<Stats> {
 
   /// Registrerer et ferdig 1v1-oppgjør (brukes når 1v1 er på plass).
   Future<void> recordPvp({required bool won}) async {
+    final before = _earned();
     state = state.withPvp(won: won);
+    _addUnlocked(before);
     try {
       final p = await SharedPreferences.getInstance();
       await p.setInt('pvpGames', state.pvpGames);

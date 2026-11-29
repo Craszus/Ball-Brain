@@ -42,21 +42,21 @@ void main() {
 
   testWidgets('1v1-menyen vises, og uten nett gis en tydelig melding', (tester) async {
     SharedPreferences.setMockInitialValues({'profile.onboarded': true});
-    tester.view.physicalSize = const Size(400, 1000);
+    tester.view.physicalSize = const Size(400, 1400);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     await tester.pumpWidget(ProviderScope(
         child: MaterialApp(theme: buildTheme(), home: const DuelScreen())));
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text('Finn motstander'), findsOneWidget);
-    expect(find.text('Utfordre en venn'), findsOneWidget);
-    expect(find.text('Bli med med kode'), findsOneWidget);
+    expect(find.text('Tilfeldig motstander'), findsOneWidget);
+    expect(find.text('Spill mot en venn'), findsOneWidget);
+    expect(find.text('Jeg har en kode'), findsOneWidget);
 
-    await tester.tap(find.text('Finn motstander'));
+    await tester.tap(find.text('Tilfeldig motstander'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
     expect(find.text(duelError('offline')), findsOneWidget);
-    expect(find.text('Finn motstander'), findsOneWidget); // tilbake i menyen
+    expect(find.text('Tilfeldig motstander'), findsOneWidget); // tilbake i menyen
   });
 
   test('alle feilmeldinger er oversatt til svensk', () async {

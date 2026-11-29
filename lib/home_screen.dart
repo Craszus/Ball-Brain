@@ -24,6 +24,7 @@ import 'ui/icon_tile.dart';
 import 'ui/level_card.dart';
 import 'ui/pro_frame.dart';
 import 'ui/theme.dart';
+import 'ui/trophy_celebration.dart';
 import 'update_prompt.dart';
 import 'l10n/l10n.dart';
 
@@ -146,6 +147,11 @@ class HomeScreen extends ConsumerWidget {
       padding: EdgeInsets.fromLTRB(20, 2, 20, tallTablet ? 30 : 12),
       child: Column(
         children: [
+                if (alerts.total > 0)
+                  _ChallengeBanner(
+                      names: alerts.names,
+                      total: alerts.total,
+                      onTap: () => open(DuelScreen(initialTab: alerts.tab))),
                 _ModeCard(
                   icon: const Icon(Icons.assignment_turned_in_outlined),
                   title: 'Fotballquiz',
@@ -265,6 +271,7 @@ class HomeScreen extends ConsumerWidget {
 
     return UpdateGate(
       child: ChallengeGate(
+        child: TrophyWatcher(
         child: PitchScaffold(
           wide: sideBySide,
           body: sideBySide
@@ -288,9 +295,49 @@ class HomeScreen extends ConsumerWidget {
                   ],
                 ),
         ),
+        ),
       ),
     );
   }
+}
+
+/// Står over spillknappene så lenge noen venter på svar.
+class _ChallengeBanner extends StatelessWidget {
+  const _ChallengeBanner({required this.names, required this.total, required this.onTap});
+
+  final List<String> names;
+  final int total;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Card(
+        color: AppColors.gold,
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+            child: Row(children: [
+              const Icon(Icons.sports_mma, color: AppColors.ink),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  names.isEmpty
+                      ? 'Klubben din er utfordret'
+                      : names.length == 1 && total == 1
+                          ? '${names.first} utfordrer deg'
+                          : '$total utfordringer venter',
+                  style: const TextStyle(
+                      color: AppColors.ink, fontSize: 16, fontWeight: FontWeight.w900),
+                ),
+              ),
+              const Text('Svar',
+                  style: TextStyle(color: AppColors.ink, fontWeight: FontWeight.w900)),
+              const Icon(Icons.chevron_right, color: AppColors.ink),
+            ]),
+          ),
+        ),
+      );
 }
 
 class _GearButton extends StatelessWidget {

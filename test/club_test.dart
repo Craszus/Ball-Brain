@@ -7,6 +7,7 @@ import 'package:ball_brain/models/question.dart';
 import 'package:ball_brain/quiz/quiz_controller.dart';
 import 'package:ball_brain/ui/theme.dart';
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Map<String, dynamic> game({String status = 'accepted', int kickoffIn = -30000, String? winner}) {
@@ -67,10 +68,11 @@ void main() {
 
   testWidgets('kampskjermen viser potten, ledige plasser og «Spill nå»', (tester) async {
     phone(tester);
-    await tester.pumpWidget(MaterialApp(
+    await tester.pumpWidget(ProviderScope(
+        child: MaterialApp(
       theme: buildTheme(),
       home: ClubGameScreen(gameId: 'k1', load: () async => [ClubGame.fromJson(game())]),
-    ));
+    )));
     await tester.pump();
     expect(find.text('60'), findsOneWidget);
     expect(find.text('15'), findsWidgets);
@@ -139,7 +141,7 @@ void main() {
     ));
     await tester.pump();
     expect(find.text('Seier 1 · Uavgjort 0 · Tap 0'), findsOneWidget);
-    expect(find.text('Utfordringskode: ABC123'), findsOneWidget);
+    expect(find.text('Utfordringskode (gis til andre klubber): ABC123'), findsOneWidget);
     expect(find.text('Vinner: Gjengen'), findsOneWidget);
     expect(find.text('60 – 15'), findsOneWidget);
     expect(tester.widget<FilledButton>(find.byType(FilledButton)).onPressed, isNull);

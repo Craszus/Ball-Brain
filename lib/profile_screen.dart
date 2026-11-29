@@ -23,6 +23,7 @@ import 'ui/level_up.dart';
 import 'ui/pro_frame.dart';
 import 'ui/theme.dart';
 import 'ui/trophy_badge.dart';
+import 'ui/trophy_celebration.dart';
 import 'l10n/l10n.dart';
 
 /// «Profil»: avatar, navn og land (åpnes fra avataren på hovedmenyen).
@@ -336,6 +337,8 @@ class _ResultPanelState extends ConsumerState<ResultPanel> {
     _popup = Timer(const Duration(milliseconds: 900), () async {
       // ikke oppå en annen skjerm man har gått videre til
       if (!mounted || _offer <= 0 || ModalRoute.of(context)?.isCurrent == false) return;
+      // nye pokaler feires først; tilbudet kommer når de er lukket
+      if (ref.read(trophyQueueProvider).isNotEmpty) return;
       final yes = await askForAd(context, _offer);
       if (yes && mounted) await _watchAd();
     });
@@ -366,7 +369,13 @@ class _ResultPanelState extends ConsumerState<ResultPanel> {
   Widget build(BuildContext context) {
     final total = ref.watch(statsProvider).totalPoints;
     final unlocked = ref.read(statsProvider.notifier).lastUnlocked;
-    return Stack(
+    return TrophyWatcher(
+      // nivåfeiringen får gå ferdig først
+      enabled: !_celebrate,
+      onDone: () {
+        if (_offer > 0) _showOfferSoon();
+      },
+      child: Stack(
       children: [
         Center(
           child: SingleChildScrollView(
@@ -463,6 +472,7 @@ class _ResultPanelState extends ConsumerState<ResultPanel> {
             ),
           ),
       ],
+      ),
     );
   }
 }

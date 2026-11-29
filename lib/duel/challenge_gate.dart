@@ -103,7 +103,9 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
     if (!mounted) return;
 
     final incoming = [for (final i in items) if (i.needsMyAnswer) i];
-    ref.read(challengeAlertsProvider.notifier).setDuels(incoming.length);
+    ref
+        .read(challengeAlertsProvider.notifier)
+        .setIncoming([for (final i in incoming) i.opponent]);
     _checkClubs();
     final fresh = [for (final i in incoming) if (!_known.contains(i.id)) i];
     _known.addAll(incoming.map((i) => i.id));
@@ -123,7 +125,9 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
       }
       return;
     }
-    if (fresh.isNotEmpty) {
+    if (fresh.isNotEmpty && !_asking && ModalRoute.of(context)?.isCurrent == true) {
+      await _ask(fresh);
+    } else if (fresh.isNotEmpty) {
       _banner('${fresh.first.opponent} har utfordret deg til 1v1.');
     } else if (results.isNotEmpty && ModalRoute.of(context)?.isCurrent != false) {
       final r = results.first;
@@ -141,8 +145,12 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
     } catch (_) {}
   }
 
+  bool _asking = false;
+
   Future<void> _ask(List<DuelListItem> incoming) async {
+    _asking = true;
     final choice = await showChallengeDialog(context, [for (final i in incoming) i.opponent]);
+    _asking = false;
     if (!mounted) return;
     if (choice == 'play') {
       Navigator.of(context).push(MaterialPageRoute(builder: (_) => const DuelScreen()));

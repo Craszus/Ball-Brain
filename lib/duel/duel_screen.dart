@@ -8,15 +8,20 @@ import '../groups_view.dart' show GroupsView;
 import '../l10n/l10n.dart';
 import '../ui/answer_button.dart' show shortScreen;
 import '../party/quiz_night_screen.dart';
+import '../party/quiz_night_api.dart';
 import '../services/feedback.dart';
 import '../services/profile.dart';
 import '../ui/football.dart';
 import '../ui/gold_button.dart';
 import '../ui/icon_tile.dart';
 import '../ui/theme.dart';
-import '../ui/rules_card.dart';
+import '../ui/trophy_celebration.dart';
 import 'duel_api.dart';
 import 'duel_history.dart';
+import 'duel_menu.dart';
+import 'friends_api.dart';
+import 'player_sheet.dart';
+import 'challenge_alerts.dart';
 import 'duel_sync.dart';
 import '../services/visibility.dart';
 
@@ -41,7 +46,9 @@ String duelError(String key) => switch (key) {
 
 /// 1v1: to spillere får de samme ti spørsmålene. Serveren styrer tid, poeng og vinner.
 class DuelScreen extends ConsumerStatefulWidget {
-  const DuelScreen({super.key, this.initialTab = 0});
+  const DuelScreen({super.key, this.initialTab = 0, this.friendsApi = const FriendsApi()});
+
+  final FriendsApi friendsApi;
 
   /// 0 = 1v1, 1 = klubber, 2 = quizkveld.
   final int initialTab;
@@ -64,6 +71,8 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
   bool _answering = false;
   List<DuelListItem> _items = const [];
   Timer? _listTimer;
+  List<Friend>? _friends;
+  int _listTicks = 0;
 
   Timer? _ticker;
   Timer? _poll;
@@ -74,9 +83,12 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
   void initState() {
     super.initState();
     _loadList();
+    _loadFriends();
     // Utfordringer kan komme eller bli ferdige mens menyen er åpen
     _listTimer = Timer.periodic(const Duration(seconds: 6), (_) {
-      if (_phase == _Phase.menu && appVisible()) _loadList();
+      if (_phase != _Phase.menu || !appVisible()) return;
+      _loadList();
+      if (++_listTicks % 5 == 0) _loadFriends();
     });
   }
 
@@ -92,10 +104,33 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
       final items = await DuelApi.myDuels();
       if (!mounted) return;
       setState(() => _items = items);
+      ref.read(challengeAlertsProvider.notifier).setIncoming(
+          [for (final i in items) if (i.needsMyAnswer) i.opponent]);
       await recordFinished(ref, items);
     } on DuelError {
       // uten nett: ingen liste
     }
+  }
+
+  Future<void> _loadFriends() async {
+    final friends = await widget.friendsApi.list();
+    if (mounted) setState(() => _friends = friends);
+  }
+
+  Future<void> _player(String userId, String name) async {
+    await showPlayerSheet(context, userId: userId, name: name, friends: widget.friendsApi);
+    await _loadList();
+    await _loadFriends();
+  }
+
+  Future<void> _challengeFriend(Friend f) async {
+    try {
+      await DuelApi.createChallenge(f.id);
+      _snack('Utfordring sendt til ${f.name}.');
+    } on DuelError catch (e) {
+      _snack(duelError(e.key));
+    }
+    await _loadList();
   }
 
   Future<void> _playChallenge(DuelListItem item) async {
@@ -103,6 +138,20 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
   }
 
   Future<void> _removeChallenge(DuelListItem item, {bool decline = false}) async {
+    // krysset på en pågående kamp er lett å treffe ved et uhell
+    if (!decline && item.isActive) {
+      final yes = await showDialog<bool>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+          title: const Text('Avslutte utfordringen?'),
+          actions: [
+            TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Avbryt')),
+            TextButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Avslutt')),
+          ],
+        ),
+      );
+      if (yes != true) return;
+    }
     if (decline) {
       await DuelApi.decline(item.id);
     } else {
@@ -134,6 +183,7 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
     });
     if (errorKey != null) _snack(duelError(errorKey));
     _loadList();
+    _loadFriends();
   }
 
   void _snack(String text) {
@@ -157,13 +207,14 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
     final code = await showDialog<String>(
       context: context,
       builder: (ctx) => AlertDialog(
-        title: const Text('Bli med med kode'),
+        title: const Text('Jeg har en kode'),
         content: TextField(
           controller: ctrl,
           autofocus: true,
           maxLength: 5,
           textCapitalization: TextCapitalization.characters,
           decoration: InputDecoration(labelText: 'Kode'.tr),
+          onSubmitted: (v) => Navigator.pop(ctx, v.trim()),
         ),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Avbryt')),
@@ -173,7 +224,31 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
       ),
     );
     if (code == null || code.isEmpty || !mounted) return;
-    _begin(() => DuelApi.join(code));
+    setState(() => _phase = _Phase.joining);
+    try {
+      await _enter(await DuelApi.join(code));
+    } on DuelError catch (e) {
+      if (e.key == 'not_found') {
+        await _joinNight(code);
+      } else {
+        _toMenu(e.key);
+      }
+    }
+  }
+
+  /// Koden var ikke en duell: kanskje den hører til en quizkveld.
+  Future<void> _joinNight(String code) async {
+    const api = QuizNightApi();
+    try {
+      final night = await api.join(code);
+      if (!mounted) return;
+      _toMenu();
+      setState(() => _tab = 2);
+      await Navigator.of(context).push(MaterialPageRoute<void>(
+          builder: (_) => QuizNightScreen(initial: night, api: api)));
+    } on NightError {
+      _toMenu('not_found');
+    }
   }
 
   Future<void> _enter(DuelSummary d) async {
@@ -402,147 +477,85 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
       child: PitchScaffold(
         title: 'Kamper',
         actions: _phase == _Phase.play ? [ScoreChip(_myScore)] : null,
-        body: switch (_phase) {
-          _Phase.menu => _tabs(),
-          _Phase.joining => const Center(child: CircularProgressIndicator()),
-          _Phase.lobby => _lobby(),
-          _Phase.countdown => _countdownView(),
-          _Phase.play => _play(),
-          _Phase.waitOpp => _waiting(),
-          _Phase.done => _doneView(),
-        },
+        body: TrophyWatcher(
+          // aldri midt i en kamp
+          enabled: _phase == _Phase.menu || _phase == _Phase.done,
+          child: switch (_phase) {
+            _Phase.menu => _tabs(),
+            _Phase.joining => const Center(child: CircularProgressIndicator()),
+            _Phase.lobby => _lobby(),
+            _Phase.countdown => _countdownView(),
+            _Phase.play => _play(),
+            _Phase.waitOpp => _waiting(),
+            _Phase.done => _doneView(),
+          },
+        ),
       ),
     );
   }
 
-  Widget _tabs() => Column(children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
-          child: SegmentedButton<int>(
-            showSelectedIcon: false,
-            expandedInsets: EdgeInsets.zero,
-            segments: const [
-              ButtonSegment(value: 0, label: Text('1v1')),
-              ButtonSegment(value: 1, label: Text('Klubber')),
-              ButtonSegment(value: 2, label: Text('Quizkveld')),
-            ],
-            selected: {_tab},
-            onSelectionChanged: (v) => setState(() => _tab = v.first),
+  Widget _tabs() {
+    final alerts = ref.watch(challengeAlertsProvider);
+    final duel = 'Duell'.tr;
+    final clubs = 'Klubber'.tr;
+    return Column(children: [
+      Padding(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
+        child: SegmentedButton<int>(
+          showSelectedIcon: false,
+          expandedInsets: EdgeInsets.zero,
+          segments: [
+            ButtonSegment(
+                value: 0, label: Text(alerts.duels > 0 ? '$duel (${alerts.duels})' : duel)),
+            ButtonSegment(
+                value: 1, label: Text(alerts.clubs > 0 ? '$clubs (${alerts.clubs})' : clubs)),
+            const ButtonSegment(value: 2, label: Text('Quizkveld')),
+          ],
+          selected: {_tab},
+          onSelectionChanged: (v) => setState(() => _tab = v.first),
+        ),
+      ),
+      Expanded(
+          child: switch (_tab) {
+        0 => DuelMenu(
+            items: _items,
+            friends: _friends,
+            clubInvites: alerts.clubs,
+            onPlay: _playChallenge,
+            onDecline: (i) => _removeChallenge(i, decline: true),
+            onRemove: _removeChallenge,
+            onQuickMatch: () => _begin(DuelApi.find),
+            onInvite: () => _begin(DuelApi.createPrivate),
+            onCode: _askCode,
+            onPlayer: _player,
+            onChallengeFriend: _challengeFriend,
+            onHistory: _openHistory,
+            onClubs: () => setState(() => _tab = 1),
           ),
-        ),
-        Expanded(
-            child: switch (_tab) {
-          0 => _menu(),
-          1 => const GroupsView(),
-          _ => const QuizNightView(),
-        }),
-      ]);
-
-  Widget _menu() {
-    final rules = const [
-      '10 spørsmål, 15 sekunder per spørsmål. Begge får de samme spørsmålene.',
-      'Riktig svar gir 10 poeng, pluss opptil 5 for fart. Feil svar og tom tid gir 0.',
-      'Høyest poengsum vinner. Likt? Da vinner den som var raskest.',
-      'Du må være på nett.',
-    ];
-    return ListView(
-      padding: const EdgeInsets.all(20),
-      children: [
-        GoldButton(label: 'Finn motstander', onPressed: () => _begin(DuelApi.find)),
-        const SizedBox(height: 12),
-        OutlinedButton(
-          onPressed: () => _begin(DuelApi.createPrivate),
-          style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(52)),
-          child: const Text('Utfordre en venn'),
-        ),
-        const SizedBox(height: 12),
-        OutlinedButton(
-          onPressed: _askCode,
-          style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(52)),
-          child: const Text('Bli med med kode'),
-        ),
-        const SizedBox(height: 18),
-        ..._challengeSection(),
-        RulesCard(rules: rules),
-      ],
-    );
-  }
-
-  List<Widget> _challengeSection() {
-    if (_items.isEmpty) return const [];
-    // Her vises bare det som pågår; ferdige kamper oppsummeres i ett kort.
-    final open = _items.where((i) => !i.isFinished).take(8).toList();
-    return [
-      if (open.isNotEmpty) ...[
-        const Text('Utfordringer',
-            style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.gold)),
-        const SizedBox(height: 6),
-        for (final i in open) _challengeTile(i),
-      ],
-      LastOpponentCard(items: _items, onOpenHistory: _openHistory),
-      const SizedBox(height: 18),
-    ];
+        1 => const GroupsView(),
+        _ => const QuizNightView(),
+      }),
+    ]);
   }
 
   void _openHistory() {
     Navigator.of(context).push(MaterialPageRoute<void>(
-      builder: (_) =>
-          DuelHistoryScreen(items: _items, onRemove: _removeChallenge, reload: () => _items),
+      builder: (_) => DuelHistoryScreen(
+          items: _items, onRemove: _removeChallenge, reload: () => _items, onPlayer: _player),
     ));
-  }
-
-  Widget _challengeTile(DuelListItem i) {
-    final String title;
-    String? sub;
-    final actions = <Widget>[];
-    Widget btn(String label, VoidCallback onTap, {bool filled = false}) => filled
-        ? FilledButton(onPressed: onTap, child: Text(label))
-        : TextButton(onPressed: onTap, child: Text(label));
-
-    if (i.isDeclined) {
-      title = '${i.opponent} avslo utfordringen.';
-      actions.add(btn('Fjern', () => _removeChallenge(i)));
-    } else if (i.needsMyAnswer) {
-      title = '${i.opponent} utfordrer deg';
-      final left = i.timeLeft();
-      if (left != null) sub = 'Utløper om ${left.inHours.clamp(0, 48)} t';
-      actions
-        ..add(btn('Avslå', () => _removeChallenge(i, decline: true)))
-        ..add(btn('Spill', () => _playChallenge(i), filled: true));
-    } else if (!i.myDone) {
-      title = 'Din tur mot ${i.opponent}';
-      actions
-        ..add(btn('Avslutt', () => _removeChallenge(i)))
-        ..add(btn('Spill', () => _playChallenge(i), filled: true));
-    } else {
-      title = 'Venter på ${i.opponent}';
-      sub = '${i.myScore} poeng';
-      actions.add(btn('Avslutt', () => _removeChallenge(i)));
-    }
-    return Card(
-      margin: const EdgeInsets.symmetric(vertical: 3),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(14, 8, 8, 4),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(title, style: const TextStyle(fontWeight: FontWeight.w800)),
-          if (sub != null)
-            Text(sub, style: const TextStyle(color: AppColors.textSecondary, fontSize: 13)),
-          Row(mainAxisAlignment: MainAxisAlignment.end, children: actions),
-        ]),
-      ),
-    );
   }
 
   Widget _lobby() {
     final code = _d?.code;
     return Center(
-      child: Padding(
+      child: SingleChildScrollView(
         padding: const EdgeInsets.all(24),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
           const CircularProgressIndicator(),
           const SizedBox(height: 20),
-          const Text('Leter etter en motstander …',
-              style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
+          Text(code == null ? 'Leter etter en motstander …' : 'Venter på vennen din …',
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
           if (code != null) ...[
             const SizedBox(height: 24),
             Card(
@@ -553,9 +566,9 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
                       style: const TextStyle(
                           fontSize: 38, fontWeight: FontWeight.w900, letterSpacing: 8)),
                   const SizedBox(height: 6),
-                  const Text('Del koden med vennen din. Kampen starter når vedkommende blir med.',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(color: AppColors.textSecondary)),
+                  const Text(
+                      '1. Send koden til vennen din.\n2. Vennen velger Kamper og «Jeg har en kode».\n3. Bli her. Kampen starter av seg selv.',
+                      style: TextStyle(color: AppColors.textSecondary, height: 1.5)),
                   TextButton.icon(
                     onPressed: () {
                       Clipboard.setData(ClipboardData(
@@ -563,7 +576,7 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
                       _snack('Kopiert');
                     },
                     icon: const Icon(Icons.copy, size: 18),
-                    label: const Text('Kopier'),
+                    label: const Text('Kopier koden'),
                   ),
                 ]),
               ),

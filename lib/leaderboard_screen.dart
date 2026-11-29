@@ -127,8 +127,9 @@ class _Message extends StatelessWidget {
 }
 
 class LeaderboardTile extends StatelessWidget {
-  const LeaderboardTile(this.r, {super.key, this.trailingAction});
+  const LeaderboardTile(this.r, {super.key, this.trailingAction, this.onTap});
   final LeaderboardRow r;
+  final VoidCallback? onTap;
 
   /// Valgfri knapp helt til høyre (f.eks. «utfordre» i en gruppe).
   final Widget? trailingAction;
@@ -149,7 +150,9 @@ class LeaderboardTile extends StatelessWidget {
               borderRadius: BorderRadius.circular(12),
               side: BorderSide(color: AppColors.gold.withValues(alpha: 0.7)))
           : null,
+      clipBehavior: Clip.antiAlias,
       child: ListTile(
+        onTap: onTap,
         leading: SizedBox(
           width: 40,
           child: Center(

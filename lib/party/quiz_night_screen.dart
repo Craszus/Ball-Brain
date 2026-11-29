@@ -12,6 +12,7 @@ import '../ui/answer_button.dart';
 import '../ui/football.dart';
 import '../ui/gold_button.dart';
 import '../ui/theme.dart';
+import '../ui/trophy_celebration.dart';
 import 'quiz_night_api.dart';
 import '../services/visibility.dart';
 
@@ -109,23 +110,34 @@ class _QuizNightViewState extends State<QuizNightView> {
           const SizedBox(height: 8),
           const Text('Verten styrer quizen, og alle svarer på hver sin mobil.',
               textAlign: TextAlign.center, style: TextStyle(color: AppColors.textSecondary)),
-          const SizedBox(height: 20),
+          const SizedBox(height: 16),
           if (_mine != null) ...[
             GoldButton(label: 'Fortsett quizkvelden', onPressed: () => _open(_mine!)),
             const SizedBox(height: 12),
           ],
-          GoldButton(label: 'Start quizkveld', onPressed: _setup),
+          _role(Icons.keyboard, 'Jeg skal delta', 'Skriv inn koden verten viser', _join),
+          _role(Icons.campaign, 'Jeg skal lede quizen',
+              'Velg temaer, få en kode og del den med de andre', _setup),
           const SizedBox(height: 12),
-          OutlinedButton(
-            onPressed: _join,
-            style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(52)),
-            child: const Text('Bli med med kode'),
-          ),
-          const SizedBox(height: 18),
+          const Text(
+              '1. Verten starter og viser koden.\n2. Alle andre skriver inn koden.\n3. Verten trykker «Start quizen».',
+              style: TextStyle(color: AppColors.textSecondary, height: 1.5)),
+          const SizedBox(height: 12),
           const Text('Opptil 100 deltakere. Alle trenger appen og nett.',
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 13, color: AppColors.textSecondary)),
         ],
+      );
+
+  Widget _role(IconData icon, String title, String subtitle, VoidCallback onTap) => Card(
+        clipBehavior: Clip.antiAlias,
+        child: ListTile(
+          leading: Icon(icon, color: AppColors.gold, size: 30),
+          title: Text(title, style: const TextStyle(fontWeight: FontWeight.w900)),
+          subtitle: Text(subtitle),
+          trailing: const Icon(Icons.chevron_right, color: AppColors.gold),
+          onTap: onTap,
+        ),
       );
 }
 
@@ -338,15 +350,18 @@ class _QuizNightScreenState extends ConsumerState<QuizNightScreen> {
         onPopInvokedWithResult: (didPop, _) {
           if (!didPop) _confirmLeave();
         },
-        child: PitchScaffold(
-          title: 'Quizkveld',
-          body: switch (_s.status) {
-            'lobby' => _lobby(),
-            'question' => _question(),
-            'reveal' => _reveal(),
-            'finished' => _finished(),
-            _ => _center('Verten avsluttet quizkvelden.'),
-          },
+        child: TrophyWatcher(
+          enabled: _s.status == 'finished',
+          child: PitchScaffold(
+            title: 'Quizkveld',
+            body: switch (_s.status) {
+              'lobby' => _lobby(),
+              'question' => _question(),
+              'reveal' => _reveal(),
+              'finished' => _finished(),
+              _ => _center('Verten avsluttet quizkvelden.'),
+            },
+          ),
         ),
       );
 

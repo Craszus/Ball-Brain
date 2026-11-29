@@ -53,6 +53,7 @@ class _ClubLeagueState extends State<ClubLeague> {
             return Column(children: [
               for (final r in rows)
                 StandingTile(r,
+                    onTap: r.mine ? null : () => widget.onChallenge(r.userId, r.name),
                     action: r.mine
                         ? const SizedBox(width: 48)
                         : IconButton(

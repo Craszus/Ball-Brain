@@ -8,6 +8,7 @@ import '../services/stats.dart';
 import '../ui/answer_button.dart';
 import '../ui/football.dart';
 import '../ui/theme.dart';
+import '../ui/trophy_celebration.dart';
 import 'club_api.dart';
 import 'club_badge.dart';
 import '../services/visibility.dart';
@@ -122,7 +123,8 @@ class _ClubGameScreenState extends State<ClubGameScreen> {
   @override
   Widget build(BuildContext context) {
     final g = _game;
-    return PitchScaffold(
+    return TrophyWatcher(
+      child: PitchScaffold(
       title: 'Klubbkamp'.tr,
       body: g == null
           ? Center(
@@ -152,6 +154,7 @@ class _ClubGameScreenState extends State<ClubGameScreen> {
                     style: TextStyle(color: AppColors.textSecondary, fontSize: 13)),
               ),
             ]),
+      ),
     );
   }
 

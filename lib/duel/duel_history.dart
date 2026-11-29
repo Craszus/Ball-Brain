@@ -114,7 +114,10 @@ class LastOpponentCard extends StatelessWidget {
 /// Eget vindu med alle kampene, ett kort per motstander.
 class DuelHistoryScreen extends StatefulWidget {
   const DuelHistoryScreen(
-      {super.key, required this.items, required this.onRemove, required this.reload});
+      {super.key, required this.items, required this.onRemove, required this.reload, this.onPlayer});
+
+  /// Trykk på «Utfordre» under en motstander.
+  final void Function(String userId, String name)? onPlayer;
 
   final List<DuelListItem> items;
   final Future<void> Function(DuelListItem) onRemove;
@@ -165,6 +168,7 @@ class _DuelHistoryScreenState extends State<DuelHistoryScreen> {
               games: games,
               initiallyOpen: index == 0,
               onRemove: _remove,
+              onPlayer: widget.onPlayer,
             ),
         ],
       ),
@@ -174,7 +178,13 @@ class _DuelHistoryScreenState extends State<DuelHistoryScreen> {
 
 class _OpponentTile extends StatelessWidget {
   const _OpponentTile(
-      {super.key, required this.games, required this.initiallyOpen, required this.onRemove});
+      {super.key,
+      required this.games,
+      required this.initiallyOpen,
+      required this.onRemove,
+      this.onPlayer});
+
+  final void Function(String userId, String name)? onPlayer;
 
   final List<DuelListItem> games;
   final bool initiallyOpen;
@@ -202,6 +212,12 @@ class _OpponentTile extends StatelessWidget {
             'Seier ${_count(games, 'win')} · Uavgjort ${_count(games, 'draw')} · Tap ${_count(games, 'loss')}',
             style: const TextStyle(color: AppColors.textSecondary, fontSize: 13)),
         children: [
+          if (onPlayer != null && games.first.opponentId != null)
+            TextButton.icon(
+              onPressed: () => onPlayer!(games.first.opponentId!, name),
+              icon: const Icon(Icons.sports_mma, size: 18),
+              label: const Text('Utfordre igjen'),
+            ),
           for (final g in games)
             Padding(
               padding: const EdgeInsets.only(left: 16, right: 4),

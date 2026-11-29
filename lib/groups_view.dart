@@ -5,8 +5,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'club/club_league.dart';
 import 'club/club_section.dart';
 import 'club/club_table_screen.dart';
-import 'duel/duel_api.dart';
-import 'duel/duel_screen.dart' show duelError;
+import 'duel/player_sheet.dart';
+import 'club/club_api.dart';
+import 'club/club_game_screen.dart';
 import 'l10n/l10n.dart';
 import 'services/stats.dart';
 import 'leaderboard_screen.dart';
@@ -33,6 +34,26 @@ class GroupsView extends StatefulWidget {
 
 class _GroupsViewState extends State<GroupsView> {
   late Future<List<GroupInfo>?> _future = Cloud.myGroups();
+  List<ClubGame> _invites = const [];
+
+  @override
+  void initState() {
+    super.initState();
+    _loadInvites();
+  }
+
+  Future<void> _loadInvites() async {
+    try {
+      final games = await ClubApi.games();
+      if (!mounted) return;
+      setState(() => _invites = [
+            for (final g in games)
+              if (g.invited && g.away.mine && !g.home.mine) g
+          ]);
+    } on ClubError {
+      // uten nett vises bare klubbene
+    }
+  }
 
   void _reload() => setState(() => _future = Cloud.myGroups());
 
@@ -92,6 +113,23 @@ class _GroupsViewState extends State<GroupsView> {
         return ListView(
           padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
           children: [
+            for (final game in _invites)
+              Card(
+                color: AppColors.gold.withValues(alpha: 0.16),
+                clipBehavior: Clip.antiAlias,
+                child: ListTile(
+                  leading: const Icon(Icons.shield, color: AppColors.gold),
+                  title: Text('${game.home.name} utfordrer klubben din',
+                      style: const TextStyle(fontWeight: FontWeight.w900)),
+                  subtitle: const Text('Trykk for å se og svare'),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () async {
+                    await Navigator.of(context).push(MaterialPageRoute<void>(
+                        builder: (_) => ClubGameScreen(gameId: game.id)));
+                    if (mounted) await _loadInvites();
+                  },
+                ),
+              ),
             Row(children: [
               Expanded(
                 child: FilledButton.icon(
@@ -165,15 +203,9 @@ class _GroupScreenState extends State<GroupScreen> {
   late final Future<List<LeaderboardRow>?> _future = Cloud.groupLeaderboard(widget.group.id);
   bool _league = true; // klubbserien, ellers poeng totalt
 
-  Future<void> _challenge(String userId, String name) async {
-    final messenger = ScaffoldMessenger.of(context);
-    try {
-      await DuelApi.createChallenge(userId);
-      messenger.showSnackBar(SnackBar(content: Text('Utfordring sendt til $name.')));
-    } on DuelError catch (e) {
-      messenger.showSnackBar(SnackBar(content: Text(duelError(e.key))));
-    }
-  }
+  /// Trykk på et navn: utfordre eller legge til som venn.
+  Future<void> _player(String userId, String name) =>
+      showPlayerSheet(context, userId: userId, name: name);
 
   Future<void> _leave() async {
     final ok = await showDialog<bool>(
@@ -207,7 +239,7 @@ class _GroupScreenState extends State<GroupScreen> {
               title: Text(g.code,
                   style: const TextStyle(
                       fontSize: 24, fontWeight: FontWeight.w900, letterSpacing: 4)),
-              subtitle: const Text('Invitasjonskode – del den med vennene dine'),
+              subtitle: const Text('Invitasjonskode for nye medlemmer'),
               trailing: IconButton(
                 icon: const Icon(Icons.copy),
                 tooltip: 'Kopier'.tr,
@@ -234,7 +266,13 @@ class _GroupScreenState extends State<GroupScreen> {
               onSelectionChanged: (v) => setState(() => _league = v.first),
             ),
           ),
-          if (_league) ClubLeague(clubId: g.id, onChallenge: _challenge),
+          const Padding(
+            padding: EdgeInsets.only(bottom: 4),
+            child: Text('Trykk på et navn for å utfordre eller legge til som venn.',
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 13, color: AppColors.textSecondary)),
+          ),
+          if (_league) ClubLeague(clubId: g.id, onChallenge: _player),
           if (!_league)
             FutureBuilder<List<LeaderboardRow>?>(
             future: _future,
@@ -251,12 +289,15 @@ class _GroupScreenState extends State<GroupScreen> {
               return Column(children: [
                 for (final r in rows)
                   LeaderboardTile(r,
+                      onTap: r.isMe || r.userId.isEmpty
+                          ? null
+                          : () => _player(r.userId, r.username),
                       trailingAction: r.isMe || r.userId.isEmpty
                           ? null
                           : IconButton(
                               icon: const Icon(Icons.sports_mma, color: AppColors.gold),
                               tooltip: 'Utfordre til 1v1'.tr,
-                              onPressed: () => _challenge(r.userId, r.username),
+                              onPressed: () => _player(r.userId, r.username),
                             )),
               ]);
             },

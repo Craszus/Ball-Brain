@@ -33,6 +33,7 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
   int _score = 0;
   final _answers = <Map<String, Object?>>[];
   late List<int> _order; // indekser i brukerens nåværende rekkefølge
+  List<int> _mine = const []; // rekkefølgen brukeren svarte, til grønn/rød markering
   bool? _lastCorrect;
   bool _revealed = false; // fasiten vises før neste oppgave
   DateTime _checkedAt = DateTime.now();
@@ -96,6 +97,7 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
       _lastCorrect = correct;
       _revealed = true;
       _checkedAt = DateTime.now();
+      _mine = List.of(_order);
       if (!correct) _order = [for (final i in q.correct as List) (i as num).toInt()];
     });
     // siste oppgave: lagre med en gang, i tilfelle man går ut mens fasiten vises
@@ -211,7 +213,12 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
                   index: pos,
                   enabled: !_revealed,
                   child: Card(
-                    color: _revealed ? const Color(0xFF1F6B3A) : null,
+                    // fasit: grønt der brukeren hadde riktig plass, rødt der den var feil
+                    color: !_revealed
+                        ? null
+                        : _mine[pos] == _order[pos]
+                            ? const Color(0xFF2E9E4F)
+                            : const Color(0xFFC0392B),
                     child: Padding(
                       padding: const EdgeInsets.symmetric(
                           horizontal: 12, vertical: 10),
@@ -224,12 +231,22 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
                                 style: const TextStyle(fontSize: 20)),
                           ),
                           Expanded(
-                            child: Text(q.options[_order[pos]],
-                                textAlign: TextAlign.center,
-                                style: const TextStyle(
-                                    fontWeight: FontWeight.w700, fontSize: 16)),
+                            child: Column(mainAxisSize: MainAxisSize.min, children: [
+                              Text(q.options[_order[pos]],
+                                  textAlign: TextAlign.center,
+                                  style: const TextStyle(
+                                      fontWeight: FontWeight.w700, fontSize: 16)),
+                              if (_revealed && _mine[pos] != _order[pos])
+                                Text('Du hadde den som nr. ${_mine.indexOf(_order[pos]) + 1}',
+                                    textAlign: TextAlign.center,
+                                    style: const TextStyle(fontSize: 12, color: Colors.white)),
+                            ]),
                           ),
-                          Icon(_revealed ? Icons.check : Icons.drag_handle, color: AppColors.gold),
+                          if (!_revealed)
+                            const Icon(Icons.drag_handle, color: AppColors.gold)
+                          else
+                            Icon(_mine[pos] == _order[pos] ? Icons.check_circle : Icons.cancel,
+                                color: Colors.white),
                         ],
                       ),
                     ),

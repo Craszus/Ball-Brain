@@ -200,7 +200,7 @@ class _ClubSectionState extends State<ClubSection> {
               ),
             Row(children: [
               Expanded(
-                child: Text('Utfordringskode: ${c.matchCode}',
+                child: Text('Utfordringskode (gis til andre klubber): ${c.matchCode}',
                     style: const TextStyle(color: AppColors.textSecondary)),
               ),
               IconButton(

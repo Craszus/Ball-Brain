@@ -54,3 +54,8 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] (#384) Fotballskole del 3: viktige historiske øyeblikk som går igjen i quizspørsmålene
 - [ ] (#385) Fotballskole: faktasjekk og oversettelser til alle språk før betatesten
 - [ ] (#386) PRO-merket skal synes for andre (rangeringer, 1v1 og klubber) når Pro lanseres
+- [x] Kamper: «Spill» manglet på utfordringer; trykk på navn for å utfordre; tydeligere varsel; enklere Duell-, klubb- og quizkveldmeny
+- [x] Venneliste: kjøre supabase/friends.sql i Supabase
+- [x] Pokalfeiring: hver ny pokal på eget kort med eksplosjon, konfetti og animasjon etter runden
+- [x] Sorter rekkefølgen: fasiten viser grønt der man hadde riktig plass og rødt der man hadde feil
+- [ ] Prøve venneliste, utfordringer og pokalfeiring med to telefoner

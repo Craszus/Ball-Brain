@@ -43,6 +43,11 @@ void main() {
     await tester.pump();
     // startrekkefølgen er aldri riktig
     expect(find.text('RIKTIG REKKEFØLGE:'), findsOneWidget);
+    // minst to står feil (rødt), og hver av dem sier hvor man hadde den
+    final colors = tester.widgetList<Card>(find.byType(Card)).map((c) => c.color).toList();
+    final wrong = colors.where((c) => c == const Color(0xFFC0392B)).length;
+    expect(wrong, greaterThanOrEqualTo(2));
+    expect(find.textContaining('Du hadde den som nr.'), findsNWidgets(wrong));
     await tester.tap(find.text('Neste')); // for raskt: telles ikke
     await tester.pump();
     expect(find.text('OPPGAVE 1 AV 10'), findsOneWidget);

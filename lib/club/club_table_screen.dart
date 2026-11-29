@@ -40,8 +40,9 @@ class PeriodPicker extends StatelessWidget {
 
 /// Én linje: plass, skjold, navn, seier-uavgjort-tap og poeng.
 class StandingTile extends StatelessWidget {
-  const StandingTile(this.row, {super.key, this.action});
+  const StandingTile(this.row, {super.key, this.action, this.onTap});
   final StandingRow row;
+  final VoidCallback? onTap;
   final Widget? action;
 
   @override
@@ -52,7 +53,10 @@ class StandingTile extends StatelessWidget {
                 borderRadius: BorderRadius.circular(16),
                 side: const BorderSide(color: AppColors.gold))
             : null,
-        child: Padding(
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
           padding: const EdgeInsets.fromLTRB(12, 8, 8, 8),
           child: Row(children: [
             SizedBox(
@@ -75,6 +79,7 @@ class StandingTile extends StatelessWidget {
                 style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w900)),
             ?action,
           ]),
+          ),
         ),
       );
 }

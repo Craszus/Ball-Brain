@@ -436,3 +436,14 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Ikke publisert. Ikke prøvd: pålogging, rangering og 1v1 i nettleser, og ingen ekte iPhone.
 - Neste: publisere etter ja, slå på GitHub Pages og prøve på en iPhone.
 - Publisert 2026-11-28: nettversjonen på https://craszus.github.io/Ball-Brain/ (GitHub Pages, grenen gh-pages) og APK bygg 12 med iPhone-fanen i «Del appen».
+
+## 2026-11-30
+- Rettet feil: på en mottatt utfordring (og «Din tur») syntes bare avslå-knappen, fordi knappene i raden fikk uendelig bredde. Test lagt til.
+- Trykk på et navn (klubbrangering, klubbserien, pågående kamper, historikk) åpner utfordring og «Legg til som venn». Ny venneliste i Duell-fanen (supabase/friends.sql).
+- Utfordringer vises som gult banner på forsiden, eget vindu når de kommer, stort kort øverst i Duell og antall i fanene. Klubbutfordringer vises øverst i Klubber.
+- Ny Duell-meny (tilfeldig motstander, spill mot en venn, jeg har en kode), forklaring i venterommet, felles kodefelt for duell og quizkveld, to tydelige roller i Quizkveld. Vennelisten nevnt i personvernteksten.
+- Ikke gjort: friends.sql er ikke kjørt, ikke installert på telefonen og ikke gitt ut. Neste: kjøre SQL etter ja og prøve med to enheter.
+- Pokalfeiring (lib/ui/trophy_celebration.dart): nye pokaler vises ett kort om gangen etter runden/kampen, med glimt, trykkbølge, konfetti, fyrverkeri, solstråler, lyd og vibrasjon. Kommer aldri midt i en kamp. 1v1-pokaler vises nå også (før ble de aldri vist). Rekkefølge på resultatskjermen: nivåopp, pokaler, annonsetilbud. 131 tester grønne. Ikke prøvd på telefon.
+- Sorter rekkefølgen: etter «Sjekk rekkefølge» vises riktig rekkefølge med grønne kort der man hadde riktig plass og røde der man hadde feil («Du hadde den som nr. X»). Poengene er uendret. 131 tester grønne.
+- friends.sql kjørt i Supabase og kontrollert med en prøve som ble rullet tilbake (venner begge veier etter kode-kamp, utfordring uten felles klubb, fjerne/legge til, ingen tilgang for utenforstående).
+- Gitt ut som bygg 13 (APK) og ny nettversjon: ny Kamper-meny og venneliste, pokalfeiring, grønt/rødt i sorteringen. Ikke prøvd på telefon.
