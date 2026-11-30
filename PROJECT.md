@@ -189,3 +189,4 @@ Skriv beslutninger som punkter her (`- Valgte X fordi Y`). Odin henter dem inn s
 - 2026-11-30: Ukas quiz: spørsmål fra forrige uke, ett forsøk, 20 sekunder per spørsmål, rettes på serveren, egen rangering. Norsk og engelsk. Starter avslått og slås av og på i Supabase (weekly_settings.enabled). Spørsmålene godkjennes av Jon og holdes utenfor GitHub.
 - 2026-11-30: Småmeldinger er grønne med gullkant og sentrert tekst; utfordringer er gull. «Du er utfordret!» og «… er klar!» vises som eget kort med de to spillerne mot hverandre.
 - 2026-11-30: Grafikk til utfordringskortene lages lokalt med Krea 2 i ComfyUI (assets/art/), uten personer, tekst eller logoer. Animasjonen lages i appen og spilles én gang.
+- 2026-11-30: Android-appen henter og installerer nye utgaver selv (nettleser som reserve). Må fjernes før Google Play (docs/PLAY.md).

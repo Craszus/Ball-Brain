@@ -483,3 +483,26 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - supabase/weekly.sql kjørt og kontrollert med tilbakerullet test (av/på, ingen fasit til telefonen, for sent svar, ett forsøk, rangering, rettigheter). Ukas quiz står AVSLÅTT, ingen quiz lagt inn.
 - Gitt ut som bygg 18 (APK og nett): ukas quiz (skjult), nye småmeldinger og utfordringskort med grafikk og animasjon.
 - Ikke prøvd på ekte telefon.
+
+## 2026-11-30 (første ukesquiz, forslag)
+- 15 spørsmål om 23.–29. november med kilder, lagret i ukasquiz/ (utenfor GitHub). Venter på at Jon velger ti og faktasjekker. Ikke lagt inn i databasen, quizen er avslått.
+
+## 2026-11-30 (ukas quiz slått på)
+- Jon valgte 11 spørsmål (én nyhet er fra 5. november). Lagt inn på serveren og slått på; åpnet med en gang, stenger søndag 6. desember kl. 23.59.
+- Kontrollert: enabled = true, 11 spørsmål, quizen regnes som åpen. Ikke prøvd i appen på telefon.
+- Neste: nye spørsmål mandag 7. desember.
+
+## 2026-11-30 (spillerkortet)
+- Ryddet: avatar, navn og nivå på én rad, egne bokser for tallene og «Dere to» (seier/uavgjort/tap), tre pokaler med pil ned for alle, «Fjern fra venner» som diskret tekstknapp.
+- 152 tester grønne, analyse uten feil. Ikke committet eller gitt ut.
+
+## 2026-11-30 (oppdatering inne i appen)
+- «Oppdater» henter APK-en til appens mellomlager, kontrollerer sjekksummen og åpner Androids installasjonsvindu. Ber om tillatelse ved behov, rydder gamle filer, og har nettleseren som reserve.
+- Ny tillatelse REQUEST_INSTALL_PACKAGES og egen FileProvider; docs/PLAY.md sier hva som må fjernes før Google Play.
+- 156 tester grønne, analyse uten feil, release-APK bygger. Ikke prøvd på telefon, ikke committet eller gitt ut.
+- Jon prøvde den på telefonen (testbygg 17 → utgitt bygg 18): det virket.
+
+## 2026-11-30 (bygg 19 gitt ut)
+- Jon sa «Ja, gi ut». Bygg 19 til Android og nett: oppdatering inne i appen og det ryddede spillerkortet.
+- 156 tester grønne, analyse uten feil. Testerne oppdaterer på gamlemåten en siste gang; senere bygg hentes med «Oppdater» i appen.
+- Neste: nye spørsmål til ukas quiz mandag 7. desember.

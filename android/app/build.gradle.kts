@@ -67,6 +67,11 @@ kotlin {
     }
 }
 
+dependencies {
+    // FileProvider, til oppdatering inne i appen
+    implementation("androidx.core:core:1.13.1")
+}
+
 flutter {
     source = "../.."
 }

@@ -7,6 +7,7 @@ import 'package:ball_brain/services/stats.dart';
 import 'package:ball_brain/ui/avatar_view.dart';
 import 'package:ball_brain/ui/card_sync.dart';
 import 'package:ball_brain/ui/theme.dart';
+import 'package:ball_brain/ui/trophy_badge.dart';
 import 'package:flutter/material.dart' hide Text;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -107,6 +108,27 @@ void main() {
     expect(find.text('Utfordre til 1v1'), findsNothing);
     expect(find.text('Legg til som venn'), findsNothing);
     expect(find.textContaining('Dere må dele en klubb'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('bare tre pokaler vises til man trykker på pilen', (tester) async {
+    await open(
+        tester,
+        PlayerCard.fromJson(server(card: {
+          'xp': 600,
+          'avatar': {'number': 7},
+          'trophies': ['first_game', 'pvp_win', 'points_100', 'regular_10', 'veteran_50'],
+        })));
+    expect(find.byType(TrophyBadge), findsNWidgets(3));
+    await tester.tap(find.text('Vis alle 5 troféer'));
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.byType(TrophyBadge), findsNWidgets(5));
+    await tester.ensureVisible(find.text('Vis færre'));
+    await tester.pump();
+    await tester.tap(find.text('Vis færre'));
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.byType(TrophyBadge), findsNWidgets(3));
+    expect(tester.takeException(), isNull);
     await tester.pumpWidget(const SizedBox());
   });
 

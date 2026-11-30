@@ -4,6 +4,7 @@ import '../l10n/l10n.dart';
 import '../services/levels.dart';
 import '../services/player_card.dart';
 import '../services/profile.dart';
+import '../services/stats.dart' show Trophy;
 import '../ui/avatar_view.dart';
 import '../ui/level_card.dart' show LevelShield;
 import '../ui/theme.dart';
@@ -65,6 +66,7 @@ class _PlayerSheetState extends State<_PlayerSheet> {
   PlayerCard? _card;
   bool _loading = true;
   bool _busy = false;
+  bool _allTrophies = false;
   String? _message;
 
   Friend? get _friend => _list?.where((f) => f.id == widget.userId).firstOrNull;
@@ -121,59 +123,91 @@ class _PlayerSheetState extends State<_PlayerSheet> {
     });
   }
 
-  Widget _stat(String value, String label) => Expanded(
+  static const _shownTrophies = 3;
+
+  static const _muted = TextStyle(fontSize: 13, color: AppColors.textSecondary);
+
+  /// Felles ramme for delene i kortet.
+  Widget _box(Widget child, {EdgeInsets padding = const EdgeInsets.all(12)}) => Container(
+        padding: padding,
+        decoration: BoxDecoration(
+          color: Colors.black.withValues(alpha: 0.18),
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: AppColors.gold.withValues(alpha: 0.25)),
+        ),
+        child: child,
+      );
+
+  Widget _stat(String value, String label, {Color color = AppColors.gold}) => Expanded(
         child: Column(children: [
           Text(value,
-              style: const TextStyle(
-                  fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.gold)),
-          Text(label,
-              textAlign: TextAlign.center,
-              style: const TextStyle(fontSize: 12, color: AppColors.textSecondary)),
+              style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: color)),
+          // én linje, så tallene i de tre rutene står på samme høyde
+          FittedBox(fit: BoxFit.scaleDown, child: Text(label, maxLines: 1, style: _muted)),
         ]),
       );
 
-  List<Widget> _about(PlayerCard c) {
-    final xp = c.xp;
+  /// Avatar til venstre, navn og land i midten, nivåskjoldet til høyre.
+  Widget _header(PlayerCard? c) {
+    final avatar = c?.avatar;
+    final xp = c?.xp;
     final level = xp == null ? null : levelFor(xp);
-    final earned = c.earned;
-    return [
-      if (c.country.isNotEmpty)
-        Text(countryName(c.country),
-            textAlign: TextAlign.center, style: const TextStyle(color: AppColors.textSecondary)),
-      const SizedBox(height: 12),
-      if (level != null)
-        Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-          LevelShield(level: level.level, width: 52),
-          const SizedBox(width: 12),
-          Flexible(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+    return Row(children: [
+      if (avatar != null) ...[
+        AvatarView(avatar, size: 88),
+        const SizedBox(width: 12),
+      ],
+      Expanded(
+        child: Column(
+          crossAxisAlignment:
+              avatar == null ? CrossAxisAlignment.center : CrossAxisAlignment.start,
+          children: [
+            Text(widget.name,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900)),
+            if (c != null && c.country.isNotEmpty) Text(countryName(c.country), style: _muted),
+            if (level != null) ...[
+              const SizedBox(height: 4),
               Text(level.title,
-                  style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w900)),
-              Text('$xp XP', style: const TextStyle(color: AppColors.textSecondary)),
-            ]),
-          ),
-        ])
-      else
-        const Text('Avatar og nivå vises når spilleren har oppdatert appen.',
-            textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 13, color: AppColors.textSecondary)),
-      const SizedBox(height: 12),
-      Row(children: [
-        _stat('${c.points}', 'Poeng i rangeringen'),
-        _stat('${c.wins}/${c.duels}', '1v1 vunnet'),
-        if (xp != null) _stat('${earned.length}', 'Troféer'),
-      ]),
-      if (earned.isNotEmpty) ...[
-        const SizedBox(height: 12),
-        Wrap(alignment: WrapAlignment.center, spacing: 6, runSpacing: 6, children: [
-          for (final t in earned.take(10))
+                  style: const TextStyle(
+                      fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.goldLight)),
+              Text('$xp XP', style: _muted),
+            ],
+          ],
+        ),
+      ),
+      if (level != null) ...[
+        const SizedBox(width: 8),
+        LevelShield(level: level.level, width: 52),
+      ],
+    ]);
+  }
+
+  /// Tre pokaler (de gjeveste først), og pil ned for resten.
+  Widget _trophies(List<Trophy> earned) {
+    final more = earned.length > _shownTrophies;
+    final shown = _allTrophies ? earned : earned.take(_shownTrophies);
+    return _box(
+      padding: const EdgeInsets.fromLTRB(12, 12, 12, 4),
+      Column(children: [
+        Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 10, children: [
+          for (final t in shown)
             Tooltip(
                 message: t.title.tr,
                 triggerMode: TooltipTriggerMode.tap,
-                child: TrophyBadge(tier: t.tier, asset: t.asset, size: 46)),
+                child: TrophyBadge(tier: t.tier, asset: t.asset, size: 58)),
         ]),
-      ],
-    ];
+        if (more)
+          TextButton.icon(
+            onPressed: () => setState(() => _allTrophies = !_allTrophies),
+            icon: Icon(_allTrophies ? Icons.keyboard_arrow_up : Icons.keyboard_arrow_down),
+            label: Text(_allTrophies ? 'Vis færre' : 'Vis alle ${earned.length} troféer'),
+          )
+        else
+          const SizedBox(height: 8),
+      ]),
+    );
   }
 
   @override
@@ -184,35 +218,42 @@ class _PlayerSheetState extends State<_PlayerSheet> {
     // uten spillerkort (eldre server) vises valgene som før, og serveren sier nei om det ikke går
     final canChallenge = !me && (c?.canChallenge ?? true);
     final canFriend = !me && _list != null && (f != null || (c?.canAdd ?? true));
-    final avatar = c?.avatar;
+    final earned = c?.earned ?? const <Trophy>[];
+    const gap = SizedBox(height: 10);
     return SafeArea(
       child: SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
+        padding: const EdgeInsets.fromLTRB(16, 18, 16, 12),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            if (avatar != null) ...[
-              Center(child: AvatarView(avatar, size: 112)),
-              const SizedBox(height: 8),
+            _header(c),
+            if (c != null) ...[
+              if (c.xp == null) ...[
+                gap,
+                const Text('Avatar og nivå vises når spilleren har oppdatert appen.',
+                    textAlign: TextAlign.center, style: _muted),
+              ],
+              const SizedBox(height: 14),
+              _box(Row(children: [
+                _stat('${c.points}', 'Poeng'),
+                _stat('${c.wins}/${c.duels}', '1v1 vunnet'),
+                if (c.xp != null) _stat('${earned.length}', 'Troféer'),
+              ])),
             ],
-            Text(widget.name,
-                textAlign: TextAlign.center,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900)),
-            if (c != null) ..._about(c),
-            if (f != null)
-              Padding(
-                padding: const EdgeInsets.only(top: 8),
-                child: Column(children: [
-                  const Text('Dere to',
-                      style: TextStyle(fontSize: 12, color: AppColors.textSecondary)),
-                  Text('Seier ${f.wins} · Uavgjort ${f.draws} · Tap ${f.losses}',
-                      textAlign: TextAlign.center,
-                      style: const TextStyle(fontWeight: FontWeight.w800)),
+            if (f != null) ...[
+              gap,
+              _box(Column(children: [
+                const Text('Dere to', style: _muted),
+                const SizedBox(height: 4),
+                Row(children: [
+                  _stat('${f.wins}', 'Seier', color: const Color(0xFF6FD98F)),
+                  _stat('${f.draws}', 'Uavgjort', color: Colors.white),
+                  _stat('${f.losses}', 'Tap', color: const Color(0xFFFF8A80)),
                 ]),
-              ),
+              ])),
+            ],
+            if (earned.isNotEmpty) ...[gap, _trophies(earned)],
             const SizedBox(height: 14),
             if (_loading)
               const Center(child: CircularProgressIndicator())
@@ -223,7 +264,7 @@ class _PlayerSheetState extends State<_PlayerSheet> {
                   icon: const Icon(Icons.sports_mma),
                   label: const Text('Utfordre til 1v1'),
                 ),
-                const SizedBox(height: 4),
+                const SizedBox(height: 6),
                 const Text('Dere får de samme ti spørsmålene, og har 48 timer på å spille.',
                     textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 12, color: AppColors.textSecondary)),
@@ -233,15 +274,16 @@ class _PlayerSheetState extends State<_PlayerSheet> {
                         ? 'Dere må dele en klubb eller være venner for å utfordre hverandre.'
                         : 'Tar ikke imot utfordringer',
                     textAlign: TextAlign.center,
-                    style: const TextStyle(fontSize: 13, color: AppColors.textSecondary)),
-              if (canFriend) ...[
-                const SizedBox(height: 10),
-                OutlinedButton.icon(
+                    style: _muted),
+              if (canFriend)
+                // mindre framtredende enn utfordringen, særlig «Fjern»
+                TextButton.icon(
                   onPressed: _busy ? null : _toggleFriend,
+                  style: TextButton.styleFrom(
+                      foregroundColor: f == null ? AppColors.gold : AppColors.textSecondary),
                   icon: Icon(f == null ? Icons.person_add_alt_1 : Icons.person_remove_alt_1),
                   label: Text(f == null ? 'Legg til som venn' : 'Fjern fra venner'),
                 ),
-              ],
             ],
             if (_message != null)
               Padding(

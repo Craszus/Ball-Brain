@@ -65,5 +65,9 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] Felles start på utfordringer: databasen, varselfunksjonen og bygg 16 er gitt ut
 - [ ] Prøv felles start og «… er klar!»-varselet med to telefoner
 - [x] Lettere sortering: velg 3 kort eller 4–5 kort (gitt ut i bygg 17)
-- [ ] Ukas quiz: lag første ukes spørsmål og slå på (docs/UKASQUIZ.md). Database og app er gitt ut i bygg 18.
+- [x] Ukas quiz: første ukes spørsmål lagt inn og slått på (bygg 18)
 - [x] Nytt utseende på småmeldinger og utfordringsvindu med grafikk og animasjon (bygg 18)
+- [ ] Ukas quiz: nye spørsmål mandag 7. desember (docs/UKASQUIZ.md)
+- [x] Ryddigere spillerkort med tre pokaler og «Vis alle» (ikke gitt ut ennå)
+- [x] Oppdatering inne i appen (ikke gitt ut ennå)
+- [x] Prøv oppdatering inne i appen på en telefon

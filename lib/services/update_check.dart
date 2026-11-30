@@ -10,13 +10,17 @@ const latestReleaseApi = 'https://api.github.com/repos/Craszus/Ball-Brain/releas
 
 /// En nyere versjon enn den som er installert.
 class AppUpdate {
-  const AppUpdate({required this.build, required this.url});
+  const AppUpdate({required this.build, required this.url, this.sha256, this.size = 0});
 
   /// Byggnummeret til den nye versjonen.
   final int build;
 
   /// Direkte lenke til APK-en (eller utgavesiden hvis APK-en mangler).
   final String url;
+
+  /// Sjekksummen GitHub oppgir for APK-en, og størrelsen i byte.
+  final String? sha256;
+  final int size;
 }
 
 /// Leser byggnummer og nedlastingslenke fra et svar fra GitHubs «latest release»-API.
@@ -28,15 +32,20 @@ AppUpdate? parseLatestRelease(Map<String, dynamic> json, int installedBuild) {
   final build = int.tryParse(match?.group(1) ?? '');
   if (build == null || build <= installedBuild) return null;
   var url = (json['html_url'] as String?) ?? '';
+  String? sha256;
+  var size = 0;
   for (final a in (json['assets'] as List? ?? const [])) {
     final m = a as Map;
     if ((m['name'] as String?)?.toLowerCase().endsWith('.apk') ?? false) {
       url = (m['browser_download_url'] as String?) ?? url;
+      final digest = m['digest'] as String?;
+      if (digest != null && digest.startsWith('sha256:')) sha256 = digest.substring(7);
+      size = (m['size'] as num?)?.toInt() ?? 0;
       break;
     }
   }
   if (url.isEmpty) return null;
-  return AppUpdate(build: build, url: url);
+  return AppUpdate(build: build, url: url, sha256: sha256, size: size);
 }
 
 /// Spør GitHub om det finnes en nyere versjon. Gir null ved ingen oppdatering, ingen nett eller
