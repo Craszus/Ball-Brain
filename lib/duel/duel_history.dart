@@ -4,6 +4,7 @@ import '../l10n/l10n.dart';
 import '../ui/football.dart';
 import '../ui/theme.dart';
 import 'duel_api.dart';
+import '../ui/snack.dart';
 
 const _lossColor = Color(0xFFFF6B6B);
 
@@ -138,7 +139,7 @@ class _DuelHistoryScreenState extends State<DuelHistoryScreen> {
     } on DuelError {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(content: Text('Krever internett. Sjekk nettet og prøv igjen.')));
+            appSnack('Krever internett. Sjekk nettet og prøv igjen.'));
       }
       return;
     }

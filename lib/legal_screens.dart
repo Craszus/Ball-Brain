@@ -65,9 +65,9 @@ class PrivacyScreen extends StatelessWidget {
             'lagrer, hvorfor, og hvilke rettigheter du har.',
         sections: [
           _Section('Hva vi lagrer',
-              'Spillernavn (kallenavn), land, valgt avatar, poeng, XP, nivå, rekorder og troféer. Vi ber ikke om ekte navn, e-post, telefonnummer, posisjon eller bilder av deg. Når du spiller mot andre (1v1, klubbkamp, dagens utfordring eller quizkveld), lagres svarene og resultatet. Er du med i en klubb, lagres medlemskapet. Spiller du mot noen med kode eller utfordring, eller legger du dem til selv, lagres de på vennelisten din. Du kan fjerne dem når som helst.'),
+              'Spillernavn (kallenavn), land, valgt avatar, poeng, XP, nivå, rekorder og troféer. Vi ber ikke om ekte navn, e-post, telefonnummer, posisjon eller bilder av deg. Når du spiller mot andre (1v1, klubbkamp, dagens utfordring, ukas quiz eller quizkveld), lagres svarene og resultatet. Er du med i en klubb, lagres medlemskapet. Spiller du mot noen med kode eller utfordring, eller legger du dem til selv, lagres de på vennelisten din. Du kan fjerne dem når som helst.'),
           _Section('Hvor dataene ligger',
-              'Kallenavn, land, poeng, spillerkortet (avatar, XP og troféer), klubbmedlemskap og resultater fra kamper, dagens utfordring og quizkvelder lagres hos vår databaseleverandør (Supabase) på servere i London (Storbritannia). Appen logger deg inn anonymt, uten e-post eller passord. Slår du på varsler, lagres også enhetens varsel-id, og varslene sendes via Google (Firebase).'),
+              'Kallenavn, land, poeng, spillerkortet (avatar, XP og troféer), klubbmedlemskap og resultater fra kamper, dagens utfordring, ukas quiz og quizkvelder lagres hos vår databaseleverandør (Supabase) på servere i London (Storbritannia). Appen logger deg inn anonymt, uten e-post eller passord. Slår du på varsler, lagres også enhetens varsel-id, og varslene sendes via Google (Firebase).'),
           _Section('Hva som bare ligger på telefonen',
               'Statistikken per tema, listen over spørsmål du har bommet på, innstillingene, om Pro er slått på og hvilke annonsevalg du har gjort ligger bare på din egen enhet.'),
           _Section('Quizkveld',

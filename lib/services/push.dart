@@ -10,6 +10,7 @@ import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'cloud.dart';
+import '../ui/snack.dart';
 
 /// Brukes til å vise varsler som kommer mens appen er åpen.
 final appMessengerKey = GlobalKey<ScaffoldMessengerState>();
@@ -62,7 +63,7 @@ class Push {
         final n = m.notification;
         if (n == null) return;
         appMessengerKey.currentState
-            ?.showSnackBar(SnackBar(content: Text('${n.title ?? ''}\n${n.body ?? ''}')));
+            ?.showSnackBar(appSnack('${n.title ?? ''}\n${n.body ?? ''}'));
       });
     } catch (_) {}
   }

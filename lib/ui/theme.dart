@@ -80,6 +80,19 @@ ThemeData buildTheme() {
         side: const BorderSide(color: AppColors.gold),
       ),
     ),
+    // småmeldinger: grønne med gullkant, svevende (utfordringer er gull, se ui/snack.dart)
+    snackBarTheme: SnackBarThemeData(
+      behavior: SnackBarBehavior.floating,
+      backgroundColor: AppColors.card,
+      elevation: 8,
+      contentTextStyle:
+          const TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.w800),
+      actionTextColor: AppColors.gold,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: const BorderSide(color: AppColors.gold, width: 2),
+      ),
+    ),
     progressIndicatorTheme: const ProgressIndicatorThemeData(color: AppColors.gold),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(

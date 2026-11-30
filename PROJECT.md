@@ -186,3 +186,6 @@ Skriv beslutninger som punkter her (`- Valgte X fordi Y`). Odin henter dem inn s
 - 2026-11-30: Spillerkort. Avatar, XP, nivå og troféer lastes opp og kan ses av andre innloggede spillere når de trykker på navnet. Verdiene meldes inn av telefonen og er bare til pynt; rangeringen bygger fortsatt på poeng serveren har regnet ut. Personvernteksten er oppdatert.
 - 2026-11-30: Utfordringer kan spilles samtidig. Den som tar imot kan vente i en ventesal; den andre får beskjed, og begge starter etter samme nedtelling. Å spille hver for seg innen 48 timer virker fortsatt.
 - 2026-11-30: Sorter rekkefølgen har to valg. «3 kort» gir +1/−1 poeng, teller ikke i rangeringen og gir ikke sorteringstroféene. «4–5 kort» er som før (+2/−1).
+- 2026-11-30: Ukas quiz: spørsmål fra forrige uke, ett forsøk, 20 sekunder per spørsmål, rettes på serveren, egen rangering. Norsk og engelsk. Starter avslått og slås av og på i Supabase (weekly_settings.enabled). Spørsmålene godkjennes av Jon og holdes utenfor GitHub.
+- 2026-11-30: Småmeldinger er grønne med gullkant og sentrert tekst; utfordringer er gull. «Du er utfordret!» og «… er klar!» vises som eget kort med de to spillerne mot hverandre.
+- 2026-11-30: Grafikk til utfordringskortene lages lokalt med Krea 2 i ComfyUI (assets/art/), uten personer, tekst eller logoer. Animasjonen lages i appen og spilles én gang.

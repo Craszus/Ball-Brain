@@ -14,6 +14,7 @@ import 'leaderboard_screen.dart';
 import 'services/cloud.dart';
 import 'ui/football.dart';
 import 'ui/theme.dart';
+import 'ui/snack.dart';
 
 String groupError(String key) => switch (key) {
       'not_found' => 'Fant ingen klubb med den koden.',
@@ -84,7 +85,7 @@ class _GroupsViewState extends State<GroupsView> {
     if (!mounted) return;
     if (r.group == null) {
       ScaffoldMessenger.of(context)
-          .showSnackBar(SnackBar(content: Text(groupError(r.error!))));
+          .showSnackBar(appSnack(groupError(r.error!)));
       return;
     }
     _reload();
@@ -248,7 +249,7 @@ class _GroupScreenState extends State<GroupScreen> {
                       text:
                           '${'Bli med i klubben min i Ball Brain!'.tr} ${'Kode'.tr}: ${g.code}'));
                   ScaffoldMessenger.of(context)
-                      .showSnackBar(SnackBar(content: Text('Kopiert')));
+                      .showSnackBar(appSnack('Kopiert'));
                 },
               ),
             ),

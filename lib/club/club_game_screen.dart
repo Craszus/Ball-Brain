@@ -12,6 +12,7 @@ import '../ui/trophy_celebration.dart';
 import 'club_api.dart';
 import 'club_badge.dart';
 import '../services/visibility.dart';
+import '../ui/snack.dart';
 
 String clockText(int ms) {
   final s = (ms / 1000).ceil().clamp(0, 1 << 30);
@@ -108,7 +109,7 @@ class _ClubGameScreenState extends State<ClubGameScreen> {
       await action();
     } on ClubError catch (e) {
       if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(clubError(e.key))));
+        ScaffoldMessenger.of(context).showSnackBar(appSnack(clubError(e.key)));
       }
     }
     await _load();

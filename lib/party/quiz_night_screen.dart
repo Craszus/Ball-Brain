@@ -15,6 +15,7 @@ import '../ui/theme.dart';
 import '../ui/trophy_celebration.dart';
 import 'quiz_night_api.dart';
 import '../services/visibility.dart';
+import '../ui/snack.dart';
 
 String nightError(String key) => switch (key) {
       'not_found' => 'Fant ingen quizkveld med den koden.',
@@ -27,7 +28,7 @@ String nightError(String key) => switch (key) {
     };
 
 void _snack(BuildContext context, String text) =>
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
+    ScaffoldMessenger.of(context).showSnackBar(appSnack(text));
 
 Future<void> _openNight(BuildContext context, QuizNightApi api, NightState state) =>
     Navigator.of(context).push(MaterialPageRoute<void>(

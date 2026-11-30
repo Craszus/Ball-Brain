@@ -464,3 +464,22 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Valg før sorteringsrunden: «3 kort» (lett) eller «4–5 kort» (som før). De tre kortene tas fra start, midt og slutt av en vanlig oppgave.
 - 3 kort: +1/−1 poeng, XP lokalt, ikke i rangeringen (serveren kontrollerer bare hele rekkefølgen), ingen sorteringstroféer. Teller for «Allrounder».
 - 147 tester grønne, analyse uten feil. Gitt ut som bygg 17 (APK og nett). Ikke prøvd på telefon.
+
+## 2026-11-30 (ukas quiz)
+- Bygget: supabase/weekly.sql, «Ukas quiz» på hovedmenyen (skjult til den er på), spilleskjerm og rangering, tools/make_weekly.py, docs/UKASQUIZ.md. Personvernteksten nevner ukas quiz. ukasquiz/ utelatt fra GitHub.
+- 151 tester grønne, analyse uten feil. SQL er IKKE kjørt eller prøvd mot serveren. Ikke committet eller gitt ut. Ingen spørsmål laget ennå.
+
+## 2026-11-30 (meldinger og utfordringsvindu)
+- Småmeldingene (tidligere hvite) er grønne med gullkant, svevende og sentrert. Utfordringsvarsler er gull med boksehanske og «Se»-knapp.
+- Nytt utfordringsvindu (lib/duel/challenge_card.dart): gullfelt, avatarene mot hverandre med «VS» og innsprett-animasjon, sentrerte knapper. Brukes også når motstanderen er klar.
+- 151 tester grønne, analyse uten feil. Ikke committet, gitt ut eller prøvd på telefon (ukas quiz venter også).
+
+## 2026-11-30 (grafikk og animasjon på utfordringskortene)
+- To bilder laget lokalt i ComfyUI (Krea 2 Turbo): boksehansker mot ball, og ball med fløyte (assets/art/, ca. 90 KB).
+- Animasjon: kortet spretter inn, bildet zoomer med blink og gnister, spillerne glir inn, «VS» spretter, hovedknappen pulserer. Gullvarselet har rund bildebrikke som rister. Av ved redusert bevegelse.
+- 151 tester grønne, analyse uten feil. Ikke committet, gitt ut eller prøvd på telefon.
+
+## 2026-11-30 (bygg 18)
+- supabase/weekly.sql kjørt og kontrollert med tilbakerullet test (av/på, ingen fasit til telefonen, for sent svar, ett forsøk, rangering, rettigheter). Ukas quiz står AVSLÅTT, ingen quiz lagt inn.
+- Gitt ut som bygg 18 (APK og nett): ukas quiz (skjult), nye småmeldinger og utfordringskort med grafikk og animasjon.
+- Ikke prøvd på ekte telefon.

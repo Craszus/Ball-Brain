@@ -24,6 +24,7 @@ import 'services/stats.dart';
 import 'ui/football.dart';
 import 'ui/theme.dart';
 import 'l10n/l10n.dart';
+import 'ui/snack.dart';
 
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
@@ -167,7 +168,7 @@ class SettingsScreen extends ConsumerWidget {
     final update = await checkForUpdate(force: true);
     if (!context.mounted) return;
     if (update == null) {
-      messenger.showSnackBar(SnackBar(content: Text('Du har den nyeste versjonen.')));
+      messenger.showSnackBar(appSnack('Du har den nyeste versjonen.'));
     } else {
       await showUpdateDialog(context, update);
     }
@@ -269,7 +270,7 @@ class SettingsScreen extends ConsumerWidget {
       await ref.read(learningProvider.notifier).reset();
       if (context.mounted) {
         ScaffoldMessenger.of(context)
-            .showSnackBar(const SnackBar(content: Text('Fremgangen er nullstilt')));
+            .showSnackBar(appSnack('Fremgangen er nullstilt'));
       }
     }
   }

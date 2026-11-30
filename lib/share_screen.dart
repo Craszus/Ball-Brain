@@ -6,6 +6,7 @@ import 'package:qr_flutter/qr_flutter.dart';
 import 'l10n/l10n.dart';
 import 'ui/football.dart';
 import 'ui/theme.dart';
+import 'ui/snack.dart';
 
 /// Lenken QR-koden peker til. Standard er siste utgave på GitHub (med APK til Android); den
 /// byttes til appens side i Google Play/App Store når appen er publisert, ved bygging med
@@ -85,7 +86,7 @@ class _ShareScreenState extends State<ShareScreen> {
             onPressed: () {
               Clipboard.setData(ClipboardData(text: '${'Spill Ball Brain med meg!'.tr} $url'));
               ScaffoldMessenger.of(context)
-                  .showSnackBar(SnackBar(content: Text('Kopiert')));
+                  .showSnackBar(appSnack('Kopiert'));
             },
             icon: const Icon(Icons.copy, size: 18),
             label: const Text('Kopier lenke'),

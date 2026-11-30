@@ -24,6 +24,7 @@ import 'player_sheet.dart';
 import 'challenge_alerts.dart';
 import 'duel_sync.dart';
 import '../services/visibility.dart';
+import '../ui/snack.dart';
 
 const _secondsPerQuestion = 15;
 
@@ -236,7 +237,7 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
 
   void _snack(String text) {
     if (!mounted) return;
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
+    ScaffoldMessenger.of(context).showSnackBar(appSnack(text));
   }
 
   // --- Starte og vente ----------------------------------------------------

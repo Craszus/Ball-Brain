@@ -11,6 +11,7 @@ import 'club_badge.dart';
 import 'club_game_screen.dart';
 import 'club_table_screen.dart';
 import '../services/visibility.dart';
+import '../ui/snack.dart';
 
 /// Øverst på klubbskjermen: skjold, resultater, utfordringskode og klubbkampene.
 class ClubSection extends StatefulWidget {
@@ -66,7 +67,7 @@ class _ClubSectionState extends State<ClubSection> {
   }
 
   void _snack(String text) {
-    if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
+    if (mounted) ScaffoldMessenger.of(context).showSnackBar(appSnack(text));
   }
 
   Future<void> _editLook(ClubInfo club) async {

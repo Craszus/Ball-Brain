@@ -27,6 +27,7 @@ import 'ui/theme.dart';
 import 'ui/card_sync.dart';
 import 'ui/trophy_celebration.dart';
 import 'update_prompt.dart';
+import 'weekly/weekly_strip.dart';
 import 'l10n/l10n.dart';
 
 /// Hovedmeny i stilen «Premium Nattkamp / Stadion-gull».
@@ -139,6 +140,8 @@ class HomeScreen extends ConsumerWidget {
                     open(const RulesQuizScreen());
                   },
                 ),
+                // skjult til den er slått på på serveren
+                const WeeklyStrip(),
               ],
             ),
           ),

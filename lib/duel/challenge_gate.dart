@@ -1,10 +1,9 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../club/club_api.dart';
-import '../l10n/l10n.dart';
 import '../services/push.dart';
 import '../services/cloud.dart';
 import 'challenge_alerts.dart';
@@ -13,34 +12,46 @@ import 'duel_prefs.dart';
 import 'duel_screen.dart';
 import 'duel_sync.dart';
 import '../services/visibility.dart';
+import '../services/profile.dart';
+import '../ui/snack.dart';
+import 'challenge_card.dart';
 
-/// «Du er utfordret»-dialogen: [names] er de som venter på svar fra deg.
-Future<String?> showChallengeDialog(BuildContext context, List<String> names) {
+/// «Du er utfordret»-vinduet: [names] er de som venter på svar fra deg.
+Future<String?> showChallengeDialog(BuildContext context, List<String> names,
+    {String? opponentId, Avatar? me}) {
   return showDialog<String>(
     context: context,
-    builder: (ctx) => AlertDialog(
-      title: const Text('Du er utfordret!'),
-      content: Text('${names.take(3).join(', ')} har utfordret deg til 1v1.'),
-      actions: [
-        TextButton(onPressed: () => Navigator.pop(ctx, 'decline'), child: const Text('Avslå')),
-        TextButton(onPressed: () => Navigator.pop(ctx, 'later'), child: const Text('Senere')),
-        FilledButton(onPressed: () => Navigator.pop(ctx, 'play'), child: const Text('Spill nå')),
+    builder: (ctx) => ChallengeCard(
+      title: 'Du er utfordret!',
+      message: '${names.take(3).join(', ')} har utfordret deg til 1v1.',
+      opponent: names.isEmpty ? '?' : names.first,
+      opponentId: opponentId,
+      me: me,
+      actionLabel: 'Spill nå',
+      onAction: () => Navigator.pop(ctx, 'play'),
+      secondary: [
+        ('Senere', () => Navigator.pop(ctx, 'later')),
+        ('Avslå', () => Navigator.pop(ctx, 'decline')),
       ],
     ),
   );
 }
 
-/// «Motstanderen er klar»-dialogen: den andre sitter i ventesalen.
-Future<bool> showReadyDialog(BuildContext context, String name) async {
+/// «Motstanderen er klar»-vinduet: den andre sitter i ventesalen.
+Future<bool> showReadyDialog(BuildContext context, String name,
+    {String? opponentId, Avatar? me}) async {
   final join = await showDialog<bool>(
     context: context,
-    builder: (ctx) => AlertDialog(
-      title: Text('$name er klar!'),
-      content: const Text('Vil du starte duellen sammen nå?'),
-      actions: [
-        TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Senere')),
-        FilledButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Bli med nå')),
-      ],
+    builder: (ctx) => ChallengeCard(
+      title: '$name er klar!',
+      art: kickoffArt,
+      message: 'Vil du starte duellen sammen nå?',
+      opponent: name,
+      opponentId: opponentId,
+      me: me,
+      actionLabel: 'Bli med nå',
+      onAction: () => Navigator.pop(ctx, true),
+      secondary: [('Senere', () => Navigator.pop(ctx, false))],
     ),
   );
   return join == true;
@@ -156,7 +167,9 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
     if (fresh.isNotEmpty && !_asking && ModalRoute.of(context)?.isCurrent == true) {
       await _ask(fresh);
     } else if (fresh.isNotEmpty) {
-      _banner('${fresh.first.opponent} har utfordret deg til 1v1.');
+      final nav = Navigator.of(context);
+      _challengeBanner('${fresh.first.opponent} har utfordret deg til 1v1.',
+          () => nav.push(MaterialPageRoute<void>(builder: (_) => const DuelScreen())));
     } else if (results.isNotEmpty && ModalRoute.of(context)?.isCurrent != false) {
       final r = results.first;
       _banner(r.isDeclined ? '${r.opponent} avslo utfordringen.' : 'Resultatet mot ${r.opponent} er klart.');
@@ -180,17 +193,19 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
     void join() => nav.push(MaterialPageRoute<void>(builder: (_) => DuelScreen(join: item)));
     if (!_asking && ModalRoute.of(context)?.isCurrent == true) {
       _asking = true;
-      final yes = await showReadyDialog(context, item.opponent);
+      final yes = await showReadyDialog(context, item.opponent,
+          opponentId: item.opponentId, me: ref.read(profileProvider).avatar);
       _asking = false;
       if (yes && mounted) join();
     } else {
-      _banner('${item.opponent} er klar til duell.', join);
+      _challengeBanner('${item.opponent} er klar til duell.', join);
     }
   }
 
   Future<void> _ask(List<DuelListItem> incoming) async {
     _asking = true;
-    final choice = await showChallengeDialog(context, [for (final i in incoming) i.opponent]);
+    final choice = await showChallengeDialog(context, [for (final i in incoming) i.opponent],
+        opponentId: incoming.first.opponentId, me: ref.read(profileProvider).avatar);
     _asking = false;
     if (!mounted) return;
     if (choice == 'play') {
@@ -203,17 +218,14 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
     }
   }
 
-  void _banner(String text, [VoidCallback? open]) {
+  void _banner(String text) {
     final nav = Navigator.of(context);
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      content: Text(text),
-      duration: const Duration(seconds: 7),
-      action: SnackBarAction(
-        label: 'Se'.tr,
-        onPressed: open ?? () => nav.push(MaterialPageRoute(builder: (_) => const DuelScreen())),
-      ),
-    ));
+    ScaffoldMessenger.of(context).showSnackBar(appSnack(text,
+        onOpen: () => nav.push(MaterialPageRoute<void>(builder: (_) => const DuelScreen()))));
   }
+
+  void _challengeBanner(String text, VoidCallback open) =>
+      ScaffoldMessenger.of(context).showSnackBar(challengeSnack(text, onOpen: open));
 
   @override
   Widget build(BuildContext context) => widget.child;

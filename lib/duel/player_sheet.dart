@@ -11,6 +11,7 @@ import '../ui/trophy_badge.dart';
 import 'duel_api.dart';
 import 'duel_screen.dart' show duelError;
 import 'friends_api.dart';
+import '../ui/snack.dart';
 
 /// Vinduet som kommer når man trykker på et navn: spillerkortet (avatar, nivå, troféer),
 /// utfordring og venn.
@@ -94,7 +95,7 @@ class _PlayerSheetState extends State<_PlayerSheet> {
       if (!mounted) return;
       Navigator.pop(context);
       widget.messenger.showSnackBar(
-          SnackBar(content: Text('Utfordring sendt til ${widget.name}.')));
+          appSnack('Utfordring sendt til ${widget.name}.'));
     } on DuelError catch (e) {
       // i selve vinduet, så meldingen ikke havner bak det
       if (mounted) {
