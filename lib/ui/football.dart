@@ -172,7 +172,10 @@ class PitchScaffold extends StatelessWidget {
             backgroundColor: Colors.transparent,
             appBar: title == null
                 ? null
-                : AppBar(title: Text(title!.toUpperCase()), actions: actions),
+                : AppBar(
+                    // lange overskrifter krympes i stedet for å klippes med «…»
+                    title: FittedBox(fit: BoxFit.scaleDown, child: Text(title!.toUpperCase())),
+                    actions: actions),
             body: SafeArea(child: wide ? body : CenteredContent(child: body)),
           ),
         ],

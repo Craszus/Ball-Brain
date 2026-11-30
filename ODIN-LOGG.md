@@ -449,3 +449,6 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Gitt ut som bygg 13 (APK) og ny nettversjon: ny Kamper-meny og venneliste, pokalfeiring, grønt/rødt i sorteringen. Ikke prøvd på telefon.
 - Spillerkort (supabase/player_cards.sql, lib/services/player_card.dart): trykk på en spiller i rangering, dagens rangering, klubb eller venneliste viser avatar, nivå, troféer, rangeringspoeng og 1v1-seiere. 136 tester grønne. SQL-en er ikke kjørt, og ikke gitt ut.
 - player_cards.sql kjørt i Supabase og kontrollert med en prøve som ble rullet tilbake (bare eget kort kan endres, for store kort avvises, ingen tilgang uten innlogging). Gitt ut som bygg 14 (APK og nettversjon). Ikke prøvd på telefon.
+- Spillerbilder: fem hadde feil utsnitt (fire fikk standardutsnittet fordi ansiktet ikke ble funnet, ett traff skjortekragen). Kuttet på nytt fra samme Commons-bilder. Alle 256 er sett gjennom. Ikke gitt ut. Merk: tools/bundle_media.py --alle vil bruke utsnittene i players.json.
+- Lange overskrifter (f.eks. «Gjett spilleren») krympes nå til de får plass, i stedet for å klippes. 137 tester grønne. Ikke gitt ut.
+- Gitt ut som bygg 15 (APK og nettversjon): fem rettede spillerbilder og overskrifter som ikke klippes.

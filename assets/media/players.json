@@ -1770,8 +1770,8 @@
   "pos": "UT",
   "crop": {
    "cx": 0.5,
-   "cy": 0.25,
-   "s": 0.7
+   "cy": 0.334,
+   "s": 1.0
   },
   "file": "assets/media/img/players/andrea-pirlo.jpg"
  },
@@ -3978,7 +3978,7 @@
   "pos": "UT",
   "crop": {
    "cx": 0.5,
-   "cy": 0.6667,
+   "cy": 0.345,
    "s": 1.0
   },
   "file": "assets/media/img/players/gary-lineker.jpg"
@@ -4218,8 +4218,8 @@
   "pos": "UT",
   "crop": {
    "cx": 0.5,
-   "cy": 0.25,
-   "s": 0.7
+   "cy": 0.31,
+   "s": 0.92
   },
   "file": "assets/media/img/players/miroslav-klose.jpg"
  },
@@ -4409,9 +4409,9 @@
   },
   "pos": "UT",
   "crop": {
-   "cx": 0.5,
-   "cy": 0.25,
-   "s": 0.7
+   "cx": 0.49,
+   "cy": 0.348,
+   "s": 0.93
   },
   "file": "assets/media/img/players/claude-makelele.jpg"
  },
@@ -4625,9 +4625,9 @@
   },
   "pos": "UT",
   "crop": {
-   "cx": 0.5,
-   "cy": 0.25,
-   "s": 0.7
+   "cx": 0.62,
+   "cy": 0.267,
+   "s": 0.8
   },
   "file": "assets/media/img/players/gabriel-batistuta.jpg"
  },
