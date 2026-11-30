@@ -30,6 +30,22 @@ Future<String?> showChallengeDialog(BuildContext context, List<String> names) {
   );
 }
 
+/// «Motstanderen er klar»-dialogen: den andre sitter i ventesalen.
+Future<bool> showReadyDialog(BuildContext context, String name) async {
+  final join = await showDialog<bool>(
+    context: context,
+    builder: (ctx) => AlertDialog(
+      title: Text('$name er klar!'),
+      content: const Text('Vil du starte duellen sammen nå?'),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Senere')),
+        FilledButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Bli med nå')),
+      ],
+    ),
+  );
+  return join == true;
+}
+
 /// Legges rundt hovedmenyen: sjekker ved oppstart om noen har utfordret deg (dialog), og gir
 /// beskjed når det skjer noe mens appen er åpen (ny utfordring, eller resultatet er klart).
 class ChallengeGate extends ConsumerStatefulWidget {
@@ -49,6 +65,7 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
   Timer? _poll; // reserve hvis sanntidsvarslingen ikke kommer fram
   final Set<String> _known = {}; // innkommende vi allerede har sagt fra om
   final Set<String> _announced = {}; // resultater/avslag vi allerede har sagt fra om
+  final Set<String> _waiting = {}; // motstandere som venter, og som vi har sagt fra om
   bool _primed = false;
 
   @override
@@ -107,6 +124,17 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
         .read(challengeAlertsProvider.notifier)
         .setIncoming([for (final i in incoming) i.opponent]);
     _checkClubs();
+    // En som venter på meg går foran alt annet
+    final ready = [for (final i in items) if (i.oppReady) i];
+    _waiting.retainAll([for (final i in ready) i.id]);
+    final newReady = [for (final i in ready) if (!_waiting.contains(i.id)) i];
+    _waiting.addAll(newReady.map((i) => i.id));
+    if (newReady.isNotEmpty) {
+      _known.addAll(incoming.map((i) => i.id));
+      _primed = true;
+      await _offer(newReady.first);
+      return;
+    }
     final fresh = [for (final i in incoming) if (!_known.contains(i.id)) i];
     _known.addAll(incoming.map((i) => i.id));
 
@@ -147,6 +175,19 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
 
   bool _asking = false;
 
+  Future<void> _offer(DuelListItem item) async {
+    final nav = Navigator.of(context);
+    void join() => nav.push(MaterialPageRoute<void>(builder: (_) => DuelScreen(join: item)));
+    if (!_asking && ModalRoute.of(context)?.isCurrent == true) {
+      _asking = true;
+      final yes = await showReadyDialog(context, item.opponent);
+      _asking = false;
+      if (yes && mounted) join();
+    } else {
+      _banner('${item.opponent} er klar til duell.', join);
+    }
+  }
+
   Future<void> _ask(List<DuelListItem> incoming) async {
     _asking = true;
     final choice = await showChallengeDialog(context, [for (final i in incoming) i.opponent]);
@@ -162,14 +203,14 @@ class _ChallengeGateState extends ConsumerState<ChallengeGate> with WidgetsBindi
     }
   }
 
-  void _banner(String text) {
+  void _banner(String text, [VoidCallback? open]) {
     final nav = Navigator.of(context);
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(
       content: Text(text),
       duration: const Duration(seconds: 7),
       action: SnackBarAction(
         label: 'Se'.tr,
-        onPressed: () => nav.push(MaterialPageRoute(builder: (_) => const DuelScreen())),
+        onPressed: open ?? () => nav.push(MaterialPageRoute(builder: (_) => const DuelScreen())),
       ),
     ));
   }

@@ -127,6 +127,8 @@ class DuelListItem {
     required this.expiresMs,
     this.opponentId,
     this.finishedMs,
+    this.canTogether = false,
+    this.oppReady = false,
   });
 
   final String id;
@@ -142,6 +144,12 @@ class DuelListItem {
   final int? expiresMs;
   final String? opponentId;
   final int? finishedMs;
+
+  /// Ingen har startet, så de to kan fortsatt begynne samtidig.
+  final bool canTogether;
+
+  /// Motstanderen sitter i ventesalen og venter på meg akkurat nå.
+  final bool oppReady;
 
   bool get isActive => status == 'active';
   bool get isFinished => status == 'finished';
@@ -169,6 +177,8 @@ class DuelListItem {
         expiresMs: (j['expires_ms'] as num?)?.toInt(),
         opponentId: j['opponent_id'] as String?,
         finishedMs: (j['finished_ms'] as num?)?.toInt(),
+        canTogether: j['can_together'] == true,
+        oppReady: j['opp_ready'] == true,
       );
 }
 
@@ -222,7 +232,8 @@ class DuelApi {
         'not_accepting',
         'too_many',
         'already_played',
-        'already'
+        'already',
+        'opp_started'
       ]) {
         if (e.message.contains(k)) throw DuelError(k);
       }
@@ -271,6 +282,18 @@ class DuelApi {
   /// Starter min egen runde i en utfordring (nedtelling på 4 sekunder).
   static Future<DuelSummary> startMine(String id) async =>
       _sum(await _rpc('duel_start_mine', {'p_id': id}));
+
+  /// Jeg er klar til å spille sammen. Kalles jevnlig mens jeg venter; når begge er der, får
+  /// sammendraget en felles starttid (`startsMs`).
+  static Future<DuelSummary> ready(String id) async =>
+      _sum(await _rpc('duel_ready', {'p_id': id}));
+
+  /// Går ut av ventesalen.
+  static Future<void> unready(String id) async {
+    try {
+      await _rpc('duel_unready', {'p_id': id});
+    } catch (_) {}
+  }
 
   /// Mine utfordringer og ferdige kamper siste 14 dager.
   static Future<List<DuelListItem>> myDuels() async {

@@ -20,6 +20,7 @@ class DuelMenu extends StatelessWidget {
     required this.friends,
     required this.clubInvites,
     required this.onPlay,
+    required this.onTogether,
     required this.onDecline,
     required this.onRemove,
     required this.onQuickMatch,
@@ -36,7 +37,11 @@ class DuelMenu extends StatelessWidget {
 
   /// Klubbkamper klubben min er utfordret til.
   final int clubInvites;
+  /// Spill min runde nå.
   final void Function(DuelListItem) onPlay;
+
+  /// Gå i ventesalen og start samtidig med den andre.
+  final void Function(DuelListItem) onTogether;
   final void Function(DuelListItem) onDecline;
   final void Function(DuelListItem) onRemove;
   final VoidCallback onQuickMatch;
@@ -71,6 +76,37 @@ class DuelMenu extends StatelessWidget {
         ),
       );
 
+  /// Fortsatt mulig å starte samtidig: spør hvordan. Ellers er det bare å spille.
+  void _choose(BuildContext context, DuelListItem i) {
+    if (!i.canTogether) return onPlay(i);
+    showModalBottomSheet<void>(
+      context: context,
+      backgroundColor: AppColors.card,
+      builder: (ctx) => SafeArea(
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          ListTile(
+            leading: const Icon(Icons.people, color: AppColors.gold),
+            title: const Text('Spill sammen'),
+            subtitle: Text('${i.opponent} får beskjed, og dere starter samtidig.'),
+            onTap: () {
+              Navigator.pop(ctx);
+              onTogether(i);
+            },
+          ),
+          ListTile(
+            leading: const Icon(Icons.person, color: AppColors.gold),
+            title: const Text('Spill alene nå'),
+            subtitle: Text('${i.opponent} spiller senere.'),
+            onTap: () {
+              Navigator.pop(ctx);
+              onPlay(i);
+            },
+          ),
+        ]),
+      ),
+    );
+  }
+
   Widget _incoming(DuelListItem i) {
     final left = i.timeLeft();
     return Card(
@@ -85,7 +121,7 @@ class DuelMenu extends StatelessWidget {
             const Icon(Icons.sports_mma, color: AppColors.gold),
             const SizedBox(width: 10),
             Expanded(
-              child: Text('${i.opponent} utfordrer deg',
+              child: Text(i.oppReady ? '${i.opponent} er klar nå!' : '${i.opponent} utfordrer deg',
                   style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
             ),
           ]),
@@ -93,18 +129,34 @@ class DuelMenu extends StatelessWidget {
             Text('Utløper om ${left.inHours.clamp(0, 48)} t',
                 style: const TextStyle(color: AppColors.textSecondary, fontSize: 13)),
           const SizedBox(height: 10),
-          FilledButton.icon(
-            onPressed: () => onPlay(i),
-            icon: const Icon(Icons.play_arrow),
-            label: const Text('Spill nå'),
-          ),
-          TextButton(onPressed: () => onDecline(i), child: const Text('Avslå')),
+          if (i.oppReady)
+            FilledButton.icon(
+              onPressed: () => onTogether(i),
+              icon: const Icon(Icons.play_arrow),
+              label: const Text('Bli med nå'),
+            )
+          else if (i.canTogether) ...[
+            FilledButton.icon(
+              onPressed: () => onTogether(i),
+              icon: const Icon(Icons.people),
+              label: const Text('Godta og spill sammen'),
+            ),
+            const SizedBox(height: 8),
+            OutlinedButton(onPressed: () => onPlay(i), child: const Text('Spill alene nå')),
+          ] else
+            FilledButton.icon(
+              onPressed: () => onPlay(i),
+              icon: const Icon(Icons.play_arrow),
+              label: const Text('Spill nå'),
+            ),
+          if (i.incoming)
+            TextButton(onPressed: () => onDecline(i), child: const Text('Avslå')),
         ]),
       ),
     );
   }
 
-  Widget _ongoing(DuelListItem i) {
+  Widget _ongoing(BuildContext context, DuelListItem i) {
     final String title;
     String? sub;
     var canPlay = false;
@@ -138,7 +190,9 @@ class DuelMenu extends StatelessWidget {
             ),
             if (canPlay)
               FilledButton(
-                  style: _compactFilled, onPressed: () => onPlay(i), child: const Text('Spill')),
+                  style: _compactFilled,
+                  onPressed: () => _choose(context, i),
+                  child: const Text('Spill')),
             IconButton(
               onPressed: () => onRemove(i),
               tooltip: remove.tr,
@@ -182,21 +236,26 @@ class DuelMenu extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final incoming = [for (final i in items) if (i.needsMyAnswer) i];
-    final ongoing = [for (final i in items) if (!i.isFinished && !i.needsMyAnswer) i].take(8).toList();
+    // øverst: de der den andre venter på meg akkurat nå, så de jeg må svare på
+    bool urgent(DuelListItem i) => i.needsMyAnswer || i.oppReady;
+    final incoming = [
+      for (final i in items) if (i.oppReady) i,
+      for (final i in items) if (i.needsMyAnswer && !i.oppReady) i,
+    ];
+    final ongoing = [for (final i in items) if (!i.isFinished && !urgent(i)) i].take(8).toList();
     final list = friends;
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
       children: [
         if (incoming.isNotEmpty) ...[
-          _heading('Du er utfordret!'),
+          _heading(incoming.first.oppReady ? 'Klar til avspark!' : 'Du er utfordret!'),
           for (final i in incoming) _incoming(i),
         ],
         if (clubInvites > 0)
           _choice(Icons.shield, 'Klubben din er utfordret', 'Trykk for å se og svare', onClubs),
         if (ongoing.isNotEmpty) ...[
           _heading('Pågår'),
-          for (final i in ongoing) _ongoing(i),
+          for (final i in ongoing) _ongoing(context, i),
         ],
         _heading('Ny kamp'),
         _choice(Icons.bolt, 'Tilfeldig motstander', 'Spill nå mot en annen som venter',

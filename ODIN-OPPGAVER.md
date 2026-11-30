@@ -62,3 +62,5 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] Spillerkort: trykk på en spiller i rangeringene og se avatar, nivå og troféer
 - [x] Spillerkort: kjøre supabase/player_cards.sql i Supabase og gi ut
 - [x] Rette feilkuttede spillerbilder (Pirlo, Klose, Makélélé, Batistuta, Lineker)
+- [x] Felles start på utfordringer: databasen, varselfunksjonen og bygg 16 er gitt ut
+- [ ] Prøv felles start og «… er klar!»-varselet med to telefoner

@@ -41,12 +41,18 @@ String duelError(String key) => switch (key) {
       'too_many' => 'Du har allerede fem åpne utfordringer.',
       'already' => 'Du har allerede en åpen utfordring til denne spilleren.',
       'already_played' => 'Du har allerede spilt denne utfordringen.',
+      'opp_started' => 'Motstanderen har allerede startet. Spill din runde når du vil.',
+      'not_active' => 'Kampen ble avbrutt.',
       _ => 'Krever internett. Sjekk nettet og prøv igjen.',
     };
 
 /// 1v1: to spillere får de samme ti spørsmålene. Serveren styrer tid, poeng og vinner.
 class DuelScreen extends ConsumerStatefulWidget {
-  const DuelScreen({super.key, this.initialTab = 0, this.friendsApi = const FriendsApi()});
+  const DuelScreen(
+      {super.key, this.initialTab = 0, this.friendsApi = const FriendsApi(), this.join});
+
+  /// En utfordring der den andre venter: bli med med en gang skjermen åpnes.
+  final DuelListItem? join;
 
   final FriendsApi friendsApi;
 
@@ -79,11 +85,20 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
   void Function()? _unwatch;
   bool _refreshing = false;
 
+  /// Motstanderen når kampen er en utfordring vi starter samtidig (ellers null).
+  String? _together;
+  Timer? _heartbeat;
+  bool _starting = false;
+
   @override
   void initState() {
     super.initState();
     _loadList();
     _loadFriends();
+    final join = widget.join;
+    if (join != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _playTogether(join));
+    }
     // Utfordringer kan komme eller bli ferdige mens menyen er åpen
     _listTimer = Timer.periodic(const Duration(seconds: 6), (_) {
       if (_phase != _Phase.menu || !appVisible()) return;
@@ -95,6 +110,8 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
   @override
   void dispose() {
     _listTimer?.cancel();
+    final id = _d?.id;
+    if (_phase == _Phase.lobby && _together != null && id != null) DuelApi.unready(id);
     _stopAll();
     super.dispose();
   }
@@ -133,8 +150,37 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
     await _loadList();
   }
 
+  /// Spill min runde nå, uten å vente på den andre.
   Future<void> _playChallenge(DuelListItem item) async {
     await _begin(() => DuelApi.startMine(item.id));
+  }
+
+  /// Ta imot og start samtidig: går i ventesalen til den andre også er der.
+  Future<void> _playTogether(DuelListItem item) async {
+    if (!mounted) return;
+    _together = item.opponent;
+    await _begin(() => DuelApi.ready(item.id));
+  }
+
+  Future<void> _beat() async {
+    final d = _d;
+    if (d == null || _phase != _Phase.lobby || !appVisible()) return;
+    try {
+      final next = await DuelApi.ready(d.id);
+      if (!mounted || _phase != _Phase.lobby || next.startsMs == null) return;
+      await _countdown(next);
+    } on DuelError catch (e) {
+      if (e.key != 'offline' && _phase == _Phase.lobby) _toMenu(e.key);
+    }
+  }
+
+  /// Ventesalen: slutt å vente og spill alene.
+  Future<void> _playAlone() async {
+    final id = _d?.id;
+    if (id == null) return;
+    _stopAll();
+    _together = null;
+    await _begin(() => DuelApi.startMine(id));
   }
 
   Future<void> _removeChallenge(DuelListItem item, {bool decline = false}) async {
@@ -163,8 +209,9 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
   void _stopAll() {
     _ticker?.cancel();
     _poll?.cancel();
+    _heartbeat?.cancel();
     _unwatch?.call();
-    _ticker = _poll = null;
+    _ticker = _poll = _heartbeat = null;
     _unwatch = null;
   }
 
@@ -174,6 +221,7 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
     setState(() {
       _phase = _Phase.menu;
       _d = null;
+      _together = null;
       _qs = const [];
       _qi = 0;
       _picked = null;
@@ -255,6 +303,7 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
     if (!mounted) {
       // gikk tilbake mens vi søkte: ikke la en motstander bli koblet til en tom plass
       if (d.status == 'waiting') await DuelApi.cancel(d.id);
+      if (_together != null && d.startsMs == null) await DuelApi.unready(d.id);
       return;
     }
     _d = d;
@@ -264,7 +313,11 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
     _poll = Timer.periodic(const Duration(seconds: 2), (_) {
       if (appVisible()) _refresh();
     });
-    if (d.isActive) {
+    if (d.isActive && d.isChallenge && d.startsMs == null) {
+      setState(() => _phase = _Phase.lobby);
+      _heartbeat?.cancel();
+      _heartbeat = Timer.periodic(const Duration(seconds: 4), (_) => _beat());
+    } else if (d.isActive) {
       await _countdown(d);
     } else if (d.isFinished) {
       setState(() => _phase = _Phase.done);
@@ -274,6 +327,10 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
   }
 
   Future<void> _countdown(DuelSummary d) async {
+    // både hjerteslaget og sanntidsvarselet kan oppdage starten
+    if (_starting) return;
+    _starting = true;
+    _heartbeat?.cancel();
     try {
       final qs = await DuelApi.questions(d.id);
       if (!mounted) return;
@@ -286,6 +343,8 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
     } on DuelError catch (e) {
       _toMenu(e.key);
       return;
+    } finally {
+      _starting = false;
     }
     _ticker?.cancel();
     _ticker = Timer.periodic(const Duration(milliseconds: 100), (_) {
@@ -322,7 +381,7 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
       }
       final before = _phase;
       setState(() => _d = d);
-      if (before == _Phase.lobby && d.isActive) {
+      if (before == _Phase.lobby && d.isActive && (!d.isChallenge || d.startsMs != null)) {
         await _countdown(d);
       } else if ((before == _Phase.waitOpp || before == _Phase.play) && d.isFinished) {
         _finish();
@@ -443,6 +502,11 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
   Future<void> _confirmLeave() async {
     if (_phase == _Phase.lobby) {
       final id = _d?.id;
+      if (_together != null) {
+        _toMenu();
+        if (id != null) await DuelApi.unready(id);
+        return;
+      }
       if (id != null) await DuelApi.cancel(id);
       if (mounted) Navigator.of(context).pop();
       return;
@@ -522,6 +586,7 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
             friends: _friends,
             clubInvites: alerts.clubs,
             onPlay: _playChallenge,
+            onTogether: _playTogether,
             onDecline: (i) => _removeChallenge(i, decline: true),
             onRemove: _removeChallenge,
             onQuickMatch: () => _begin(DuelApi.find),
@@ -545,7 +610,32 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
     ));
   }
 
+  Widget _togetherLobby(String name) {
+    return Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(24),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          const CircularProgressIndicator(),
+          const SizedBox(height: 20),
+          Text('Venter på at $name blir med …',
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
+          const SizedBox(height: 12),
+          Text('$name får beskjed. Bli på denne skjermen, så starter dere samtidig.',
+              textAlign: TextAlign.center,
+              style: const TextStyle(color: AppColors.textSecondary, height: 1.5)),
+          const SizedBox(height: 24),
+          GoldButton(label: 'Spill uten å vente', onPressed: _playAlone),
+          const SizedBox(height: 10),
+          OutlinedButton(onPressed: _confirmLeave, child: const Text('Avbryt')),
+        ]),
+      ),
+    );
+  }
+
   Widget _lobby() {
+    final together = _together;
+    if (together != null) return _togetherLobby(together);
     final code = _d?.code;
     return Center(
       child: SingleChildScrollView(
@@ -698,7 +788,7 @@ class _DuelScreenState extends ConsumerState<DuelScreen> {
 
   Widget _waiting() {
     final opp = _d?.opp;
-    if (_d?.isChallenge ?? false) {
+    if ((_d?.isChallenge ?? false) && _together == null) {
       return Center(
         child: Padding(
           padding: const EdgeInsets.all(24),

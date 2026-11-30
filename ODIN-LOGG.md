@@ -452,3 +452,10 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Spillerbilder: fem hadde feil utsnitt (fire fikk standardutsnittet fordi ansiktet ikke ble funnet, ett traff skjortekragen). Kuttet på nytt fra samme Commons-bilder. Alle 256 er sett gjennom. Ikke gitt ut. Merk: tools/bundle_media.py --alle vil bruke utsnittene i players.json.
 - Lange overskrifter (f.eks. «Gjett spilleren») krympes nå til de får plass, i stedet for å klippes. 137 tester grønne. Ikke gitt ut.
 - Gitt ut som bygg 15 (APK og nettversjon): fem rettede spillerbilder og overskrifter som ikke klippes.
+
+## 2026-11-30 (felles start på utfordringer)
+- Mottakeren av en utfordring kan velge «Godta og spill sammen» eller «Spill alene nå». Utfordreren kan velge det samme på «Spill».
+- Ventesal: den andre får dialog/banner i appen og pushvarsel («… er klar!»), og trykker «Bli med nå». Begge får samme start 5 sekunder frem.
+- Nytt: supabase/duel_together.sql, hendelsen «ready» i notify-duel, 15 tekster på alle språk, test/together_test.dart. 144 tester grønne, analyse uten feil.
+- supabase/duel_together.sql er kjørt og kontrollert mot serveren (tilbakerullet test: venting, felles start 5 s frem, utløpt venting, «motstanderen har startet», ingen tilgang for fremmede). notify-duel er utgitt på nytt og svarer. Gitt ut som bygg 16 (APK og nett).
+- Ikke prøvd: selve flyten og push-varselet «… er klar!» mellom to telefoner. Nettversjonen har ikke push.

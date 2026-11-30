@@ -65,6 +65,7 @@ void main() {
           friends: const [Friend(id: 'id-Ola', name: 'Ola', wins: 2, losses: 1)],
           clubInvites: 0,
           onPlay: (i) => played.add(i.opponent),
+          onTogether: (_) {},
           onDecline: (i) => declined.add(i.opponent),
           onRemove: (_) {},
           onQuickMatch: () {},
