@@ -268,7 +268,7 @@ class _GroupScreenState extends State<GroupScreen> {
           ),
           const Padding(
             padding: EdgeInsets.only(bottom: 4),
-            child: Text('Trykk på et navn for å utfordre eller legge til som venn.',
+            child: Text('Trykk på et navn for å se spilleren og utfordre.',
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 13, color: AppColors.textSecondary)),
           ),
@@ -289,9 +289,7 @@ class _GroupScreenState extends State<GroupScreen> {
               return Column(children: [
                 for (final r in rows)
                   LeaderboardTile(r,
-                      onTap: r.isMe || r.userId.isEmpty
-                          ? null
-                          : () => _player(r.userId, r.username),
+                      onTap: r.userId.isEmpty ? null : () => _player(r.userId, r.username),
                       trailingAction: r.isMe || r.userId.isEmpty
                           ? null
                           : IconButton(

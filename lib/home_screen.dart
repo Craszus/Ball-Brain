@@ -24,6 +24,7 @@ import 'ui/icon_tile.dart';
 import 'ui/level_card.dart';
 import 'ui/pro_frame.dart';
 import 'ui/theme.dart';
+import 'ui/card_sync.dart';
 import 'ui/trophy_celebration.dart';
 import 'update_prompt.dart';
 import 'l10n/l10n.dart';
@@ -269,7 +270,8 @@ class HomeScreen extends ConsumerWidget {
     // Liggende (nettbrett): toppen til venstre og spillknappene til høyre
     final sideBySide = size.width > size.height && size.width >= 700;
 
-    return UpdateGate(
+    return CardSync(
+      child: UpdateGate(
       child: ChallengeGate(
         child: TrophyWatcher(
         child: PitchScaffold(
@@ -296,6 +298,7 @@ class HomeScreen extends ConsumerWidget {
                 ),
         ),
         ),
+      ),
       ),
     );
   }

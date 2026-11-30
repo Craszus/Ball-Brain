@@ -148,7 +148,8 @@ class Cloud {
           username: j['username'] as String,
           country: (j['country_code'] as String?) ?? '',
           total: (j['total'] as num).toInt(),
-          isMe: j['user_id'] == me);
+          isMe: j['user_id'] == me,
+          userId: (j['user_id'] as String?) ?? '');
       final top = await c.rpc('leaderboard', params: {'p_country': country, 'p_limit': 50});
       final mine = await c.rpc('leaderboard_me', params: {'p_country': country});
       return LeaderboardData(

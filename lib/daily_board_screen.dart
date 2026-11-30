@@ -2,6 +2,7 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'l10n/l10n.dart';
+import 'duel/player_sheet.dart';
 import 'services/daily.dart';
 import 'services/profile.dart';
 import 'ui/football.dart';
@@ -123,7 +124,11 @@ class _DailyTile extends StatelessWidget {
     return Card(
       margin: const EdgeInsets.symmetric(vertical: 3),
       color: r.isMe ? AppColors.gold.withValues(alpha: 0.18) : null,
+      clipBehavior: Clip.antiAlias,
       child: ListTile(
+        onTap: r.userId.isEmpty
+            ? null
+            : () => showPlayerSheet(context, userId: r.userId, name: r.username),
         leading: SizedBox(
           width: 36,
           child: Center(

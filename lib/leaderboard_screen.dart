@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'club/club_table_screen.dart';
 import 'daily_board_screen.dart';
+import 'duel/player_sheet.dart';
 import 'l10n/l10n.dart';
 import 'services/cloud.dart';
 import 'services/profile.dart';
@@ -85,14 +86,14 @@ class _LeaderboardScreenState extends ConsumerState<LeaderboardScreen> {
               return ListView(
                 padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
                 children: [
-                  for (final r in data.rows) LeaderboardTile(r),
+                  for (final r in data.rows) _tile(context, r),
                   if (data.me != null && !data.rows.any((r) => r.isMe)) ...[
                     const Padding(
                       padding: EdgeInsets.symmetric(vertical: 6),
                       child: Center(
                           child: Text('· · ·', style: TextStyle(color: AppColors.textSecondary))),
                     ),
-                    LeaderboardTile(data.me!),
+                    _tile(context, data.me!),
                   ],
                 ],
               );
@@ -103,6 +104,12 @@ class _LeaderboardScreenState extends ConsumerState<LeaderboardScreen> {
     );
   }
 }
+
+/// Trykk på en spiller viser spillerkortet.
+Widget _tile(BuildContext context, LeaderboardRow r) => LeaderboardTile(r,
+    onTap: r.userId.isEmpty
+        ? null
+        : () => showPlayerSheet(context, userId: r.userId, name: r.username));
 
 class _Message extends StatelessWidget {
   const _Message(this.text, {this.onRetry});

@@ -447,3 +447,5 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Sorter rekkefølgen: etter «Sjekk rekkefølge» vises riktig rekkefølge med grønne kort der man hadde riktig plass og røde der man hadde feil («Du hadde den som nr. X»). Poengene er uendret. 131 tester grønne.
 - friends.sql kjørt i Supabase og kontrollert med en prøve som ble rullet tilbake (venner begge veier etter kode-kamp, utfordring uten felles klubb, fjerne/legge til, ingen tilgang for utenforstående).
 - Gitt ut som bygg 13 (APK) og ny nettversjon: ny Kamper-meny og venneliste, pokalfeiring, grønt/rødt i sorteringen. Ikke prøvd på telefon.
+- Spillerkort (supabase/player_cards.sql, lib/services/player_card.dart): trykk på en spiller i rangering, dagens rangering, klubb eller venneliste viser avatar, nivå, troféer, rangeringspoeng og 1v1-seiere. 136 tester grønne. SQL-en er ikke kjørt, og ikke gitt ut.
+- player_cards.sql kjørt i Supabase og kontrollert med en prøve som ble rullet tilbake (bare eget kort kan endres, for store kort avvises, ingen tilgang uten innlogging). Gitt ut som bygg 14 (APK og nettversjon). Ikke prøvd på telefon.

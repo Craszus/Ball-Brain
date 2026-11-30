@@ -59,3 +59,5 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] Pokalfeiring: hver ny pokal på eget kort med eksplosjon, konfetti og animasjon etter runden
 - [x] Sorter rekkefølgen: fasiten viser grønt der man hadde riktig plass og rødt der man hadde feil
 - [ ] Prøve venneliste, utfordringer og pokalfeiring med to telefoner
+- [x] Spillerkort: trykk på en spiller i rangeringene og se avatar, nivå og troféer
+- [x] Spillerkort: kjøre supabase/player_cards.sql i Supabase og gi ut

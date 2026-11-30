@@ -17,8 +17,10 @@ class DailyRow {
       required this.correct,
       required this.ms,
       required this.days,
-      required this.isMe});
+      required this.isMe,
+      this.userId = ''});
 
+  final String userId;
   final int rank;
   final String username;
   final String country;
@@ -34,7 +36,8 @@ class DailyRow {
       correct: (j['correct'] as num).toInt(),
       ms: (j['ms'] as num).toInt(),
       days: (j['days'] as num).toInt(),
-      isMe: j['user_id'] == myId);
+      isMe: j['user_id'] == myId,
+      userId: (j['user_id'] as String?) ?? '');
 
   /// Samlet tid som «m:ss».
   String get time {
