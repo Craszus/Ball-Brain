@@ -172,7 +172,10 @@ final trophies = <Trophy>[
   Trophy('perfect_any', 'Perfekt runde', 'Svar riktig på alt i én runde', _gold, _g,
       (s) => s.perfects >= 1),
   Trophy('allrounder', 'Allrounder', 'Spill quiz, sortering, bilde og geografi', _s, _g,
-      (s) => ['rules_quiz', 'image_sort', 'geo'].every((m) => s.mode(m).games > 0) && s.photoGames > 0),
+      (s) =>
+          ['rules_quiz', 'geo'].every((m) => s.mode(m).games > 0) &&
+          (s.mode('image_sort').games > 0 || s.mode('image_sort_easy').games > 0) &&
+          s.photoGames > 0),
   Trophy('lvl_5', 'Kaptein', 'Nå nivå 5', _s, TrophyGroup.levels,
       (s) => levelFor(s.totalPoints).level >= 5),
   Trophy('lvl_9', 'Verdensstjerne', 'Nå nivå 9', _gold, TrophyGroup.levels,

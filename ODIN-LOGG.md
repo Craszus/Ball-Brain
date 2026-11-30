@@ -459,3 +459,8 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Nytt: supabase/duel_together.sql, hendelsen «ready» i notify-duel, 15 tekster på alle språk, test/together_test.dart. 144 tester grønne, analyse uten feil.
 - supabase/duel_together.sql er kjørt og kontrollert mot serveren (tilbakerullet test: venting, felles start 5 s frem, utløpt venting, «motstanderen har startet», ingen tilgang for fremmede). notify-duel er utgitt på nytt og svarer. Gitt ut som bygg 16 (APK og nett).
 - Ikke prøvd: selve flyten og push-varselet «… er klar!» mellom to telefoner. Nettversjonen har ikke push.
+
+## 2026-11-30 (lettere sortering)
+- Valg før sorteringsrunden: «3 kort» (lett) eller «4–5 kort» (som før). De tre kortene tas fra start, midt og slutt av en vanlig oppgave.
+- 3 kort: +1/−1 poeng, XP lokalt, ikke i rangeringen (serveren kontrollerer bare hele rekkefølgen), ingen sorteringstroféer. Teller for «Allrounder».
+- 147 tester grønne, analyse uten feil. Gitt ut som bygg 17 (APK og nett). Ikke prøvd på telefon.

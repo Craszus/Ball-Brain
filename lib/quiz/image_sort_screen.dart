@@ -19,9 +19,38 @@ import '../l10n/l10n.dart';
 /// Antall sorteringsoppgaver per runde.
 const sortQuestions = 10;
 
+/// Den lette utgaven: tre av kortene fra en vanlig oppgave, i samme innbyrdes rekkefølge.
+/// Ett kort tas fra starten, ett fra midten og ett fra slutten, så de ligger godt fra hverandre.
+Question threeCards(Question q, math.Random rnd) {
+  final right = [for (final i in q.correct as List) (i as num).toInt()];
+  final n = right.length;
+  if (n <= 3) return q;
+  final picked = [
+    for (var third = 0; third < 3; third++)
+      right[third * n ~/ 3 + rnd.nextInt((third + 1) * n ~/ 3 - third * n ~/ 3)],
+  ];
+  // alternativene beholder rekkefølgen de hadde, så plassen ikke røper svaret
+  final shown = List.of(picked)..sort();
+  return Question(
+    id: q.id,
+    type: q.type,
+    prompt: q.prompt,
+    options: [for (final i in shown) q.options[i]],
+    correct: [for (final i in picked) shown.indexOf(i)],
+    era: q.era,
+    imageUrl: q.imageUrl,
+    difficulty: q.difficulty,
+    key: q.key,
+  );
+}
+
 /// Sorter rekkefølgen: dra elementene i riktig rekkefølge og sjekk svaret.
 class ImageSortScreen extends ConsumerStatefulWidget {
-  const ImageSortScreen({super.key});
+  const ImageSortScreen({super.key, this.easy = false});
+
+  /// Tre kort i stedet for fire–fem. Gir halve poengene og teller ikke i rangeringen
+  /// (serveren kjenner bare hele rekkefølgen).
+  final bool easy;
 
   @override
   ConsumerState<ImageSortScreen> createState() => _ImageSortScreenState();
@@ -63,7 +92,7 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
         .read(seenHistoryProvider)
         .pick('image_sort', all, sortQuestions, (q) => q.uid);
     if (!mounted) return;
-    setState(() => _questions = qs);
+    setState(() => _questions = widget.easy ? [for (final q in qs) threeCards(q, _rnd)] : qs);
     _startQuestion();
   }
 
@@ -87,11 +116,13 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
     final correct = q.isCorrect(_order);
     _answers.add({'key': q.key, 'answer': [for (final i in _order) q.options[i]]});
     ref.read(feedbackProvider).play(correct ? Effect.correct : Effect.wrong);
-    final points = Scoring.pointsFor(
-      correct: correct,
-      difficulty: q.difficulty,
-      elapsed: _stopwatch.elapsed,
-    );
+    final points = widget.easy
+        ? (correct ? 1 : Scoring.wrongPoints)
+        : Scoring.pointsFor(
+            correct: correct,
+            difficulty: q.difficulty,
+            elapsed: _stopwatch.elapsed,
+          );
     setState(() {
       _score += points;
       _lastCorrect = correct;
@@ -102,10 +133,11 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
     });
     // siste oppgave: lagre med en gang, i tilfelle man går ut mens fasiten vises
     if (_index == _questions!.length - 1) {
+      // lett runde: eget navn i statistikken, så den ikke gir sorteringstroféene
       ref
           .read(statsProvider.notifier)
-          .record('image_sort', _score,
-              max: _questions!.length * Scoring.correctPoints)
+          .record(widget.easy ? 'image_sort_easy' : 'image_sort', _score,
+              max: widget.easy ? null : _questions!.length * Scoring.correctPoints)
           .then((up) => Future.delayed(const Duration(milliseconds: 500), () {
                 if (mounted) {
                   ref
@@ -113,7 +145,7 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
                       .play(up ? Effect.levelUp : Effect.finish);
                 }
               }));
-      Cloud.submitRound('image_sort', List.of(_answers));
+      if (!widget.easy) Cloud.submitRound('image_sort', List.of(_answers));
     }
   }
 

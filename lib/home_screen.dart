@@ -199,11 +199,14 @@ class HomeScreen extends ConsumerWidget {
                     heading: 'Sett hendelser og vinnere i riktig rekkefølge.',
                     rules: const [
                       'Dra kortene opp og ned til rekkefølgen stemmer, og trykk «Sjekk rekkefølge».',
-                      'Hele rekkefølgen må være riktig: +2 poeng. Feil rekkefølge gir −1 poeng.',
+                      'Hele rekkefølgen må være riktig. Feil rekkefølge gir −1 poeng.',
                     ],
-                    choices: const [Choice('Start', '', null)],
-                    onPick: (ctx, _) => Navigator.of(ctx).push(MaterialPageRoute(
-                        builder: (_) => const ImageSortScreen())),
+                    choices: const [
+                      Choice('3 kort', 'Lettere: +1 poeng. Teller ikke i rangeringen.', 'easy'),
+                      Choice('4–5 kort', 'Vanlig: +2 poeng.', null),
+                    ],
+                    onPick: (ctx, value) => Navigator.of(ctx).push(MaterialPageRoute(
+                        builder: (_) => ImageSortScreen(easy: value == 'easy'))),
                   )),
                 ),
                 _ModeCard(
