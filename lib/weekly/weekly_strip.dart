@@ -1,16 +1,18 @@
-import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart';
 
-import '../l10n/l10n.dart';
 import '../services/weekly.dart';
-import '../ui/theme.dart';
+import '../ui/event_tile.dart';
 import 'weekly_screen.dart';
 
-/// «Ukas quiz» på hovedmenyen. Vises bare når serveren har slått den på og en quiz er åpen,
+/// «Ukas quiz» på hovedmenyen, som rute ved siden av [leading]. Vises bare når serveren har slått den på og en quiz er åpen,
 /// så den kan skrus av og på uten ny apputgave.
 class WeeklyStrip extends StatefulWidget {
-  const WeeklyStrip({super.key, this.api = const WeeklyApi()});
+  const WeeklyStrip({super.key, this.api = const WeeklyApi(), this.leading});
 
   final WeeklyApi api;
+
+  /// Ruten til venstre (dagens utfordring). Står alene når ukas quiz er skjult.
+  final EventTile? leading;
 
   @override
   State<WeeklyStrip> createState() => _WeeklyStripState();
@@ -43,56 +45,40 @@ class _WeeklyStripState extends State<WeeklyStrip> with WidgetsBindingObserver {
     if (mounted && s != null) setState(() => _status = s);
   }
 
+  Future<void> _open() async {
+    await Navigator.of(context)
+        .push(MaterialPageRoute<void>(builder: (_) => WeeklyScreen(api: widget.api)));
+    await _load();
+  }
+
   @override
   Widget build(BuildContext context) {
     final s = _status;
-    if (s == null || !s.visible) return const SizedBox.shrink();
-    return Padding(
-      padding: const EdgeInsets.only(top: 6),
-      child: Material(
-        color: Colors.transparent,
-        child: Ink(
-          decoration: BoxDecoration(
-            color: AppColors.card.withValues(alpha: 0.75),
-            borderRadius: BorderRadius.circular(14),
-            border: Border.all(color: AppColors.gold, width: s.finished ? 1 : 2),
-          ),
-          child: InkWell(
-            borderRadius: BorderRadius.circular(14),
-            onTap: () async {
-              await Navigator.of(context).push(MaterialPageRoute<void>(
-                  builder: (_) => WeeklyScreen(api: widget.api)));
-              await _load();
-            },
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-              child: Row(children: [
-                Icon(s.finished ? Icons.check_circle : Icons.newspaper,
-                    color: AppColors.gold, size: 24),
-                const SizedBox(width: 10),
-                const Expanded(
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    alignment: Alignment.centerLeft,
-                    child: Text('Ukas quiz',
-                        maxLines: 1,
-                        style: TextStyle(
-                            color: Colors.white, fontSize: 17, fontWeight: FontWeight.w900)),
-                  ),
-                ),
-                Text(
-                    s.finished
-                        ? '${s.correct}/${s.total}'
-                        : s.started
-                            ? 'Fortsett'
-                            : 'Spill',
-                    style: const TextStyle(fontWeight: FontWeight.w900, color: AppColors.gold)),
-                const Icon(Icons.chevron_right, color: AppColors.gold),
-              ]),
-            ),
-          ),
+    final tiles = <EventTile>[
+      ?widget.leading,
+      if (s != null && s.visible)
+        EventTile(
+          icon: Icons.newspaper,
+          title: 'Ukas quiz',
+          status: s.finished
+              ? '${s.correct}/${s.total}'
+              : s.started
+                  ? 'Fortsett'
+                  : 'Spill',
+          done: s.finished,
+          onTap: _open,
         ),
-      ),
+    ];
+    if (tiles.isEmpty) return const SizedBox.shrink();
+    // alene tar den en lav stripe i full bredde
+    if (tiles.length == 1) return tiles.first.asWide();
+    return IntrinsicHeight(
+      child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        for (final (i, tile) in tiles.indexed) ...[
+          if (i > 0) const SizedBox(width: 8),
+          Expanded(child: tile),
+        ],
+      ]),
     );
   }
 }

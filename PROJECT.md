@@ -24,7 +24,7 @@ Ball Brain skal føles konkurransepreget, sosialt og givende på samme tid.
 Brukerne skal oppleve at fotballkunnskapen deres blir målt, anerkjent og feiret.
 - Mål: Lanse MVP (Minimum Viable Product) av Ball Brain på App Store og Google Play med bildesortering, regler-kunnskap, lokal rangering og 1v1-modus innen 30. november 2026.
 
-## Plan (27/44 ferdige)
+## Plan (27/63 ferdige)
 
 **Fase 1: Grunnmur & MVP-prototyp**
 - [x] Oppsett Flutter-prosjekt og Supabase-konto (frist 2026-11-23)
@@ -77,6 +77,25 @@ Brukerne skal oppleve at fotballkunnskapen deres blir målt, anerkjent og feiret
 - [x] Fotballskole del 3: viktige historiske øyeblikk som går igjen i quizspørsmålene
 - [ ] Fotballskole: faktasjekk og oversettelser til alle språk før betatesten
 - [ ] PRO-merket skal synes for andre (rangeringer, 1v1 og klubber) når Pro lanseres
+- [ ] Kamper: «Spill» manglet på utfordringer; trykk på navn for å utfordre; tydeligere varsel; enklere Duell-, klubb- og quizkveldmeny
+- [ ] Venneliste: kjøre supabase/friends.sql i Supabase
+- [ ] Pokalfeiring: hver ny pokal på eget kort med eksplosjon, konfetti og animasjon etter runden
+- [ ] Sorter rekkefølgen: fasiten viser grønt der man hadde riktig plass og rødt der man hadde feil
+- [ ] Prøve venneliste, utfordringer og pokalfeiring med to telefoner
+- [ ] Spillerkort: trykk på en spiller i rangeringene og se avatar, nivå og troféer
+- [ ] Spillerkort: kjøre supabase/player_cards.sql i Supabase og gi ut
+- [ ] Rette feilkuttede spillerbilder (Pirlo, Klose, Makélélé, Batistuta, Lineker)
+- [ ] Felles start på utfordringer: databasen, varselfunksjonen og bygg 16 er gitt ut
+- [ ] Prøv felles start og «… er klar!»-varselet med to telefoner
+- [ ] Lettere sortering: velg 3 kort eller 4–5 kort (gitt ut i bygg 17)
+- [ ] Ukas quiz: første ukes spørsmål lagt inn og slått på (bygg 18)
+- [ ] Nytt utseende på småmeldinger og utfordringsvindu med grafikk og animasjon (bygg 18)
+- [ ] Ukas quiz: nye spørsmål mandag 7. desember (docs/UKASQUIZ.md)
+- [ ] Ryddigere spillerkort med tre pokaler og «Vis alle» (ikke gitt ut ennå)
+- [ ] Oppdatering inne i appen (ikke gitt ut ennå)
+- [ ] Prøv oppdatering inne i appen på en telefon
+- [ ] Hovedmeny: dagens utfordring og ukas quiz som to ruter
+- [ ] Gi ut de nye rutene på hovedmenyen
 
 ## Andre filer i mappen
 - `LICENSE` (1 kB)
@@ -92,6 +111,8 @@ Brukerne skal oppleve at fotballkunnskapen deres blir målt, anerkjent og feiret
 - `android/key.properties` (1 kB)
 - `android/local.properties` (1 kB)
 - `android/settings.gradle.kts` (1 kB)
+- `assets/art/challenge.webp` (48 kB)
+- `assets/art/kickoff.webp` (44 kB)
 - `assets/avatars/avatar_01.png` (276 kB)
 - `assets/avatars/avatar_02.png` (304 kB)
 - `assets/avatars/avatar_03.png` (276 kB)
@@ -133,8 +154,6 @@ Brukerne skal oppleve at fotballkunnskapen deres blir målt, anerkjent og feiret
 - `assets/avatars/avatar_39.png` (307 kB)
 - `assets/avatars/avatar_40.png` (311 kB)
 - `assets/avatars/avatar_41.png` (309 kB)
-- `assets/avatars/avatar_42.png` (296 kB)
-- `assets/avatars/avatar_43.png` (305 kB)
 - `ball_brain.iml` (1 kB)
 - `pubspec.lock` (32 kB)
 - `pubspec.yaml` (5 kB)
@@ -190,3 +209,4 @@ Skriv beslutninger som punkter her (`- Valgte X fordi Y`). Odin henter dem inn s
 - 2026-11-30: Småmeldinger er grønne med gullkant og sentrert tekst; utfordringer er gull. «Du er utfordret!» og «… er klar!» vises som eget kort med de to spillerne mot hverandre.
 - 2026-11-30: Grafikk til utfordringskortene lages lokalt med Krea 2 i ComfyUI (assets/art/), uten personer, tekst eller logoer. Animasjonen lages i appen og spilles én gang.
 - 2026-11-30: Android-appen henter og installerer nye utgaver selv (nettleser som reserve). Må fjernes før Google Play (docs/PLAY.md).
+- 2026-12-01: Dagens utfordring og ukas quiz vises som to ruter side om side på hovedmenyen (forslag A).

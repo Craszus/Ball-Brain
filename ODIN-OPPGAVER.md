@@ -54,20 +54,22 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] (#384) Fotballskole del 3: viktige historiske øyeblikk som går igjen i quizspørsmålene
 - [ ] (#385) Fotballskole: faktasjekk og oversettelser til alle språk før betatesten
 - [ ] (#386) PRO-merket skal synes for andre (rangeringer, 1v1 og klubber) når Pro lanseres
-- [x] Kamper: «Spill» manglet på utfordringer; trykk på navn for å utfordre; tydeligere varsel; enklere Duell-, klubb- og quizkveldmeny
-- [x] Venneliste: kjøre supabase/friends.sql i Supabase
-- [x] Pokalfeiring: hver ny pokal på eget kort med eksplosjon, konfetti og animasjon etter runden
-- [x] Sorter rekkefølgen: fasiten viser grønt der man hadde riktig plass og rødt der man hadde feil
-- [ ] Prøve venneliste, utfordringer og pokalfeiring med to telefoner
-- [x] Spillerkort: trykk på en spiller i rangeringene og se avatar, nivå og troféer
-- [x] Spillerkort: kjøre supabase/player_cards.sql i Supabase og gi ut
-- [x] Rette feilkuttede spillerbilder (Pirlo, Klose, Makélélé, Batistuta, Lineker)
-- [x] Felles start på utfordringer: databasen, varselfunksjonen og bygg 16 er gitt ut
-- [ ] Prøv felles start og «… er klar!»-varselet med to telefoner
-- [x] Lettere sortering: velg 3 kort eller 4–5 kort (gitt ut i bygg 17)
-- [x] Ukas quiz: første ukes spørsmål lagt inn og slått på (bygg 18)
-- [x] Nytt utseende på småmeldinger og utfordringsvindu med grafikk og animasjon (bygg 18)
-- [ ] Ukas quiz: nye spørsmål mandag 7. desember (docs/UKASQUIZ.md)
-- [x] Ryddigere spillerkort med tre pokaler og «Vis alle» (ikke gitt ut ennå)
-- [x] Oppdatering inne i appen (ikke gitt ut ennå)
-- [x] Prøv oppdatering inne i appen på en telefon
+- [x] (#487) Kamper: «Spill» manglet på utfordringer; trykk på navn for å utfordre; tydeligere varsel; enklere Duell-, klubb- og quizkveldmeny
+- [x] (#488) Venneliste: kjøre supabase/friends.sql i Supabase
+- [x] (#489) Pokalfeiring: hver ny pokal på eget kort med eksplosjon, konfetti og animasjon etter runden
+- [x] (#490) Sorter rekkefølgen: fasiten viser grønt der man hadde riktig plass og rødt der man hadde feil
+- [ ] (#491) Prøve venneliste, utfordringer og pokalfeiring med to telefoner
+- [x] (#492) Spillerkort: trykk på en spiller i rangeringene og se avatar, nivå og troféer
+- [x] (#493) Spillerkort: kjøre supabase/player_cards.sql i Supabase og gi ut
+- [x] (#494) Rette feilkuttede spillerbilder (Pirlo, Klose, Makélélé, Batistuta, Lineker)
+- [x] (#495) Felles start på utfordringer: databasen, varselfunksjonen og bygg 16 er gitt ut
+- [ ] (#496) Prøv felles start og «… er klar!»-varselet med to telefoner
+- [x] (#497) Lettere sortering: velg 3 kort eller 4–5 kort (gitt ut i bygg 17)
+- [x] (#498) Ukas quiz: første ukes spørsmål lagt inn og slått på (bygg 18)
+- [x] (#499) Nytt utseende på småmeldinger og utfordringsvindu med grafikk og animasjon (bygg 18)
+- [ ] (#500) Ukas quiz: nye spørsmål mandag 7. desember (docs/UKASQUIZ.md)
+- [x] (#501) Ryddigere spillerkort med tre pokaler og «Vis alle» (ikke gitt ut ennå)
+- [x] (#502) Oppdatering inne i appen (ikke gitt ut ennå)
+- [x] (#503) Prøv oppdatering inne i appen på en telefon
+- [x] (#525) Hovedmeny: dagens utfordring og ukas quiz som to ruter
+- [x] (#526) Gi ut de nye rutene på hovedmenyen

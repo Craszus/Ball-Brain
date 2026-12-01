@@ -506,3 +506,12 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Jon sa «Ja, gi ut». Bygg 19 til Android og nett: oppdatering inne i appen og det ryddede spillerkortet.
 - 156 tester grønne, analyse uten feil. Testerne oppdaterer på gamlemåten en siste gang; senere bygg hentes med «Oppdater» i appen.
 - Neste: nye spørsmål til ukas quiz mandag 7. desember.
+
+## 2026-12-01 (to ruter på hovedmenyen)
+- Jon valgte forslag A: «Dagens utfordring» og «Ukas quiz» står som to ruter side om side. Uspilt lyser i gull, spilt får hake.
+- Er ukas quiz skjult, blir dagens utfordring en lav stripe i full bredde, så spillknappene beholder størrelsen.
+- 157 tester grønne, analyse uten feil. Ikke prøvd på telefon, ikke committet eller gitt ut.
+
+## 2026-12-01 (bygg 20 gitt ut)
+- Jon sa «Ja, gi ut». Bygg 20 til Android og nett: de to rutene på hovedmenyen. 157 tester grønne, analyse uten feil.
+- Odin hadde nummerert de nye oppgavene og samtidig fjernet kryssene; kryssene for ferdige oppgaver er satt inn igjen (numrene er urørt).

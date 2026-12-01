@@ -1,6 +1,7 @@
 import 'package:ball_brain/l10n/l10n.dart';
 import 'package:ball_brain/services/feedback.dart';
 import 'package:ball_brain/services/weekly.dart';
+import 'package:ball_brain/ui/event_tile.dart';
 import 'package:ball_brain/ui/theme.dart';
 import 'package:ball_brain/weekly/weekly_screen.dart';
 import 'package:ball_brain/weekly/weekly_strip.dart';
@@ -85,6 +86,22 @@ void main() {
             enabled: true, open: true, total: 10, correct: 7, started: true, finished: true)))));
     await tester.pumpAndSettle();
     expect(find.text('7/10'), findsOneWidget);
+  });
+
+  testWidgets('to ruter side om side, og én bred når ukas quiz er skjult', (tester) async {
+    EventTile daily() => EventTile(
+        icon: Icons.today, title: 'Dagens utfordring', status: 'Spill', done: false, onTap: () {});
+    await tester.pumpWidget(app(WeeklyStrip(api: FakeWeekly(_open), leading: daily())));
+    await tester.pumpAndSettle();
+    final left = tester.getCenter(find.text('Dagens utfordring'));
+    final right = tester.getCenter(find.text('Ukas quiz'));
+    expect(left.dy, closeTo(right.dy, 1));
+    expect(left.dx, lessThan(right.dx));
+    await tester.pumpWidget(app(
+        WeeklyStrip(key: UniqueKey(), api: FakeWeekly(const WeeklyStatus()), leading: daily())));
+    await tester.pumpAndSettle();
+    expect(tester.widget<EventTile>(find.byType(EventTile)).wide, isTrue);
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets('en runde: svar, tiden går ut, så resultat og rangering', (tester) async {

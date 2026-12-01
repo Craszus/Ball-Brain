@@ -19,6 +19,7 @@ import 'quiz/quiz_controller.dart';
 import 'ui/avatar_view.dart';
 import 'ui/challenge_alert.dart';
 import 'ui/choice_screen.dart';
+import 'ui/event_tile.dart';
 import 'ui/football.dart';
 import 'ui/icon_tile.dart';
 import 'ui/level_card.dart';
@@ -41,6 +42,9 @@ class HomeScreen extends ConsumerWidget {
     final alerts = ref.watch(challengeAlertsProvider);
     void open(Widget screen) =>
         Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
+
+    final dailyDone =
+        stats.count('dailyDay') == StatsController.dayNumber(DateTime.now());
 
     final size = MediaQuery.sizeOf(context);
     // stående nettbrett: større logo og nivåkort, ellers ser de små ut
@@ -131,17 +135,21 @@ class HomeScreen extends ConsumerWidget {
                       pro: ref.watch(proProvider).active),
                 ),
                 const SizedBox(height: 6),
-                _DailyStrip(
-                  done: stats.count('dailyDay') == StatsController.dayNumber(DateTime.now()),
-                  streak: stats.count('dailyStreak'),
-                  onTap: () {
-                    ref.read(quizEraProvider.notifier).set(dailyChallenge);
-                    ref.invalidate(quizControllerProvider);
-                    open(const RulesQuizScreen());
-                  },
+                // ukas quiz står ved siden av, men er skjult til den er slått på på serveren
+                WeeklyStrip(
+                  leading: EventTile(
+                    icon: Icons.today,
+                    title: 'Dagens utfordring',
+                    status: dailyDone ? 'Spilt i dag' : 'Spill',
+                    done: dailyDone,
+                    streak: stats.count('dailyStreak'),
+                    onTap: () {
+                      ref.read(quizEraProvider.notifier).set(dailyChallenge);
+                      ref.invalidate(quizControllerProvider);
+                      open(const RulesQuizScreen());
+                    },
+                  ),
                 ),
-                // skjult til den er slått på på serveren
-                const WeeklyStrip(),
               ],
             ),
           ),
@@ -444,58 +452,4 @@ class _ModeCard extends StatelessWidget {
       ),
     );
   }
-}
-
-/// Snarveien til dagens utfordring: gullkantet stripe mellom nivåkortet og spillknappene.
-class _DailyStrip extends StatelessWidget {
-  const _DailyStrip({required this.done, required this.streak, required this.onTap});
-
-  final bool done;
-  final int streak;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) => Material(
-        color: Colors.transparent,
-        child: Ink(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(colors: [
-              AppColors.gold.withValues(alpha: done ? 0.10 : 0.34),
-              AppColors.gold.withValues(alpha: done ? 0.04 : 0.12),
-            ]),
-            borderRadius: BorderRadius.circular(14),
-            border: Border.all(color: AppColors.gold, width: done ? 1 : 2),
-          ),
-          child: InkWell(
-            borderRadius: BorderRadius.circular(14),
-            onTap: onTap,
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-              child: Row(children: [
-                Icon(done ? Icons.check_circle : Icons.today, color: AppColors.gold, size: 24),
-                const SizedBox(width: 10),
-                const Expanded(
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    alignment: Alignment.centerLeft,
-                    child: Text('Dagens utfordring',
-                        maxLines: 1,
-                        style: TextStyle(
-                            color: Colors.white, fontSize: 17, fontWeight: FontWeight.w900)),
-                  ),
-                ),
-                if (streak > 1) ...[
-                  const Icon(Icons.local_fire_department, color: Color(0xFFFF8F00), size: 20),
-                  Text('$streak',
-                      style: const TextStyle(fontWeight: FontWeight.w900, color: Colors.white)),
-                  const SizedBox(width: 10),
-                ],
-                Text(done ? 'Spilt i dag' : 'Spill',
-                    style: const TextStyle(fontWeight: FontWeight.w900, color: AppColors.gold)),
-                const Icon(Icons.chevron_right, color: AppColors.gold),
-              ]),
-            ),
-          ),
-        ),
-      );
 }
