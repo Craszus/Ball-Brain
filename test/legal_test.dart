@@ -29,6 +29,14 @@ void main() {
     expect(find.text('Bruk av appen'), findsOneWidget);
   });
 
+  testWidgets('Innstillinger: nederst står hvem som har laget appen', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    await _pump(tester, const SettingsScreen());
+    await tester.scrollUntilVisible(find.textContaining('Laget av'), 200,
+        scrollable: find.byType(Scrollable).first);
+    expect(find.text('Laget av Jon Bjørgvin Ingolfsson · Craszus Design'), findsOneWidget);
+  });
+
   testWidgets('Slett all min data tømmer lagring og starter onboarding',
       (tester) async {
     SharedPreferences.setMockInitialValues({

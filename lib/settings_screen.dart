@@ -142,6 +142,19 @@ class SettingsScreen extends ConsumerWidget {
               onTap: () => _confirmDeleteAll(context, ref),
             ),
           ]),
+          // hvem som har laget appen (som i Odin)
+          const Padding(
+            padding: EdgeInsets.only(top: 28),
+            child: Column(children: [
+              BrandMark(width: 44),
+              SizedBox(height: 8),
+              Text('BALL BRAIN',
+                  style: TextStyle(
+                      color: Colors.white, fontWeight: FontWeight.w900, letterSpacing: 1)),
+              SizedBox(height: 4),
+              _MadeBy(),
+            ]),
+          ),
         ],
       ),
     );
@@ -274,6 +287,18 @@ class SettingsScreen extends ConsumerWidget {
       }
     }
   }
+}
+
+/// «Laget av …», midtstilt og dempet nederst i innstillingene.
+class _MadeBy extends StatelessWidget {
+  const _MadeBy();
+
+  @override
+  Widget build(BuildContext context) => Text(
+        '${'Laget av'.tr} Jon Bjørgvin Ingolfsson · Craszus Design',
+        textAlign: TextAlign.center,
+        style: const TextStyle(color: AppColors.textSecondary, fontSize: 13),
+      );
 }
 
 class _Heading extends StatelessWidget {

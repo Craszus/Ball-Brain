@@ -77,3 +77,4 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] (#537) Gi ut rutene uten «Spill»
 - [x] (#546) Bildequiz: ⓘ avslørte svaret, skjules nå til man har svart
 - [x] (#547) Gi ut rettingen av ⓘ i bildequizen
+- [ ] (#549) «Laget av» nederst i innstillingene (ikke gitt ut ennå)

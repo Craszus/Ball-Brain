@@ -529,3 +529,9 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 
 ## 2026-12-02 (bygg 21 gitt ut)
 - Jon sa «Ja, gi ut». Bygg 21 til Android og nett: rutene uten «Spill», ⓘ i bildequizen røper ikke lenger svaret, og testmodus i kodebasen (bare i testbygg, ikke i utgitte versjoner). 160 tester grønne.
+
+## 2026-12-02 (laget av)
+- Nederst i Innstillinger står logo, «BALL BRAIN» og «Laget av Jon Bjørgvin Ingolfsson · Craszus Design» (samme tekst som i Odin), oversatt til alle språk. 161 tester grønne. Ikke gitt ut.
+
+## 2026-12-02 (bygg 22 gitt ut)
+- Jon sa «Gi ut». Bygg 22 til Android og nett: «Laget av» nederst i Innstillinger. 161 tester grønne.
