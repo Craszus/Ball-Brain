@@ -515,3 +515,14 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 ## 2026-12-01 (bygg 20 gitt ut)
 - Jon sa «Ja, gi ut». Bygg 20 til Android og nett: de to rutene på hovedmenyen. 157 tester grønne, analyse uten feil.
 - Odin hadde nummerert de nye oppgavene og samtidig fjernet kryssene; kryssene for ferdige oppgaver er satt inn igjen (numrene er urørt).
+
+## 2026-12-01 (testmodus og enklere ruter)
+- «Spill ›» er fjernet fra de uspilte rutene; gullgløden viser at de venter.
+- Testmodus: 15 trykk på ballen på hovedmenyen. Alle svar blir riktige i fotballquiz, sortering, bildequiz og geografi, og ingenting sendes til rangeringene. Gjelder ikke 1v1, klubbkamp, ukas quiz og quizkveld.
+- Finnes bare i testbygg (--dart-define=TEST_MODE=true), ikke i utgitte versjoner.
+- 160 tester grønne, analyse uten feil. Ikke installert, committet eller gitt ut.
+
+## 2026-12-02 (bildekreditering røpet svaret)
+- Jon oppdaget at ⓘ på bildet viste bildetittelen (med spillerens navn) og lenke til bildesiden, så det virket som en fasit.
+- Nå viser ⓘ før man har svart bare at fotograf og lisens kommer etter svaret. Etter svaret vises alt som før. Alle bildene står fortsatt under Bildekreditering i innstillingene (uten bilder, så ingen kobling til svar).
+- 160 tester grønne. Ikke gitt ut.

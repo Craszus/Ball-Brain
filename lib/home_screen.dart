@@ -13,6 +13,7 @@ import 'school/school_screen.dart';
 import 'services/pro.dart';
 import 'services/profile.dart';
 import 'services/stats.dart';
+import 'services/test_mode.dart';
 import 'duel/challenge_alerts.dart';
 import 'settings_screen.dart';
 import 'quiz/quiz_controller.dart';
@@ -24,6 +25,8 @@ import 'ui/football.dart';
 import 'ui/icon_tile.dart';
 import 'ui/level_card.dart';
 import 'ui/pro_frame.dart';
+import 'ui/secret_taps.dart';
+import 'ui/snack.dart';
 import 'ui/theme.dart';
 import 'ui/card_sync.dart';
 import 'ui/trophy_celebration.dart';
@@ -103,7 +106,19 @@ class HomeScreen extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Center(child: BrandMark(width: tallTablet ? 82 : 56)),
+                Center(
+                  child: SecretTaps(
+                    // bare i testbygg (services/test_mode.dart)
+                    onUnlocked: () {
+                      if (!ref.read(testModeAllowedProvider)) return;
+                      ref.read(testModeProvider.notifier).toggle();
+                      ScaffoldMessenger.of(context).showSnackBar(appSnack(ref.read(testModeProvider)
+                          ? 'Testmodus på: alle svar blir riktige'
+                          : 'Testmodus av'));
+                    },
+                    child: BrandMark(width: tallTablet ? 82 : 56),
+                  ),
+                ),
                 const SizedBox(height: 4),
                 Text(
                   'BALL BRAIN',
@@ -118,10 +133,14 @@ class HomeScreen extends ConsumerWidget {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'Fotballkunnskap. Raskere. Skarpere.',
+                  ref.watch(testModeProvider)
+                      ? 'TESTMODUS: alt blir riktig'
+                      : 'Fotballkunnskap. Raskere. Skarpere.',
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    color: AppColors.textSecondary,
+                    color: ref.watch(testModeProvider)
+                        ? const Color(0xFFFF8F00)
+                        : AppColors.textSecondary,
                     fontSize: tallTablet ? 19 : 15,
                     fontWeight: FontWeight.w600,
                   ),
@@ -140,7 +159,7 @@ class HomeScreen extends ConsumerWidget {
                   leading: EventTile(
                     icon: Icons.today,
                     title: 'Dagens utfordring',
-                    status: dailyDone ? 'Spilt i dag' : 'Spill',
+                    status: dailyDone ? 'Spilt i dag' : '',
                     done: dailyDone,
                     streak: stats.count('dailyStreak'),
                     onTap: () {

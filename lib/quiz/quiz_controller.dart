@@ -15,6 +15,7 @@ import '../services/learning.dart';
 import '../services/scoring.dart';
 import '../services/seen_history.dart';
 import '../services/stats.dart';
+import '../services/test_mode.dart';
 
 /// Antall spørsmål i en regler-runde.
 const quizLength = 10;
@@ -191,6 +192,11 @@ class QuizController extends Notifier<QuizState> {
           .pick('pack_$id', all, quizLength, (q) => q.uid);
       final rng = math.Random();
       questions = [for (final q in easyToHard(picked)) q.withShuffledOptions(rng)];
+    } else if (era == dailyChallenge && ref.read(testModeProvider)) {
+      // testmodus: lokale spørsmål, så dagens forsøk på serveren ikke brukes opp
+      questions = shuffledForPlayer(
+          dailyQuestions(await repo.fetchQuestions(limit: 100000), DateTime.now()),
+          math.Random());
     } else if (era == dailyChallenge) {
       // Serveren velger dagens spørsmål; uten nett brukes de lokale (uten rangering).
       final remote = await DailyApi.start();
@@ -242,9 +248,14 @@ class QuizController extends Notifier<QuizState> {
     final q = state.current;
     if (q == null || state.picked != null) return; // dobbelttrykk teller ikke
     final run = _run;
-    final correct = q.isCorrect(answer);
-    if (ref.read(quizEraProvider) == dailyChallenge && !state.replay) _markAnswered();
-    ref.read(learningProvider.notifier).record(q, correct);
+    final test = ref.read(testModeProvider);
+    // testmodus: samme som om man trykket på riktig svar
+    if (test && q.correct is num) answer = (q.correct as num).toInt();
+    final correct = test || q.isCorrect(answer);
+    if (!test) {
+      if (ref.read(quizEraProvider) == dailyChallenge && !state.replay) _markAnswered();
+      ref.read(learningProvider.notifier).record(q, correct);
+    }
     if (answer is int && answer >= 0 && answer < q.options.length) {
       _answers.add({'key': q.key, 'answer': q.options[answer]});
     }
@@ -291,6 +302,8 @@ class QuizController extends Notifier<QuizState> {
               () => ref
                   .read(feedbackProvider)
                   .play(up ? Effect.levelUp : Effect.finish)));
+      // testmodus: ingenting til serveren, og dagens utfordring regnes ikke som spilt
+      if (ref.read(testModeProvider)) return;
       if (selection == dailyChallenge) {
         ref.read(statsProvider.notifier).recordDaily(
             perfect: state.score >= state.questions.length * Scoring.correctPoints);

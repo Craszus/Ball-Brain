@@ -79,7 +79,7 @@ void main() {
     await tester.pumpWidget(app(WeeklyStrip(api: FakeWeekly(_open))));
     await tester.pumpAndSettle();
     expect(find.text('Ukas quiz'), findsOneWidget);
-    expect(find.text('Spill'), findsOneWidget);
+    expect(find.text('Spill'), findsNothing); // uspilt: bare gullgløden
     await tester.pumpWidget(app(WeeklyStrip(
         key: UniqueKey(),
         api: FakeWeekly(const WeeklyStatus(
@@ -90,7 +90,7 @@ void main() {
 
   testWidgets('to ruter side om side, og én bred når ukas quiz er skjult', (tester) async {
     EventTile daily() => EventTile(
-        icon: Icons.today, title: 'Dagens utfordring', status: 'Spill', done: false, onTap: () {});
+        icon: Icons.today, title: 'Dagens utfordring', status: '', done: false, onTap: () {});
     await tester.pumpWidget(app(WeeklyStrip(api: FakeWeekly(_open), leading: daily())));
     await tester.pumpAndSettle();
     final left = tester.getCenter(find.text('Dagens utfordring'));

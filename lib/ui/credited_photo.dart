@@ -7,9 +7,13 @@ import '../l10n/l10n.dart';
 
 /// Bilde med gullkant og liten ⓘ-knapp som viser tittel, fotograf og lisens (krav ved CC-lisens).
 class CreditedPhoto extends StatelessWidget {
-  const CreditedPhoto({super.key, required this.photo, this.height = 260});
+  const CreditedPhoto(
+      {super.key, required this.photo, this.height = 260, this.locked = false});
 
   final Photo photo;
+
+  /// Bildequizen: tittel, fotograf og lenker sier hvem det er, så de vises først etter svaret.
+  final bool locked;
   final double height;
 
   Widget _error() => const Center(
@@ -82,7 +86,7 @@ class CreditedPhoto extends StatelessWidget {
             right: 6,
             top: 6,
             child: GestureDetector(
-              onTap: () => showCredit(context, photo),
+              onTap: () => showCredit(context, photo, locked: locked),
               behavior: HitTestBehavior.opaque,
               child: Tooltip(
                 message: 'Bildekreditering',
@@ -103,7 +107,29 @@ class CreditedPhoto extends StatelessWidget {
   }
 }
 
-void showCredit(BuildContext context, Photo p) {
+void showCredit(BuildContext context, Photo p, {bool locked = false}) {
+  if (locked) {
+    showModalBottomSheet<void>(
+      context: context,
+      backgroundColor: AppColors.card,
+      shape: const RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+      ),
+      builder: (_) => const Padding(
+        padding: EdgeInsets.all(20),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Text('Bildekreditering',
+              style: TextStyle(
+                  color: AppColors.gold, fontSize: 18, fontWeight: FontWeight.w900)),
+          SizedBox(height: 10),
+          Text(
+              'Fotograf og lisens vises når du har svart. Alle bildene står også under «Bildekreditering» i innstillingene.',
+              textAlign: TextAlign.center),
+        ]),
+      ),
+    );
+    return;
+  }
   showModalBottomSheet<void>(
     context: context,
     backgroundColor: AppColors.card,

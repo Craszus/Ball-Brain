@@ -8,6 +8,7 @@ import 'package:latlong2/latlong.dart';
 
 import '../profile_screen.dart' show ResultPanel, ScoreChipText;
 import '../services/cloud.dart';
+import '../services/test_mode.dart';
 import '../services/feedback.dart';
 import '../services/scoring.dart';
 import '../services/seen_history.dart';
@@ -142,6 +143,12 @@ class _GeoQuizScreenState extends ConsumerState<GeoQuizScreen>
   void _finishGuess(LatLng? pin) {
     _clock?.cancel();
     _tapTimer?.cancel();
+    // testmodus: nålen havner på riktig sted, også når tiden går ut
+    if (ref.read(testModeProvider)) {
+      pin = _place.position;
+      _pin = pin;
+      _timedOut = false;
+    }
     _guesses.add({'id': _place.id, 'lat': pin?.latitude, 'lon': pin?.longitude});
     final km = pin == null ? null : distanceKm(pin, _place.position);
     final xp = km == null ? Scoring.wrongPoints : geoXp(km);
@@ -163,7 +170,7 @@ class _GeoQuizScreenState extends ConsumerState<GeoQuizScreen>
 
   void _next() {
     if (_index + 1 >= _places.length) {
-      Cloud.submitGeo(List.of(_guesses));
+      if (!ref.read(testModeProvider)) Cloud.submitGeo(List.of(_guesses));
       ref.read(statsProvider.notifier).record('geo', _totalXp, max: geoQuestions * 5).then((up) {
         Future.delayed(const Duration(milliseconds: 500), () {
           if (mounted) {

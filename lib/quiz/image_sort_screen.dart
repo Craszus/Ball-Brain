@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../models/question.dart';
 import '../services/scoring.dart';
+import '../services/test_mode.dart';
 import '../profile_screen.dart' show ResultPanel;
 import '../services/cloud.dart';
 import '../services/feedback.dart';
@@ -113,7 +114,9 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
   void _check() {
     if (_revealed) return;
     final q = _questions![_index];
-    final correct = q.isCorrect(_order);
+    final test = ref.read(testModeProvider);
+    if (test) _order = [for (final i in q.correct as List) (i as num).toInt()];
+    final correct = test || q.isCorrect(_order);
     _answers.add({'key': q.key, 'answer': [for (final i in _order) q.options[i]]});
     ref.read(feedbackProvider).play(correct ? Effect.correct : Effect.wrong);
     final points = widget.easy
@@ -145,7 +148,7 @@ class _ImageSortScreenState extends ConsumerState<ImageSortScreen> {
                       .play(up ? Effect.levelUp : Effect.finish);
                 }
               }));
-      if (!widget.easy) Cloud.submitRound('image_sort', List.of(_answers));
+      if (!widget.easy && !test) Cloud.submitRound('image_sort', List.of(_answers));
     }
   }
 

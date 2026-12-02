@@ -5,6 +5,7 @@ import '../daily_board_screen.dart';
 import '../profile_screen.dart' show ResultPanel;
 import '../school/lessons.dart';
 import '../school/school_screen.dart';
+import '../services/test_mode.dart';
 import '../ui/answer_button.dart';
 import '../ui/football.dart';
 import '../ui/streak_badge.dart';
@@ -50,7 +51,9 @@ class RulesQuizScreen extends ConsumerWidget {
             practice: practice,
             logo: selection != dailyChallenge,
             score: state.score,
-            note: practice
+            note: ref.watch(testModeProvider)
+                ? 'Testmodus: ikke sendt til serveren.'
+                : practice
                 ? 'Øvingsrunder: gir ikke XP eller rangeringspoeng.'
                 : state.saved
                 ? 'Poengene er lagret.'

@@ -7,6 +7,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../media/media.dart';
 import '../profile_screen.dart' show ResultPanel;
 import '../services/cloud.dart';
+import '../services/test_mode.dart';
 import '../services/feedback.dart';
 import '../services/scoring.dart';
 import '../services/seen_history.dart';
@@ -179,6 +180,7 @@ class _PhotoQuizScreenState extends ConsumerState<PhotoQuizScreen> {
   void _answer(int i) {
     if (_picked != null) return;
     final q = _questions![_index];
+    if (ref.read(testModeProvider)) i = q.correct;
     final correct = i == q.correct;
     _answers.add({
       'item': '${q.item.kind.name}:${q.item.id}',
@@ -204,7 +206,9 @@ class _PhotoQuizScreenState extends ConsumerState<PhotoQuizScreen> {
           ..reset()
           ..start();
       } else {
-        Cloud.submitPhoto('photo_${widget.mode.name}', List.of(_answers));
+        if (!ref.read(testModeProvider)) {
+          Cloud.submitPhoto('photo_${widget.mode.name}', List.of(_answers));
+        }
         ref.read(statsProvider.notifier).record('photo_${widget.mode.name}', _score,
             max: photoQuestions * Scoring.correctPoints).then((up) {
           Future.delayed(const Duration(milliseconds: 500), () {
@@ -316,7 +320,11 @@ class _PhotoQuizScreenState extends ConsumerState<PhotoQuizScreen> {
       return Center(
         child: SizedBox(
           width: width,
-          child: CreditedPhoto(key: ValueKey(q.item.id), photo: q.item.photo, height: height),
+          child: CreditedPhoto(
+              key: ValueKey(q.item.id),
+              photo: q.item.photo,
+              height: height,
+              locked: _picked == null),
         ),
       );
     });

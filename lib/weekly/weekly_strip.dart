@@ -64,7 +64,7 @@ class _WeeklyStripState extends State<WeeklyStrip> with WidgetsBindingObserver {
               ? '${s.correct}/${s.total}'
               : s.started
                   ? 'Fortsett'
-                  : 'Spill',
+                  : '',
           done: s.finished,
           onTap: _open,
         ),

@@ -24,7 +24,7 @@ Ball Brain skal føles konkurransepreget, sosialt og givende på samme tid.
 Brukerne skal oppleve at fotballkunnskapen deres blir målt, anerkjent og feiret.
 - Mål: Lanse MVP (Minimum Viable Product) av Ball Brain på App Store og Google Play med bildesortering, regler-kunnskap, lokal rangering og 1v1-modus innen 30. november 2026.
 
-## Plan (27/63 ferdige)
+## Plan (43/67 ferdige)
 
 **Fase 1: Grunnmur & MVP-prototyp**
 - [x] Oppsett Flutter-prosjekt og Supabase-konto (frist 2026-11-23)
@@ -77,25 +77,29 @@ Brukerne skal oppleve at fotballkunnskapen deres blir målt, anerkjent og feiret
 - [x] Fotballskole del 3: viktige historiske øyeblikk som går igjen i quizspørsmålene
 - [ ] Fotballskole: faktasjekk og oversettelser til alle språk før betatesten
 - [ ] PRO-merket skal synes for andre (rangeringer, 1v1 og klubber) når Pro lanseres
-- [ ] Kamper: «Spill» manglet på utfordringer; trykk på navn for å utfordre; tydeligere varsel; enklere Duell-, klubb- og quizkveldmeny
-- [ ] Venneliste: kjøre supabase/friends.sql i Supabase
-- [ ] Pokalfeiring: hver ny pokal på eget kort med eksplosjon, konfetti og animasjon etter runden
-- [ ] Sorter rekkefølgen: fasiten viser grønt der man hadde riktig plass og rødt der man hadde feil
+- [x] Kamper: «Spill» manglet på utfordringer; trykk på navn for å utfordre; tydeligere varsel; enklere Duell-, klubb- og quizkveldmeny
+- [x] Venneliste: kjøre supabase/friends.sql i Supabase
+- [x] Pokalfeiring: hver ny pokal på eget kort med eksplosjon, konfetti og animasjon etter runden
+- [x] Sorter rekkefølgen: fasiten viser grønt der man hadde riktig plass og rødt der man hadde feil
 - [ ] Prøve venneliste, utfordringer og pokalfeiring med to telefoner
-- [ ] Spillerkort: trykk på en spiller i rangeringene og se avatar, nivå og troféer
-- [ ] Spillerkort: kjøre supabase/player_cards.sql i Supabase og gi ut
-- [ ] Rette feilkuttede spillerbilder (Pirlo, Klose, Makélélé, Batistuta, Lineker)
-- [ ] Felles start på utfordringer: databasen, varselfunksjonen og bygg 16 er gitt ut
+- [x] Spillerkort: trykk på en spiller i rangeringene og se avatar, nivå og troféer
+- [x] Spillerkort: kjøre supabase/player_cards.sql i Supabase og gi ut
+- [x] Rette feilkuttede spillerbilder (Pirlo, Klose, Makélélé, Batistuta, Lineker)
+- [x] Felles start på utfordringer: databasen, varselfunksjonen og bygg 16 er gitt ut
 - [ ] Prøv felles start og «… er klar!»-varselet med to telefoner
-- [ ] Lettere sortering: velg 3 kort eller 4–5 kort (gitt ut i bygg 17)
-- [ ] Ukas quiz: første ukes spørsmål lagt inn og slått på (bygg 18)
-- [ ] Nytt utseende på småmeldinger og utfordringsvindu med grafikk og animasjon (bygg 18)
+- [x] Lettere sortering: velg 3 kort eller 4–5 kort (gitt ut i bygg 17)
+- [x] Ukas quiz: første ukes spørsmål lagt inn og slått på (bygg 18)
+- [x] Nytt utseende på småmeldinger og utfordringsvindu med grafikk og animasjon (bygg 18)
 - [ ] Ukas quiz: nye spørsmål mandag 7. desember (docs/UKASQUIZ.md)
-- [ ] Ryddigere spillerkort med tre pokaler og «Vis alle» (ikke gitt ut ennå)
-- [ ] Oppdatering inne i appen (ikke gitt ut ennå)
-- [ ] Prøv oppdatering inne i appen på en telefon
-- [ ] Hovedmeny: dagens utfordring og ukas quiz som to ruter
-- [ ] Gi ut de nye rutene på hovedmenyen
+- [x] Ryddigere spillerkort med tre pokaler og «Vis alle» (ikke gitt ut ennå)
+- [x] Oppdatering inne i appen (ikke gitt ut ennå)
+- [x] Prøv oppdatering inne i appen på en telefon
+- [x] Hovedmeny: dagens utfordring og ukas quiz som to ruter
+- [x] Gi ut de nye rutene på hovedmenyen
+- [ ] Testmodus for testbygg (15 trykk på ballen) og rutene uten «Spill»
+- [ ] Gi ut rutene uten «Spill»
+- [ ] Bildequiz: ⓘ avslørte svaret, skjules nå til man har svart
+- [ ] Gi ut rettingen av ⓘ i bildequizen
 
 ## Andre filer i mappen
 - `LICENSE` (1 kB)
@@ -210,3 +214,5 @@ Skriv beslutninger som punkter her (`- Valgte X fordi Y`). Odin henter dem inn s
 - 2026-11-30: Grafikk til utfordringskortene lages lokalt med Krea 2 i ComfyUI (assets/art/), uten personer, tekst eller logoer. Animasjonen lages i appen og spilles én gang.
 - 2026-11-30: Android-appen henter og installerer nye utgaver selv (nettleser som reserve). Må fjernes før Google Play (docs/PLAY.md).
 - 2026-12-01: Dagens utfordring og ukas quiz vises som to ruter side om side på hovedmenyen (forslag A).
+- 2026-12-01: Testmodus (alle svar riktige) finnes bare i testbygg, så testere og andre ikke kan bruke den til å skaffe seg XP og troféer.
+- 2026-12-02: Bildekreditering i bildequizen (ⓘ) skjules til man har svart, siden tittel og bildeside avslører hvem det er.

@@ -32,6 +32,7 @@ class EventTile extends StatelessWidget {
 
   final IconData icon;
   final String title;
+  /// Tom når det ikke er noe å fortelle (uspilt: gullgløden viser det).
   final String status;
   final bool done;
   final VoidCallback onTap;
@@ -63,27 +64,25 @@ class EventTile extends StatelessWidget {
               fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: _title(17)),
         ),
         ..._fire,
-        const SizedBox(width: 10),
-        _status(),
+        if (status.isNotEmpty) ...[const SizedBox(width: 10), _status()],
         const Icon(Icons.chevron_right, color: AppColors.gold),
       ]);
 
-  Widget _column() => Column(mainAxisSize: MainAxisSize.min, children: [
+  Widget _column() => Column(mainAxisAlignment: MainAxisAlignment.center, mainAxisSize: MainAxisSize.min, children: [
         Icon(icon, color: AppColors.gold, size: 24),
         const SizedBox(height: 2),
         // lange navn (andre språk) skaleres ned i stedet for å brytes
         FittedBox(fit: BoxFit.scaleDown, child: _title(15)),
         const SizedBox(height: 2),
-        FittedBox(
+        if (status.isNotEmpty || streak > 1) FittedBox(
           fit: BoxFit.scaleDown,
           child: Row(mainAxisSize: MainAxisSize.min, children: [
             if (done) ...[
               const Icon(Icons.check_circle, color: AppColors.gold, size: 15),
               const SizedBox(width: 4),
             ],
-            _status(),
-            if (!done) const Icon(Icons.chevron_right, color: AppColors.gold, size: 17),
-            if (streak > 1) const SizedBox(width: 8),
+            if (status.isNotEmpty) _status(),
+            if (streak > 1 && status.isNotEmpty) const SizedBox(width: 8),
             ..._fire,
           ]),
         ),

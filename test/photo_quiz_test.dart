@@ -28,6 +28,14 @@ void main() {
 
     expect(find.textContaining('BILDE 1 AV'), findsOneWidget);
     expect(find.byIcon(Icons.info_outline), findsOneWidget); // ⓘ-kreditering
+    // før svaret avslører ⓘ verken navn, fotograf eller lenker
+    await tester.tap(find.byIcon(Icons.info_outline));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('vises når du har svart'), findsOneWidget);
+    expect(find.textContaining('Foto:'), findsNothing);
+    expect(find.text('Bildesiden'), findsNothing);
+    await tester.tapAt(const Offset(10, 10)); // lukk
+    await tester.pumpAndSettle();
     expect(
         find.byWidgetPredicate((w) => w is Text && (w.style?.fontSize == 16)),
         findsNWidgets(4));
