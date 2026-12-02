@@ -73,7 +73,7 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] (#503) Prøv oppdatering inne i appen på en telefon
 - [x] (#525) Hovedmeny: dagens utfordring og ukas quiz som to ruter
 - [x] (#526) Gi ut de nye rutene på hovedmenyen
-- [ ] (#536) Testmodus for testbygg (15 trykk på ballen) og rutene uten «Spill»
-- [ ] (#537) Gi ut rutene uten «Spill»
-- [ ] (#546) Bildequiz: ⓘ avslørte svaret, skjules nå til man har svart
-- [ ] (#547) Gi ut rettingen av ⓘ i bildequizen
+- [x] (#536) Testmodus for testbygg (15 trykk på ballen) og rutene uten «Spill»
+- [x] (#537) Gi ut rutene uten «Spill»
+- [x] (#546) Bildequiz: ⓘ avslørte svaret, skjules nå til man har svart
+- [x] (#547) Gi ut rettingen av ⓘ i bildequizen

@@ -526,3 +526,6 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Jon oppdaget at ⓘ på bildet viste bildetittelen (med spillerens navn) og lenke til bildesiden, så det virket som en fasit.
 - Nå viser ⓘ før man har svart bare at fotograf og lisens kommer etter svaret. Etter svaret vises alt som før. Alle bildene står fortsatt under Bildekreditering i innstillingene (uten bilder, så ingen kobling til svar).
 - 160 tester grønne. Ikke gitt ut.
+
+## 2026-12-02 (bygg 21 gitt ut)
+- Jon sa «Ja, gi ut». Bygg 21 til Android og nett: rutene uten «Spill», ⓘ i bildequizen røper ikke lenger svaret, og testmodus i kodebasen (bare i testbygg, ikke i utgitte versjoner). 160 tester grønne.
