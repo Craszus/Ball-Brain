@@ -541,4 +541,5 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - 139 nye spillerbilder (395 totalt) og 41 nye stadionbilder (171 totalt) fra Wikimedia Commons, kontrollert for utsnitt, logoer og navn som røper svaret.
 - Serverdata i supabase/content_2026_12_04.sql (kjøres i Supabase sammen med utgivelsen). Rekkefølgen på gamle sorteringsspørsmål er låst, så poengberegningen stemmer.
 - Dommer/VAR-spørsmålene er skrevet fra IFAB-reglene etter hukommelsen og bør faktasjekkes.
+- SQL-en er kjørt i Supabase og kontrollert: 700 aktive spørsmål (40 i «Dommer og VAR»), 1309 bildesvar, 173 steder.
 - Neste: faktasjekk av dommer/VAR-spørsmålene.
