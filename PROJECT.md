@@ -24,7 +24,7 @@ Ball Brain skal føles konkurransepreget, sosialt og givende på samme tid.
 Brukerne skal oppleve at fotballkunnskapen deres blir målt, anerkjent og feiret.
 - Mål: Lanse MVP (Minimum Viable Product) av Ball Brain på App Store og Google Play med bildesortering, regler-kunnskap, lokal rangering og 1v1-modus innen 30. november 2026.
 
-## Plan (47/68 ferdige)
+## Plan (47/67 ferdige)
 
 **Fase 1: Grunnmur & MVP-prototyp**
 - [x] Oppsett Flutter-prosjekt og Supabase-konto (frist 2026-11-23)
@@ -40,9 +40,8 @@ Brukerne skal oppleve at fotballkunnskapen deres blir målt, anerkjent og feiret
 - [x] Implementer 1v1-modus med tidsbegrensning og real-time scoring (Supabase Realtime) (frist 2026-11-27)
 
 **Fase 3: Polering, Testing & Lansering**
-- [ ] Beta-test med 50–100 brukere, samle bugger og fikse UX (frist 2026-11-26)
-- [ ] Oppsett personvern (GDPR), vilkår, datadeling og monetisering (annonser/premium) (frist 2026-11-25)
-- [ ] App Store Connect / Google Play Console oppsett og lansering (frist 2026-11-24)
+- [ ] Oppsett personvern (GDPR), vilkår, datadeling og monetisering (annonser/premium) (frist 2027-01-31)
+- [ ] App Store Connect / Google Play Console oppsett og lansering (frist 2027-01-31)
 
 **Fra Claude**
 - [x] Personvernerklæring, vilkår og «Slett all min data» i appen (del av #252)
@@ -218,3 +217,4 @@ Skriv beslutninger som punkter her (`- Valgte X fordi Y`). Odin henter dem inn s
 - 2026-12-01: Testmodus (alle svar riktige) finnes bare i testbygg, så testere og andre ikke kan bruke den til å skaffe seg XP og troféer.
 - 2026-12-02: Bildekreditering i bildequizen (ⓘ) skjules til man har svart, siden tittel og bildeside avslører hvem det er.
 - 2026-12-02: Innstillinger har «Laget av Jon Bjørgvin Ingolfsson · Craszus Design» nederst, som i Odin.
+- 2026-12-04: Det 11. temaet i regler-quizen er «Dommer og VAR».

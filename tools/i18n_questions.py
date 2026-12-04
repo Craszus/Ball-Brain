@@ -502,4 +502,13 @@ for dec in ['8,00', '7,50', '7,32', '7,00', '2,30', '2,60', '2,50', '2,44', '9,1
     Q.append(('%s meter' % dec, '%s metres' % dec.replace(',', '.'), '%s meter' % dec,
               '%s meter' % dec, '%s Meter' % dec, '%s metros' % dec, '%s mètres' % dec))
 
+# runde 3 (tools/questions_new.py)
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+import questions_new as _new  # noqa: E402
+import i18n_ui as _ui  # noqa: E402
+import i18n_school as _school  # noqa: E402
+Q += _new.i18n_rows({r[0] for r in Q + _ui.UI + _ui.LEGAL_EXTRA + _school.SCHOOL})
+
 QUESTIONS = Q

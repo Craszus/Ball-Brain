@@ -65,3 +65,4 @@ docs/tegneserie/
 
 # Ukas quiz: spørsmål og fasit holdes utenfor det offentlige repoet
 ukasquiz/
+tools/.face_cache/

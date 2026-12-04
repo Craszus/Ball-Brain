@@ -142,6 +142,7 @@ CITY = {
     "Fredrikstad stadion": "Fredrikstad",
     "Marienlyst stadion": "Drammen",
     "Alfheim stadion": "Tromsø",
+    "Romssa Arena (Alfheim)": "Tromsø",
     "Morumbi": "São Paulo",
     "Arena Corinthians": "São Paulo",
     "Mineirão": "Belo Horizonte",
@@ -160,7 +161,62 @@ CITY = {
     "Stade Mohammed V": "Casablanca",
     "Cape Town Stadium": "Cape Town",
     "Stadium Australia": "Sydney",
+    # Runde 3 (2026-12-04): stadioner fra tools/more_round3.py
+    "Vicarage Road": "Watford",
+    "Kenilworth Road": "Luton",
+    "Bet365 Stadium": "Stoke-on-Trent",
+    "The Hawthorns": "West Bromwich",
+    "Pride Park": "Derby",
+    "Fratton Park": "Portsmouth",
+    "Gtech Community Stadium": "London",
+    "Cardiff City Stadium": "Cardiff",
+    "Swansea.com Stadium": "Swansea",
+    "Easter Road": "Edinburgh",
+    "Windsor Park": "Belfast",
+    "Coliseum": "Getafe",
+    "El Sadar": "Pamplona",
+    "Mendizorrotza": "Vitoria-Gasteiz",
+    "José Zorrilla": "Valladolid",
+    "RCDE Stadium": "Barcelona",
+    "La Romareda": "Zaragoza",
+    "Red Bull Arena Leipzig": "Leipzig",
+    "Europa-Park Stadion": "Freiburg",
+    "Mewa Arena": "Mainz",
+    "Max-Morlock-Stadion": "Nürnberg",
+    "Fritz-Walter-Stadion": "Kaiserslautern",
+    "Stadio Friuli": "Udine",
+    "Stadio Renzo Barbera": "Palermo",
+    "Stadio San Nicola": "Bari",
+    "Roazhon Park": "Rennes",
+    "Stade de la Meinau": "Strasbourg",
+    "Stadium de Toulouse": "Toulouse",
+    "Matmut Atlantique": "Bordeaux",
+    "De Grolsch Veste": "Enschede",
+    "Estádio do Bessa": "Porto",
+    "Red Bull Arena Salzburg": "Salzburg",
+    "Stadion Wankdorf": "Bern",
+    "Toumba": "Thessaloniki",
+    "Poljud": "Split",
+    "Donbass Arena": "Donetsk",
+    "Ullevi": "Göteborg",
+    "Eleda Stadion": "Malmö",
+    "Skagerak Arena": "Skien",
+    "Color Line Stadion": "Ålesund",
+    "Beira-Rio": "Porto Alegre",
+    "Arena do Grêmio": "Porto Alegre",
+    "Libertadores de América": "Avellaneda",
+    "El Cilindro": "Avellaneda",
+    "Estadio Akron": "Guadalajara",
+    "Mercedes-Benz Stadium": "Atlanta",
+    "BC Place": "Vancouver",
 }
+
+
+# Steder uten bilde i stadiums.json (bildet er fjernet, men stedet er fortsatt med på kartet).
+UTEN_BILDE = [
+    {"id": "allianz-stadium", "name": "Allianz Stadium", "club": "Juventus", "country": "Italia",
+     "lat": 45.10944444, "lon": 7.64111111},
+]
 
 
 def initials(text):
@@ -170,6 +226,7 @@ def initials(text):
 
 def main():
     stadiums = json.loads((ROOT / "assets" / "media" / "stadiums.json").read_text(encoding="utf-8"))
+    stadiums += UTEN_BILDE
     places, missing = [], []
     for s in stadiums:
         city = CITY.get(s["name"])

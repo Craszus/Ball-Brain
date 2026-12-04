@@ -1,6 +1,6 @@
 """Finner ansiktet i hvert spillerbilde og lagrer utsnittet i assets/media/players.json.
 
-Kjør (trenger opencv-python-headless og numpy):
+Kjør (trenger numpy og opencv-python-headless<5; versjon 5 har ikke Haar-detektoren):
   python tools/face_crops.py
 Laster ned bildene (960 px) midlertidig, finner største ansikt (Haar), og skriver
 crop = {cx, cy, s}: senter (andel av bildebredde/-høyde) og sidelengde (andel av bildebredden).

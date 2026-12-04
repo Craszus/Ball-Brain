@@ -6142,5 +6142,3341 @@
    "s": 0.7407
   },
   "file": "assets/media/img/players/pierre-emerick-aubameyang.jpg"
+ },
+ {
+  "id": "gianluigi-donnarumma",
+  "name": "Gianluigi Donnarumma",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Norway_Italy_-_June_2025_A_17_%28Gianluigi_Donnarumma%29.jpg/960px-Norway_Italy_-_June_2025_A_17_%28Gianluigi_Donnarumma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Norway Italy - June 2025 A 17 (Gianluigi Donnarumma).jpg",
+   "author": "MichaelEmilio",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_17_(Gianluigi_Donnarumma).jpg",
+   "width": 900,
+   "height": 1187,
+   "origWidth": 1034,
+   "origHeight": 1364
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.51,
+   "cy": 0.34,
+   "s": 0.65
+  },
+  "file": "assets/media/img/players/gianluigi-donnarumma.jpg"
+ },
+ {
+  "id": "ørjan-nyland",
+  "name": "Ørjan Nyland",
+  "nationality": "Norge",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Orjan_Nyland_France_v_Norway_26_June_26-023_%28cropped%29.jpg/960px-Orjan_Nyland_France_v_Norway_26_June_26-023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Orjan Nyland France v Norway 26 June 26-023 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Orjan_Nyland_France_v_Norway_26_June_26-023_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2304,
+   "origHeight": 3455
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.49,
+   "cy": 0.27,
+   "s": 0.55
+  },
+  "file": "assets/media/img/players/orjan-nyland.jpg"
+ },
+ {
+  "id": "aaron-ramsdale",
+  "name": "Aaron Ramsdale",
+  "nationality": "England",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Aaron_Ramsdale_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Aaron Ramsdale 2026.png",
+   "author": "Oche180",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_2026.png",
+   "width": 900,
+   "height": 1510,
+   "origWidth": 317,
+   "origHeight": 532
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.5564,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/aaron-ramsdale.jpg"
+ },
+ {
+  "id": "robert-sánchez",
+  "name": "Robert Sánchez",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Robert_S%C3%A1nchez_FIFA_Club_World_Cup_final_extraction.jpg/960px-Robert_S%C3%A1nchez_FIFA_Club_World_Cup_final_extraction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Robert Sánchez FIFA Club World Cup final extraction.jpg",
+   "author": "The White House",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Robert_S%C3%A1nchez_FIFA_Club_World_Cup_final_extraction.jpg",
+   "width": 900,
+   "height": 1125,
+   "origWidth": 1118,
+   "origHeight": 1398
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5174,
+   "cy": 0.3861,
+   "s": 0.9653
+  },
+  "file": "assets/media/img/players/robert-sanchez.jpg"
+ },
+ {
+  "id": "giorgi-mamardashvili",
+  "name": "Giorgi Mamardashvili",
+  "nationality": "Georgia",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Liverpool_Players_04012026_%285%29_-_Mamardashvili.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Liverpool Players 04012026 (5) - Mamardashvili.jpg",
+   "author": "Timmy96",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Liverpool_Players_04012026_(5)_-_Mamardashvili.jpg",
+   "width": 900,
+   "height": 957,
+   "origWidth": 895,
+   "origHeight": 952
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.6102,
+   "cy": 0.3855,
+   "s": 0.7796
+  },
+  "file": "assets/media/img/players/giorgi-mamardashvili.jpg"
+ },
+ {
+  "id": "wojciech-szczęsny",
+  "name": "Wojciech Szczęsny",
+  "nationality": "Polen",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Wojciech_Szcz%C4%99sny.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Wojciech Szczęsny.png",
+   "author": "La Gazzetta dello Sport",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Wojciech_Szcz%C4%99sny.png",
+   "width": 900,
+   "height": 970,
+   "origWidth": 666,
+   "origHeight": 718
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.4638,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/wojciech-szczesny.jpg"
+ },
+ {
+  "id": "mile-svilar",
+  "name": "Mile Svilar",
+  "nationality": "Serbia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mile_Svilar_%28cropped%29.jpeg/960px-Mile_Svilar_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Mile Svilar (cropped).jpeg",
+   "author": "Original: LittleWhites / Derivative work: Danyele",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Mile_Svilar_(cropped).jpeg",
+   "width": 900,
+   "height": 1344,
+   "origWidth": 1711,
+   "origHeight": 2556
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.4125,
+   "cy": 0.1925,
+   "s": 0.3565
+  },
+  "file": "assets/media/img/players/mile-svilar.jpg"
+ },
+ {
+  "id": "anatoliy-trubin",
+  "name": "Anatoliy Trubin",
+  "nationality": "Ukraina",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/%D0%9E%D1%82%D0%B1%D0%BE%D1%80_%D0%BA_%D0%A7%D0%9C-2022._%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD_1-1._31_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2021_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1212878_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Отбор к ЧМ-2022. Украина - Казахстан 1-1. 31 марта 2021 года — 1212878 (cropped).jpg",
+   "author": "Yuliia Perekopaiko",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%B1%D0%BE%D1%80_%D0%BA_%D0%A7%D0%9C-2022._%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD_1-1._31_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2021_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1212878_(cropped).jpg",
+   "width": 900,
+   "height": 1269,
+   "origWidth": 273,
+   "origHeight": 385
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.4249,
+   "cy": 0.1922,
+   "s": 0.5372
+  },
+  "file": "assets/media/img/players/anatoliy-trubin.jpg"
+ },
+ {
+  "id": "lucas-chevalier",
+  "name": "Lucas Chevalier",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Chevalier_ASSE_losc_2425_%28cropped%29.jpg/960px-Chevalier_ASSE_losc_2425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Chevalier ASSE losc 2425 (cropped).jpg",
+   "author": "Paté kroute",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Chevalier_ASSE_losc_2425_(cropped).jpg",
+   "width": 900,
+   "height": 1069,
+   "origWidth": 1078,
+   "origHeight": 1281
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.25,
+   "s": 0.7
+  },
+  "file": "assets/media/img/players/lucas-chevalier.jpg"
+ },
+ {
+  "id": "brice-samba",
+  "name": "Brice Samba",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Brice_Samba_France_v_Senegal_16_June_2026-280_%28cropped%29.jpg/960px-Brice_Samba_France_v_Senegal_16_June_2026-280_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Brice Samba France v Senegal 16 June 2026-280 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Brice_Samba_France_v_Senegal_16_June_2026-280_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2667,
+   "origHeight": 4000
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3333,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/brice-samba.jpg"
+ },
+ {
+  "id": "mark-flekken",
+  "name": "Mark Flekken",
+  "nationality": "Nederland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flekken%2C_Mark_Greuther_F%C3%BCrth_15-16_WP_%28cropped%29.jpg/960px-Flekken%2C_Mark_Greuther_F%C3%BCrth_15-16_WP_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Flekken, Mark Greuther Fürth 15-16 WP (cropped).jpg",
+   "author": "Northside",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Flekken,_Mark_Greuther_F%C3%BCrth_15-16_WP_(cropped).jpg",
+   "width": 900,
+   "height": 1193,
+   "origWidth": 1532,
+   "origHeight": 2030
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.6005,
+   "cy": 0.2017,
+   "s": 0.4375
+  },
+  "file": "assets/media/img/players/mark-flekken.jpg"
+ },
+ {
+  "id": "dean-henderson",
+  "name": "Dean Henderson",
+  "nationality": "England",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Dean_Henderson_England_v_Panama_27_June_26-039.jpg/960px-Dean_Henderson_England_v_Panama_27_June_26-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Dean Henderson England v Panama 27 June 26-039.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Dean_Henderson_England_v_Panama_27_June_26-039.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.526,
+   "cy": 0.2623,
+   "s": 0.787
+  },
+  "file": "assets/media/img/players/dean-henderson.jpg"
+ },
+ {
+  "id": "james-trafford",
+  "name": "James Trafford",
+  "nationality": "England",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/James_Trafford_England_v_Ghana_23_June_2026-027.jpg/960px-James_Trafford_England_v_Ghana_23_June_2026-027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "James Trafford England v Ghana 23 June 2026-027.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Trafford_England_v_Ghana_23_June_2026-027.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.4385,
+   "cy": 0.2319,
+   "s": 0.6065
+  },
+  "file": "assets/media/img/players/james-trafford.jpg"
+ },
+ {
+  "id": "egil-selvik",
+  "name": "Egil Selvik",
+  "nationality": "Norge",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Norway_Italy_-_June_2025_A_07_%28cropped%29.jpg/960px-Norway_Italy_-_June_2025_A_07_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Norway Italy - June 2025 A 07 (cropped).jpg",
+   "author": "MichaelEmilio",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_07_(cropped).jpg",
+   "width": 900,
+   "height": 1126,
+   "origWidth": 1760,
+   "origHeight": 2201
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.25,
+   "s": 0.7
+  },
+  "file": "assets/media/img/players/egil-selvik.jpg"
+ },
+ {
+  "id": "péter-gulácsi",
+  "name": "Péter Gulácsi",
+  "nationality": "Ungarn",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3666_by_Stepro.jpg/960px-2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3666_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3666 by Stepro.jpg",
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3666_by_Stepro.jpg",
+   "width": 900,
+   "height": 900,
+   "origWidth": 2738,
+   "origHeight": 2738
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.4525,
+   "cy": 0.4525,
+   "s": 0.9051
+  },
+  "file": "assets/media/img/players/peter-gulacsi.jpg"
+ },
+ {
+  "id": "matz-sels",
+  "name": "Matz Sels",
+  "nationality": "Belgia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Matz_Sels_USMNT_v_Belgium_Mar_28_2026-12_%28cropped%29.jpg/960px-Matz_Sels_USMNT_v_Belgium_Mar_28_2026-12_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Matz Sels USMNT v Belgium Mar 28 2026-12 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Matz_Sels_USMNT_v_Belgium_Mar_28_2026-12_(cropped).jpg",
+   "width": 900,
+   "height": 1199,
+   "origWidth": 2666,
+   "origHeight": 3553
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5823,
+   "cy": 0.311,
+   "s": 0.8287
+  },
+  "file": "assets/media/img/players/matz-sels.jpg"
+ },
+ {
+  "id": "koen-casteels",
+  "name": "Koen Casteels",
+  "nationality": "Belgia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_75.jpg/960px-FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_75.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 75.jpg",
+   "author": "Werner100359",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_VfL_Wolfsburg_(CL-Gruppenphase_20._Oktober_2021)_75.jpg",
+   "width": 900,
+   "height": 1370,
+   "origWidth": 1032,
+   "origHeight": 1571
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5443,
+   "cy": 0.1201,
+   "s": 0.35
+  },
+  "file": "assets/media/img/players/koen-casteels.jpg"
+ },
+ {
+  "id": "simon-mignolet",
+  "name": "Simon Mignolet",
+  "nationality": "Belgia",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Simon_Mignolet_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Simon Mignolet 2018.jpg",
+   "author": "Эдгар Брещанов",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Simon_Mignolet_2018.jpg",
+   "width": 900,
+   "height": 1411,
+   "origWidth": 638,
+   "origHeight": 1000
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3635,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/simon-mignolet.jpg"
+ },
+ {
+  "id": "marco-carnesecchi",
+  "name": "Marco Carnesecchi",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Norway_Italy_-_June_2025_A_19_%28cropped%29.jpg/960px-Norway_Italy_-_June_2025_A_19_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Norway Italy - June 2025 A 19 (cropped).jpg",
+   "author": "MichaelEmilio",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_19_(cropped).jpg",
+   "width": 900,
+   "height": 1126,
+   "origWidth": 2351,
+   "origHeight": 2941
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.6536,
+   "cy": 0.2026,
+   "s": 0.5069
+  },
+  "file": "assets/media/img/players/marco-carnesecchi.jpg"
+ },
+ {
+  "id": "salvatore-sirigu",
+  "name": "Salvatore Sirigu",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Salvatore_Sirigu_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "20150616 - Portugal - Italie - Genève - Salvatore Sirigu 1 (cropped).jpg",
+   "author": "Clément Bucco-Lechat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Salvatore_Sirigu_1_(cropped).jpg",
+   "width": 900,
+   "height": 1391,
+   "origWidth": 420,
+   "origHeight": 649
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3544,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/salvatore-sirigu.jpg"
+ },
+ {
+  "id": "hugo-souza",
+  "name": "Hugo Souza",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hugo_Souza_-_dezembro_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Hugo Souza - dezembro 2025.png",
+   "author": "TV Central do Timão",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Hugo_Souza_-_dezembro_2025.png",
+   "width": 900,
+   "height": 932,
+   "origWidth": 571,
+   "origHeight": 591
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.48,
+   "cy": 0.47,
+   "s": 0.55
+  },
+  "file": "assets/media/img/players/hugo-souza.jpg"
+ },
+ {
+  "id": "weverton",
+  "name": "Weverton",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Weverton_Brazil_V_Morocco_13_June_2026-67_%28cropped%29.jpg/960px-Weverton_Brazil_V_Morocco_13_June_2026-67_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Weverton Brazil V Morocco 13 June 2026-67 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Weverton_Brazil_V_Morocco_13_June_2026-67_(cropped).jpg",
+   "width": 900,
+   "height": 1349,
+   "origWidth": 2766,
+   "origHeight": 4147
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5526,
+   "cy": 0.2803,
+   "s": 0.8403
+  },
+  "file": "assets/media/img/players/weverton.jpg"
+ },
+ {
+  "id": "gerónimo-rulli",
+  "name": "Gerónimo Rulli",
+  "nationality": "Argentina",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_%28cropped%29.jpg/960px-Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Geronimo Rulli Argentina v Spain 19 July 2026-267 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_(cropped).jpg",
+   "width": 900,
+   "height": 1416,
+   "origWidth": 2438,
+   "origHeight": 3837
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3177,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/geronimo-rulli.jpg"
+ },
+ {
+  "id": "franco-armani",
+  "name": "Franco Armani",
+  "nationality": "Argentina",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Franco_Armani_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Franco Armani 2018.jpg",
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Franco_Armani_2018.jpg",
+   "width": 900,
+   "height": 1312,
+   "origWidth": 632,
+   "origHeight": 921
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.55,
+   "cy": 0.45,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/franco-armani.jpg"
+ },
+ {
+  "id": "sergio-romero",
+  "name": "Sergio Romero",
+  "nationality": "Argentina",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Russia-Argentina_2017_%28cropped_Sergio_Romero%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Russia-Argentina 2017 (cropped Sergio Romero).jpg",
+   "author": "Дмитрий Садовников",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Russia-Argentina_2017_(cropped_Sergio_Romero).jpg",
+   "width": 900,
+   "height": 1153,
+   "origWidth": 281,
+   "origHeight": 360
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.427,
+   "cy": 0.2778,
+   "s": 0.7117
+  },
+  "file": "assets/media/img/players/sergio-romero.jpg"
+ },
+ {
+  "id": "fernando-muslera",
+  "name": "Fernando Muslera",
+  "nationality": "Uruguay",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Fernando_Muslera_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Fernando Muslera in 2021.jpg",
+   "author": "Анна Нэсси",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Fernando_Muslera_in_2021.jpg",
+   "width": 900,
+   "height": 1113,
+   "origWidth": 928,
+   "origHeight": 1148
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5388,
+   "cy": 0.1897,
+   "s": 0.4693
+  },
+  "file": "assets/media/img/players/fernando-muslera.jpg"
+ },
+ {
+  "id": "david-ospina",
+  "name": "David Ospina",
+  "nationality": "Colombia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/David_Ospina_en_2026.jpg/960px-David_Ospina_en_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "David Ospina en 2026.jpg",
+   "author": "Fotografía oficial de la Presidencia de Colombia",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:David_Ospina_en_2026.jpg",
+   "width": 900,
+   "height": 1200,
+   "origWidth": 968,
+   "origHeight": 1291
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.4871,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/david-ospina.jpg"
+ },
+ {
+  "id": "maarten-stekelenburg",
+  "name": "Maarten Stekelenburg",
+  "nationality": "Nederland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/GAE_-_Ajax_-_52788476880_%28Maarten_Stekelenburg%29.jpg/960px-GAE_-_Ajax_-_52788476880_%28Maarten_Stekelenburg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "GAE - Ajax - 52788476880 (Maarten Stekelenburg).jpg",
+   "author": "Carlo Bruil Fotografie",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788476880_(Maarten_Stekelenburg).jpg",
+   "width": 900,
+   "height": 1027,
+   "origWidth": 2328,
+   "origHeight": 2657
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5927,
+   "cy": 0.2609,
+   "s": 0.5417
+  },
+  "file": "assets/media/img/players/maarten-stekelenburg.jpg"
+ },
+ {
+  "id": "jasper-cillessen",
+  "name": "Jasper Cillessen",
+  "nationality": "Nederland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/GAE_-_NEC_-_53493777654_%28Jasper_Cillessen%29.jpg/960px-GAE_-_NEC_-_53493777654_%28Jasper_Cillessen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "GAE - NEC - 53493777654 (Jasper Cillessen).jpg",
+   "author": "Carlo Bruil Fotografie",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:GAE_-_NEC_-_53493777654_(Jasper_Cillessen).jpg",
+   "width": 900,
+   "height": 1072,
+   "origWidth": 1012,
+   "origHeight": 1205
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5828,
+   "cy": 0.4143,
+   "s": 0.8079
+  },
+  "file": "assets/media/img/players/jasper-cillessen.jpg"
+ },
+ {
+  "id": "tim-krul",
+  "name": "Tim Krul",
+  "nationality": "Nederland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Tim_Krul_%28Professional_Footballer_%26_Investor%29_%2854920951061%29_%28cropped%29.jpg/960px-Tim_Krul_%28Professional_Footballer_%26_Investor%29_%2854920951061%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Tim Krul (Professional Footballer & Investor) (54920951061) (cropped).jpg",
+   "author": "Ukjent fotograf",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Tim_Krul_(Professional_Footballer_%26_Investor)_(54920951061)_(cropped).jpg",
+   "width": 900,
+   "height": 1200,
+   "origWidth": 1369,
+   "origHeight": 1826
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.375,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/tim-krul.jpg"
+ },
+ {
+  "id": "igor-akinfeev",
+  "name": "Igor Akinfeev",
+  "nationality": "Russland",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Igor_Akinfeev_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Igor Akinfeev 2020.jpg",
+   "author": "Артем Гусев",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Igor_Akinfeev_2020.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 700,
+   "origHeight": 1050
+  },
+  "pos": "GK",
+  "crop": {
+   "cx": 0.51,
+   "cy": 0.27,
+   "s": 0.6
+  },
+  "file": "assets/media/img/players/igor-akinfeev.jpg"
+ },
+ {
+  "id": "gavi",
+  "name": "Gavi",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Gavi_Argentina_v_Spain_19_July_2026-013.jpg/960px-Gavi_Argentina_v_Spain_19_July_2026-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Gavi Argentina v Spain 19 July 2026-013.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Gavi_Argentina_v_Spain_19_July_2026-013.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4599,
+   "cy": 0.2927,
+   "s": 0.7616
+  },
+  "file": "assets/media/img/players/gavi.jpg"
+ },
+ {
+  "id": "pau-cubarsí",
+  "name": "Pau Cubarsí",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_%28cropped%29.jpg/960px-Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Pau Cubarsi Argentina v Spain 19 July 2026-181 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_(cropped).jpg",
+   "width": 900,
+   "height": 1370,
+   "origWidth": 1112,
+   "origHeight": 1693
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4969,
+   "cy": 0.2668,
+   "s": 0.7963
+  },
+  "file": "assets/media/img/players/pau-cubarsi.jpg"
+ },
+ {
+  "id": "fabián-ruiz",
+  "name": "Fabián Ruiz",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Fabian_Ruiz_Argentina_v_Spain_19_July_2026-315_%28cropped%29.jpg/960px-Fabian_Ruiz_Argentina_v_Spain_19_July_2026-315_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Fabian Ruiz Argentina v Spain 19 July 2026-315 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Fabian_Ruiz_Argentina_v_Spain_19_July_2026-315_(cropped).jpg",
+   "width": 900,
+   "height": 1194,
+   "origWidth": 2347,
+   "origHeight": 3114
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3768,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/fabian-ruiz.jpg"
+ },
+ {
+  "id": "mikel-merino",
+  "name": "Mikel Merino",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mikel_Merino_France_v_Spain_7.24.26-241_%28cropped%29.jpg/960px-Mikel_Merino_France_v_Spain_7.24.26-241_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Mikel Merino France v Spain 7.24.26-241 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Mikel_Merino_France_v_Spain_7.24.26-241_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2456,
+   "origHeight": 3684
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3333,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/mikel-merino.jpg"
+ },
+ {
+  "id": "ferran-torres",
+  "name": "Ferran Torres",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ferran_Torres_France_v_Spain_7.24.26-237_%28cropped%29.jpg/960px-Ferran_Torres_France_v_Spain_7.24.26-237_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Ferran Torres France v Spain 7.24.26-237 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Ferran_Torres_France_v_Spain_7.24.26-237_(cropped).jpg",
+   "width": 900,
+   "height": 1351,
+   "origWidth": 1314,
+   "origHeight": 1973
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4578,
+   "cy": 0.3015,
+   "s": 0.9051
+  },
+  "file": "assets/media/img/players/ferran-torres.jpg"
+ },
+ {
+  "id": "marco-asensio",
+  "name": "Marco Asensio",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Marco_Asensio_10_Fenerbah%C3%A7e_20260805_%284%29_%28cropped%29.JPG/960px-Marco_Asensio_10_Fenerbah%C3%A7e_20260805_%284%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Marco Asensio 10 Fenerbahçe 20260805 (4) (cropped).JPG",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Marco_Asensio_10_Fenerbah%C3%A7e_20260805_(4)_(cropped).JPG",
+   "width": 900,
+   "height": 928,
+   "origWidth": 2971,
+   "origHeight": 3065
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.6464,
+   "cy": 0.3356,
+   "s": 0.6921
+  },
+  "file": "assets/media/img/players/marco-asensio.jpg"
+ },
+ {
+  "id": "isco",
+  "name": "Isco",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Liver-RM_%285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Liver-RM (5) (cropped).jpg",
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Liver-RM_(5)_(cropped).jpg",
+   "width": 900,
+   "height": 1524,
+   "origWidth": 359,
+   "origHeight": 608
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3109,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/isco.jpg"
+ },
+ {
+  "id": "cesc-fàbregas",
+  "name": "Cesc Fàbregas",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2023_-_Cesc_Fabregas_%28cropped%29.jpg/960px-2023_-_Cesc_Fabregas_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "2023 - Cesc Fabregas (cropped).jpg",
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2023_-_Cesc_Fabregas_(cropped).jpg",
+   "width": 900,
+   "height": 1250,
+   "origWidth": 1161,
+   "origHeight": 1613
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3598,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/cesc-fabregas.jpg"
+ },
+ {
+  "id": "santi-cazorla",
+  "name": "Santi Cazorla",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Santi_Cazorla%2C_2012-08-18_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Santi Cazorla, 2012-08-18 (cropped).jpg",
+   "author": "Ronnie Macdonald",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Santi_Cazorla,_2012-08-18_(cropped).jpg",
+   "width": 900,
+   "height": 1484,
+   "origWidth": 616,
+   "origHeight": 1016
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3031,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/santi-cazorla.jpg"
+ },
+ {
+  "id": "juan-mata",
+  "name": "Juan Mata",
+  "nationality": "Spania",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Juan_Mata_Melbourne_Victory_Signing_Press_Conference_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Juan Mata Melbourne Victory Signing Press Conference (cropped).png",
+   "author": "Paladisious",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Juan_Mata_Melbourne_Victory_Signing_Press_Conference_(cropped).png",
+   "width": 900,
+   "height": 1110,
+   "origWidth": 876,
+   "origHeight": 1080
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5274,
+   "cy": 0.3519,
+   "s": 0.8676
+  },
+  "file": "assets/media/img/players/juan-mata.jpg"
+ },
+ {
+  "id": "bradley-barcola",
+  "name": "Bradley Barcola",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/960px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Bradley Barcola France v Spain 7.24.26-112 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Spain_7.24.26-112_(cropped).jpg",
+   "width": 900,
+   "height": 1444,
+   "origWidth": 1751,
+   "origHeight": 2810
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3115,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/bradley-barcola.jpg"
+ },
+ {
+  "id": "marcus-thuram",
+  "name": "Marcus Thuram",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Marcus_Thuram_France_v_Senegal_16_June_2026-261_%28cropped%29.jpg/960px-Marcus_Thuram_France_v_Senegal_16_June_2026-261_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Marcus Thuram France v Senegal 16 June 2026-261 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Marcus_Thuram_France_v_Senegal_16_June_2026-261_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 1920,
+   "origHeight": 2879
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3336,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/marcus-thuram.jpg"
+ },
+ {
+  "id": "eduardo-camavinga",
+  "name": "Eduardo Camavinga",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ofrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_%2852109790215%29_%28cropped%29.jpg/960px-Ofrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_%2852109790215%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Ofrenda de la Liga y la Champions-13-L.Millán (52109790215) (cropped).jpg",
+   "author": "Fotografías Archimadrid.es",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Ofrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_(52109790215)_(cropped).jpg",
+   "width": 900,
+   "height": 1306,
+   "origWidth": 2049,
+   "origHeight": 2974
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.52,
+   "cy": 0.32,
+   "s": 0.6
+  },
+  "file": "assets/media/img/players/eduardo-camavinga.jpg"
+ },
+ {
+  "id": "jules-koundé",
+  "name": "Jules Koundé",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Jules_Kounde_France_v_Senegal_16_June_2026-449_%28cropped%29.jpg/960px-Jules_Kounde_France_v_Senegal_16_June_2026-449_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Jules Kounde France v Senegal 16 June 2026-449 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Jules_Kounde_France_v_Senegal_16_June_2026-449_(cropped).jpg",
+   "width": 900,
+   "height": 1349,
+   "origWidth": 1582,
+   "origHeight": 2372
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.437,
+   "cy": 0.3068,
+   "s": 0.7616
+  },
+  "file": "assets/media/img/players/jules-kounde.jpg"
+ },
+ {
+  "id": "dayot-upamecano",
+  "name": "Dayot Upamecano",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Dayot_Upamecano_France_v_Senegal_16_June_2026-402_%28cropped%29.jpg/960px-Dayot_Upamecano_France_v_Senegal_16_June_2026-402_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Dayot Upamecano France v Senegal 16 June 2026-402 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Dayot_Upamecano_France_v_Senegal_16_June_2026-402_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2352,
+   "origHeight": 3528
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.25,
+   "s": 0.7
+  },
+  "file": "assets/media/img/players/dayot-upamecano.jpg"
+ },
+ {
+  "id": "theo-hernandez",
+  "name": "Theo Hernandez",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Theo_Hernandez_France_v_Sweden_6.30.26-245.jpg/960px-Theo_Hernandez_France_v_Sweden_6.30.26-245.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Theo Hernandez France v Sweden 6.30.26-245.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Theo_Hernandez_France_v_Sweden_6.30.26-245.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4115,
+   "cy": 0.196,
+   "s": 0.588
+  },
+  "file": "assets/media/img/players/theo-hernandez.jpg"
+ },
+ {
+  "id": "raphaël-varane",
+  "name": "Raphaël Varane",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Liver-RM_%288%29_%28Varane%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Liver-RM (8) (Varane).jpg",
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Liver-RM_(8)_(Varane).jpg",
+   "width": 900,
+   "height": 1347,
+   "origWidth": 352,
+   "origHeight": 527
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3738,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/raphael-varane.jpg"
+ },
+ {
+  "id": "blaise-matuidi",
+  "name": "Blaise Matuidi",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Matuidi_PSG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Matuidi PSG.jpg",
+   "author": "Илья Хохлов",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Matuidi_PSG.jpg",
+   "width": 900,
+   "height": 1358,
+   "origWidth": 464,
+   "origHeight": 700
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.8132,
+   "cy": 0.1657,
+   "s": 0.3736
+  },
+  "file": "assets/media/img/players/blaise-matuidi.jpg"
+ },
+ {
+  "id": "samir-nasri",
+  "name": "Samir Nasri",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Samir_Nasri_Euro_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Samir Nasri Euro 2012.jpg",
+   "author": "Станислав Ведмидь/Stanislav Vedmid'/Stanisław Wiedmid'",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Samir_Nasri_Euro_2012.jpg",
+   "width": 900,
+   "height": 1108,
+   "origWidth": 472,
+   "origHeight": 581
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5504,
+   "cy": 0.3653,
+   "s": 0.8992
+  },
+  "file": "assets/media/img/players/samir-nasri.jpg"
+ },
+ {
+  "id": "lilian-thuram",
+  "name": "Lilian Thuram",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Lilian_Thuram_-_F%C3%A9vrier_2013.jpg/960px-Lilian_Thuram_-_F%C3%A9vrier_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Lilian Thuram - Février 2013.jpg",
+   "author": "English : This photo has been taken by Matthieu Riegler (User:Kyro) and released under the licenses stated below. You are free to use it for",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Lilian_Thuram_-_F%C3%A9vrier_2013.jpg",
+   "width": 900,
+   "height": 1056,
+   "origWidth": 2699,
+   "origHeight": 3168
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.4259,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/lilian-thuram.jpg"
+ },
+ {
+  "id": "marcel-desailly",
+  "name": "Marcel Desailly",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Marcel_Desailly_-_240422_192752-3_%28cropped%29.jpg/960px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Marcel_Desailly_-_240422_192752-3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "25th Laureus World Sports Awards - Red Carpet - Marcel Desailly - 240422 192752-3 (cropped).jpg",
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Marcel_Desailly_-_240422_192752-3_(cropped).jpg",
+   "width": 900,
+   "height": 1181,
+   "origWidth": 1382,
+   "origHeight": 1814
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.33,
+   "s": 0.37
+  },
+  "file": "assets/media/img/players/marcel-desailly.jpg"
+ },
+ {
+  "id": "robert-pires",
+  "name": "Robert Pires",
+  "nationality": "Frankrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Robert_Pires_2011.jpg/960px-Robert_Pires_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Robert Pires 2011.jpg",
+   "author": "Doha Stadium Plus Qatar",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Robert_Pires_2011.jpg",
+   "width": 900,
+   "height": 1248,
+   "origWidth": 1800,
+   "origHeight": 2495
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.4271,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/robert-pires.jpg"
+ },
+ {
+  "id": "ollie-watkins",
+  "name": "Ollie Watkins",
+  "nationality": "England",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ollie_Watkins_England_v_Ghana_23_June_2026-035.jpg/960px-Ollie_Watkins_England_v_Ghana_23_June_2026-035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Ollie Watkins England v Ghana 23 June 2026-035.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Ollie_Watkins_England_v_Ghana_23_June_2026-035.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5917,
+   "cy": 0.2546,
+   "s": 0.7639
+  },
+  "file": "assets/media/img/players/ollie-watkins.jpg"
+ },
+ {
+  "id": "anthony-gordon",
+  "name": "Anthony Gordon",
+  "nationality": "England",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Anthony_Gordon_England_v_Ghana_23_June_2026-017_%28cropped%29.jpg/960px-Anthony_Gordon_England_v_Ghana_23_June_2026-017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Anthony Gordon England v Ghana 23 June 2026-017 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Gordon_England_v_Ghana_23_June_2026-017_(cropped).jpg",
+   "width": 900,
+   "height": 1270,
+   "origWidth": 2392,
+   "origHeight": 3375
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.566,
+   "cy": 0.3075,
+   "s": 0.8681
+  },
+  "file": "assets/media/img/players/anthony-gordon.jpg"
+ },
+ {
+  "id": "kobbie-mainoo",
+  "name": "Kobbie Mainoo",
+  "nationality": "England",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kobbie_Mainoo_England_v_Ghana_23_June_2026-042.jpg/960px-Kobbie_Mainoo_England_v_Ghana_23_June_2026-042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Kobbie Mainoo England v Ghana 23 June 2026-042.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Kobbie_Mainoo_England_v_Ghana_23_June_2026-042.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5297,
+   "cy": 0.2585,
+   "s": 0.7755
+  },
+  "file": "assets/media/img/players/kobbie-mainoo.jpg"
+ },
+ {
+  "id": "eberechi-eze",
+  "name": "Eberechi Eze",
+  "nationality": "England",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg/960px-Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Eberechi Eze England v Ghana 23 June 2026-039.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.501,
+   "cy": 0.2493,
+   "s": 0.7315
+  },
+  "file": "assets/media/img/players/eberechi-eze.jpg"
+ },
+ {
+  "id": "marc-guéhi",
+  "name": "Marc Guéhi",
+  "nationality": "England",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Marc_Guehi_England_v_Panama_27_June_26-182.jpg/960px-Marc_Guehi_England_v_Panama_27_June_26-182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Marc Guehi England v Panama 27 June 26-182.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Panama_27_June_26-182.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3333,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/marc-guehi.jpg"
+ },
+ {
+  "id": "steven-gerrard",
+  "name": "Steven Gerrard",
+  "nationality": "England",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Steven_Gerrard_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Steven Gerrard 2018.jpg",
+   "author": "Эдгар Брещанов",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Steven_Gerrard_2018.jpg",
+   "width": 900,
+   "height": 1352,
+   "origWidth": 412,
+   "origHeight": 619
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.43,
+   "cy": 0.31,
+   "s": 0.65
+  },
+  "file": "assets/media/img/players/steven-gerrard.jpg"
+ },
+ {
+  "id": "ashley-cole",
+  "name": "Ashley Cole",
+  "nationality": "England",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/ACole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "ACole.JPG",
+   "author": "Stanislav Vedmid",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:ACole.JPG",
+   "width": 900,
+   "height": 1128,
+   "origWidth": 292,
+   "origHeight": 366
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3989,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/ashley-cole.jpg"
+ },
+ {
+  "id": "peter-crouch",
+  "name": "Peter Crouch",
+  "nationality": "England",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Chelsea_3_Stoke_0_%2813677350585%29_-_Peter_Crouch_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Chelsea 3 Stoke 0 (13677350585) - Peter Crouch (cropped).jpg",
+   "author": "Original: CFC Unofficial (Debs) / Derivative work: Danyele",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Chelsea_3_Stoke_0_(13677350585)_-_Peter_Crouch_(cropped).jpg",
+   "width": 900,
+   "height": 1218,
+   "origWidth": 735,
+   "origHeight": 995
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5354,
+   "cy": 0.2668,
+   "s": 0.6924
+  },
+  "file": "assets/media/img/players/peter-crouch.jpg"
+ },
+ {
+  "id": "jamie-carragher",
+  "name": "Jamie Carragher",
+  "nationality": "England",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Football_against_poverty_2014_-_Jamie_Carragher_%28cropped%29.jpg/960px-Football_against_poverty_2014_-_Jamie_Carragher_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Football against poverty 2014 - Jamie Carragher (cropped).jpg",
+   "author": "Ludovic Péron",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Jamie_Carragher_(cropped).jpg",
+   "width": 900,
+   "height": 1189,
+   "origWidth": 1041,
+   "origHeight": 1375
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3785,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/jamie-carragher.jpg"
+ },
+ {
+  "id": "nico-schlotterbeck",
+  "name": "Nico Schlotterbeck",
+  "nationality": "Tyskland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg/960px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–069.jpg",
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93069.jpg",
+   "width": 900,
+   "height": 1023,
+   "origWidth": 2483,
+   "origHeight": 2823
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5182,
+   "cy": 0.3371,
+   "s": 0.7662
+  },
+  "file": "assets/media/img/players/nico-schlotterbeck.jpg"
+ },
+ {
+  "id": "jonathan-tah",
+  "name": "Jonathan Tah",
+  "nationality": "Tyskland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Jonathan_Tah_Ecuador_v_Germany_25_June_2026-116.jpg/960px-Jonathan_Tah_Ecuador_v_Germany_25_June_2026-116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Jonathan Tah Ecuador v Germany 25 June 2026-116.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Jonathan_Tah_Ecuador_v_Germany_25_June_2026-116.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5245,
+   "cy": 0.3156,
+   "s": 0.9468
+  },
+  "file": "assets/media/img/players/jonathan-tah.jpg"
+ },
+ {
+  "id": "niclas-füllkrug",
+  "name": "Niclas Füllkrug",
+  "nationality": "Tyskland",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/NiclasF%C3%BCllkrug_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "NiclasFüllkrug (cropped).jpg",
+   "author": "Silesia711",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:NiclasF%C3%BCllkrug_(cropped).jpg",
+   "width": 900,
+   "height": 1344,
+   "origWidth": 886,
+   "origHeight": 1323
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.522,
+   "cy": 0.1893,
+   "s": 0.5041
+  },
+  "file": "assets/media/img/players/niclas-fullkrug.jpg"
+ },
+ {
+  "id": "mario-götze",
+  "name": "Mario Götze",
+  "nationality": "Tyskland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mario_G%C3%B6tze%2C_Germany_national_football_team_%2807%29.jpg/960px-Mario_G%C3%B6tze%2C_Germany_national_football_team_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Mario Götze, Germany national football team (07).jpg",
+   "author": "Steindy (talk) 19:34, 27 June 2011 (UTC)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Mario_G%C3%B6tze,_Germany_national_football_team_(07).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 1200,
+   "origHeight": 1800
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3333,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/mario-gotze.jpg"
+ },
+ {
+  "id": "marco-reus",
+  "name": "Marco Reus",
+  "nationality": "Tyskland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93126.jpg/960px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–126.jpg",
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93126.jpg",
+   "width": 900,
+   "height": 1140,
+   "origWidth": 1096,
+   "origHeight": 1388
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5984,
+   "cy": 0.3061,
+   "s": 0.7755
+  },
+  "file": "assets/media/img/players/marco-reus.jpg"
+ },
+ {
+  "id": "per-mertesacker",
+  "name": "Per Mertesacker",
+  "nationality": "Tyskland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/54_Merci_Ars%C3%A8ne_-_Per_Mertesacker_%2827086040527%29.jpg/960px-54_Merci_Ars%C3%A8ne_-_Per_Mertesacker_%2827086040527%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "54 Merci Arsène - Per Mertesacker (27086040527).jpg",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:54_Merci_Ars%C3%A8ne_-_Per_Mertesacker_(27086040527).jpg",
+   "width": 900,
+   "height": 1351,
+   "origWidth": 1902,
+   "origHeight": 2856
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5021,
+   "cy": 0.3336,
+   "s": 0.4398
+  },
+  "file": "assets/media/img/players/per-mertesacker.jpg"
+ },
+ {
+  "id": "lukas-podolski",
+  "name": "Lukas Podolski",
+  "nationality": "Tyskland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Lukas_Podolski_2023.jpg/960px-Lukas_Podolski_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Lukas Podolski 2023.jpg",
+   "author": "Jacek Stanislawek",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_2023.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 1280,
+   "origHeight": 1920
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.48,
+   "cy": 0.18,
+   "s": 0.3
+  },
+  "file": "assets/media/img/players/lukas-podolski.jpg"
+ },
+ {
+  "id": "mats-hummels",
+  "name": "Mats Hummels",
+  "nationality": "Tyskland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93103.jpg/960px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–103.jpg",
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93103.jpg",
+   "width": 900,
+   "height": 1514,
+   "origWidth": 1516,
+   "origHeight": 2550
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.53,
+   "cy": 0.17,
+   "s": 0.5
+  },
+  "file": "assets/media/img/players/mats-hummels.jpg"
+ },
+ {
+  "id": "jérôme-boateng",
+  "name": "Jérôme Boateng",
+  "nationality": "Tyskland",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Jerome_Boateng_Training_2019-04-10_FC_Bayern_Muenchen-2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Jerome Boateng Training 2019-04-10 FC Bayern Muenchen-2 (cropped).jpg",
+   "author": "Rufus46",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Jerome_Boateng_Training_2019-04-10_FC_Bayern_Muenchen-2_(cropped).jpg",
+   "width": 900,
+   "height": 1288,
+   "origWidth": 652,
+   "origHeight": 933
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5261,
+   "cy": 0.1876,
+   "s": 0.5044
+  },
+  "file": "assets/media/img/players/jerome-boateng.jpg"
+ },
+ {
+  "id": "sandro-tonali",
+  "name": "Sandro Tonali",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Norway_Italy_-_June_2025_B_03.jpg/960px-Norway_Italy_-_June_2025_B_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Norway Italy - June 2025 B 03.jpg",
+   "author": "MichaelEmilio",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_03.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2223,
+   "origHeight": 3335
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.53,
+   "cy": 0.17,
+   "s": 0.4
+  },
+  "file": "assets/media/img/players/sandro-tonali.jpg"
+ },
+ {
+  "id": "alessandro-bastoni",
+  "name": "Alessandro Bastoni",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Norway_Italy_-_June_2025_A_36_%28cropped%29.jpg/960px-Norway_Italy_-_June_2025_A_36_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Norway Italy - June 2025 A 36 (cropped).jpg",
+   "author": "MichaelEmilio",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_36_(cropped).jpg",
+   "width": 900,
+   "height": 1126,
+   "origWidth": 2433,
+   "origHeight": 3043
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.6281,
+   "cy": 0.2812,
+   "s": 0.7037
+  },
+  "file": "assets/media/img/players/alessandro-bastoni.jpg"
+ },
+ {
+  "id": "gianluca-scamacca",
+  "name": "Gianluca Scamacca",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Scamacca.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Scamacca.jpeg",
+   "author": "Egghead06",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Scamacca.jpeg",
+   "width": 900,
+   "height": 1931,
+   "origWidth": 951,
+   "origHeight": 2040
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.54,
+   "cy": 0.12,
+   "s": 0.35
+  },
+  "file": "assets/media/img/players/gianluca-scamacca.jpg"
+ },
+ {
+  "id": "mario-balotelli",
+  "name": "Mario Balotelli",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mario-Balotelli-Al-Ittifaq-2026.jpg/960px-Mario-Balotelli-Al-Ittifaq-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Mario-Balotelli-Al-Ittifaq-2026.jpg",
+   "author": "Amirhosseinnakhaeii",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Mario-Balotelli-Al-Ittifaq-2026.jpg",
+   "width": 900,
+   "height": 1279,
+   "origWidth": 3690,
+   "origHeight": 5242
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.54,
+   "cy": 0.13,
+   "s": 0.35
+  },
+  "file": "assets/media/img/players/mario-balotelli.jpg"
+ },
+ {
+  "id": "leonardo-bonucci",
+  "name": "Leonardo Bonucci",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Leonardo_Bonucci_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "20150616 - Portugal - Italie - Genève - Leonardo Bonucci (cropped 2).jpg",
+   "author": "Clément Bucco-Lechat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Leonardo_Bonucci_(cropped_2).jpg",
+   "width": 900,
+   "height": 1349,
+   "origWidth": 427,
+   "origHeight": 640
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3336,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/leonardo-bonucci.jpg"
+ },
+ {
+  "id": "marco-verratti",
+  "name": "Marco Verratti",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Verratti-2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93126.jpg/960px-Verratti-2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Verratti-2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–126.jpg",
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Verratti-2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93126.jpg",
+   "width": 900,
+   "height": 1045,
+   "origWidth": 3612,
+   "origHeight": 4194
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4208,
+   "cy": 0.3089,
+   "s": 0.7176
+  },
+  "file": "assets/media/img/players/marco-verratti.jpg"
+ },
+ {
+  "id": "ciro-immobile",
+  "name": "Ciro Immobile",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ciro_Immobile_20240803_%28cropped%29.jpg/960px-Ciro_Immobile_20240803_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Ciro Immobile 20240803 (cropped).jpg",
+   "author": "Ukjent fotograf",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Ciro_Immobile_20240803_(cropped).jpg",
+   "width": 900,
+   "height": 1292,
+   "origWidth": 2259,
+   "origHeight": 3242
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.6099,
+   "cy": 0.3676,
+   "s": 0.4051
+  },
+  "file": "assets/media/img/players/ciro-immobile.jpg"
+ },
+ {
+  "id": "christian-vieri",
+  "name": "Christian Vieri",
+  "nationality": "Italia",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Christian_Vieri_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Christian Vieri (cropped).jpg",
+   "author": "Roberto Vicario",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Christian_Vieri_(cropped).jpg",
+   "width": 900,
+   "height": 1295,
+   "origWidth": 417,
+   "origHeight": 600
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.445,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/christian-vieri.jpg"
+ },
+ {
+  "id": "gonçalo-ramos",
+  "name": "Gonçalo Ramos",
+  "nationality": "Portugal",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_%28cropped%29.jpg/960px-Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Gonçalo Ramos USMNT v Portugal Mar 31 2026-32 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2764,
+   "origHeight": 4145
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3434,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/goncalo-ramos.jpg"
+ },
+ {
+  "id": "pedro-neto",
+  "name": "Pedro Neto",
+  "nationality": "Portugal",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg/960px-Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Pedro Neto Croatia v Portugal 2 July 2026-113.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.6083,
+   "cy": 0.2549,
+   "s": 0.6435
+  },
+  "file": "assets/media/img/players/pedro-neto.jpg"
+ },
+ {
+  "id": "joão-neves",
+  "name": "João Neves",
+  "nationality": "Portugal",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Joao_Neves_Croatia_v_Portugal_2_July_2026-102_%28cropped%29.jpg/960px-Joao_Neves_Croatia_v_Portugal_2_July_2026-102_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Joao Neves Croatia v Portugal 2 July 2026-102 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Joao_Neves_Croatia_v_Portugal_2_July_2026-102_(cropped).jpg",
+   "width": 900,
+   "height": 1178,
+   "origWidth": 1766,
+   "origHeight": 2311
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3822,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/joao-neves.jpg"
+ },
+ {
+  "id": "nuno-mendes",
+  "name": "Nuno Mendes",
+  "nationality": "Portugal",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Nuno_Mendes_Croatia_v_Portugal_2_July_2026-135_%28cropped%29.jpg/960px-Nuno_Mendes_Croatia_v_Portugal_2_July_2026-135_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Nuno Mendes Croatia v Portugal 2 July 2026-135 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Nuno_Mendes_Croatia_v_Portugal_2_July_2026-135_(cropped).jpg",
+   "width": 900,
+   "height": 1217,
+   "origWidth": 1766,
+   "origHeight": 2388
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.25,
+   "s": 0.7
+  },
+  "file": "assets/media/img/players/nuno-mendes.jpg"
+ },
+ {
+  "id": "pepe",
+  "name": "Pepe",
+  "nationality": "Portugal",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Pepe_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Pepe 2018.jpg",
+   "author": "Анна Нэсси",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Pepe_2018.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 400,
+   "origHeight": 600
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3333,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/pepe.jpg"
+ },
+ {
+  "id": "ricardo-quaresma",
+  "name": "Ricardo Quaresma",
+  "nationality": "Portugal",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ricardo_Quaresma_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Ricardo Quaresma (cropped) 2.jpg",
+   "author": "Анна Нэсси",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Ricardo_Quaresma_(cropped)_2.jpg",
+   "width": 900,
+   "height": 1225,
+   "origWidth": 396,
+   "origHeight": 539
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3673,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/ricardo-quaresma.jpg"
+ },
+ {
+  "id": "endrick",
+  "name": "Endrick",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_%28Endrick%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Team Brazil at 2026 FIFA World Cup by YantsImages (Endrick).jpg",
+   "author": "YantsImages",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_(Endrick).jpg",
+   "width": 900,
+   "height": 1205,
+   "origWidth": 600,
+   "origHeight": 803
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.525,
+   "cy": 0.2291,
+   "s": 0.5185
+  },
+  "file": "assets/media/img/players/endrick.jpg"
+ },
+ {
+  "id": "savinho",
+  "name": "Savinho",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Manchester_City_2025_06_26_Juventus_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Manchester City 2025 06 26 Juventus (cropped).jpg",
+   "author": "Equipos de fútbol",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Manchester_City_2025_06_26_Juventus_(cropped).jpg",
+   "width": 900,
+   "height": 1084,
+   "origWidth": 249,
+   "origHeight": 300
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4618,
+   "cy": 0.3633,
+   "s": 0.8568
+  },
+  "file": "assets/media/img/players/savinho.jpg"
+ },
+ {
+  "id": "bruno-guimarães",
+  "name": "Bruno Guimarães",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bruno_Guimaraes_Brazil_V_Morocco_13_June_2026-78_%28cropped%29.jpg/960px-Bruno_Guimaraes_Brazil_V_Morocco_13_June_2026-78_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Bruno Guimaraes Brazil V Morocco 13 June 2026-78 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Bruno_Guimaraes_Brazil_V_Morocco_13_June_2026-78_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2666,
+   "origHeight": 4000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5127,
+   "cy": 0.3248,
+   "s": 0.9745
+  },
+  "file": "assets/media/img/players/bruno-guimaraes.jpg"
+ },
+ {
+  "id": "marquinhos",
+  "name": "Marquinhos",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Marquinhos_Brazil_V_Morocco_13_June_2026-153_%28cropped%29.jpg/960px-Marquinhos_Brazil_V_Morocco_13_June_2026-153_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Marquinhos Brazil V Morocco 13 June 2026-153 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Marquinhos_Brazil_V_Morocco_13_June_2026-153_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2051,
+   "origHeight": 3076
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4807,
+   "cy": 0.314,
+   "s": 0.9421
+  },
+  "file": "assets/media/img/players/marquinhos.jpg"
+ },
+ {
+  "id": "richarlison",
+  "name": "Richarlison",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Richarlison_%C3%A9_homenageado_na_ALES_%2810.July.2019%29_08_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Richarlison é homenageado na ALES (10.July.2019) 08 (cropped).jpg",
+   "author": "Assembleia Legislativa do Espírito Santo",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Richarlison_%C3%A9_homenageado_na_ALES_(10.July.2019)_08_(cropped).jpg",
+   "width": 900,
+   "height": 1200,
+   "origWidth": 420,
+   "origHeight": 560
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.375,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/richarlison.jpg"
+ },
+ {
+  "id": "gabriel-jesus",
+  "name": "Gabriel Jesus",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Gabriel_Jesus_850_1688.jpg/960px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Gabriel_Jesus_850_1688.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "20180610 FIFA Friendly Match Austria vs. Brazil Gabriel Jesus 850 1688.jpg",
+   "author": "Granada",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Gabriel_Jesus_850_1688.jpg",
+   "width": 900,
+   "height": 1142,
+   "origWidth": 2720,
+   "origHeight": 3452
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3941,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/gabriel-jesus.jpg"
+ },
+ {
+  "id": "roberto-firmino",
+  "name": "Roberto Firmino",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg/960px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "20180610 FIFA Friendly Match Austria vs. Brazil Roberto Firmino 850 1557.jpg",
+   "author": "Granada",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3215,
+   "origHeight": 4822
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3712,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/roberto-firmino.jpg"
+ },
+ {
+  "id": "lúcio",
+  "name": "Lúcio",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lucio_2019_%28cropped%29.jpg/960px-Lucio_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Lucio 2019 (cropped).jpg",
+   "author": "Palácio do Planalto from Brasilia, Brasil",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Lucio_2019_(cropped).jpg",
+   "width": 900,
+   "height": 1256,
+   "origWidth": 1036,
+   "origHeight": 1446
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3582,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/lucio.jpg"
+ },
+ {
+  "id": "adriano",
+  "name": "Adriano",
+  "nationality": "Brasil",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Adriano_2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Adriano 2009 (cropped).jpg",
+   "author": "José Cruz/A Br",
+   "license": "CC BY 3.0 br",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Adriano_2009_(cropped).jpg",
+   "width": 900,
+   "height": 1250,
+   "origWidth": 574,
+   "origHeight": 797
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3601,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/adriano.jpg"
+ },
+ {
+  "id": "cristian-romero",
+  "name": "Cristian Romero",
+  "nationality": "Argentina",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/960px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Cristian Romero Argentina v Egypt 7 July 2026-108.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5718,
+   "cy": 0.2855,
+   "s": 0.8565
+  },
+  "file": "assets/media/img/players/cristian-romero.jpg"
+ },
+ {
+  "id": "rodrigo-de-paul",
+  "name": "Rodrigo De Paul",
+  "nationality": "Argentina",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Rodrigo_De_Paul_Argentina_v_Spain_19_July_2026-159.jpg/960px-Rodrigo_De_Paul_Argentina_v_Spain_19_July_2026-159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Rodrigo De Paul Argentina v Spain 19 July 2026-159.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Rodrigo_De_Paul_Argentina_v_Spain_19_July_2026-159.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4828,
+   "cy": 0.2281,
+   "s": 0.6273
+  },
+  "file": "assets/media/img/players/rodrigo-de-paul.jpg"
+ },
+ {
+  "id": "nicolás-otamendi",
+  "name": "Nicolás Otamendi",
+  "nationality": "Argentina",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/960px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Nicolas Otamendi Argentina v Spain 19 July 2026-059 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_(cropped).jpg",
+   "width": 900,
+   "height": 1206,
+   "origWidth": 2716,
+   "origHeight": 3639
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.3797,
+   "cy": 0.2393,
+   "s": 0.6412
+  },
+  "file": "assets/media/img/players/nicolas-otamendi.jpg"
+ },
+ {
+  "id": "alejandro-garnacho",
+  "name": "Alejandro Garnacho",
+  "nationality": "Argentina",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Alejandro_Garnacho_7_August_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Alejandro Garnacho 7 August 2022 (cropped).jpg",
+   "author": "Ardfern",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Alejandro_Garnacho_7_August_2022_(cropped).jpg",
+   "width": 900,
+   "height": 1440,
+   "origWidth": 729,
+   "origHeight": 1166
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.47,
+   "cy": 0.17,
+   "s": 0.5
+  },
+  "file": "assets/media/img/players/alejandro-garnacho.jpg"
+ },
+ {
+  "id": "gonzalo-higuaín",
+  "name": "Gonzalo Higuaín",
+  "nationality": "Argentina",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/NIG-ARG_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "NIG-ARG (22).jpg",
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:NIG-ARG_(22).jpg",
+   "width": 900,
+   "height": 1044,
+   "origWidth": 862,
+   "origHeight": 1000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4959,
+   "cy": 0.3144,
+   "s": 0.7296
+  },
+  "file": "assets/media/img/players/gonzalo-higuain.jpg"
+ },
+ {
+  "id": "hernán-crespo",
+  "name": "Hernán Crespo",
+  "nationality": "Argentina",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Chelsea_Legends_1_Inter_Forever_4_%2827457022797%29.jpg/960px-Chelsea_Legends_1_Inter_Forever_4_%2827457022797%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Chelsea Legends 1 Inter Forever 4 (27457022797).jpg",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Chelsea_Legends_1_Inter_Forever_4_(27457022797).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2244,
+   "origHeight": 3366
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4953,
+   "cy": 0.1927,
+   "s": 0.4282
+  },
+  "file": "assets/media/img/players/hernan-crespo.jpg"
+ },
+ {
+  "id": "ryan-gravenberch",
+  "name": "Ryan Gravenberch",
+  "nationality": "Nederland",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro (cropped).jpg",
+   "author": "crop by Sepguilherme",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro_(cropped).jpg",
+   "width": 900,
+   "height": 1201,
+   "origWidth": 589,
+   "origHeight": 786
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4754,
+   "cy": 0.3562,
+   "s": 0.9508
+  },
+  "file": "assets/media/img/players/ryan-gravenberch.jpg"
+ },
+ {
+  "id": "xavi-simons",
+  "name": "Xavi Simons",
+  "nationality": "Nederland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2672_%28Xavi_Simons%29.jpg/960px-2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2672_%28Xavi_Simons%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2672 (Xavi Simons).jpg",
+   "author": "Original: Steffen Prößdorf; Derivative work: SonoGrazy",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2672_(Xavi_Simons).jpg",
+   "width": 900,
+   "height": 1368,
+   "origWidth": 1052,
+   "origHeight": 1599
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.6,
+   "cy": 0.16,
+   "s": 0.4
+  },
+  "file": "assets/media/img/players/xavi-simons.jpg"
+ },
+ {
+  "id": "nathan-aké",
+  "name": "Nathan Aké",
+  "nationality": "Nederland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Nathan_Ak%C3%A9_Fenerbah%C3%A7e_20260717_%285%29_%28cropped%29.jpg/960px-Nathan_Ak%C3%A9_Fenerbah%C3%A7e_20260717_%285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Nathan Aké Fenerbahçe 20260717 (5) (cropped).jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Nathan_Ak%C3%A9_Fenerbah%C3%A7e_20260717_(5)_(cropped).jpg",
+   "width": 900,
+   "height": 1324,
+   "origWidth": 1746,
+   "origHeight": 2569
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3829,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/nathan-ake.jpg"
+ },
+ {
+  "id": "denzel-dumfries",
+  "name": "Denzel Dumfries",
+  "nationality": "Nederland",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Edison_ndreca_inter_egnati_%28cropped_Denzel_Dumfries%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Edison ndreca inter egnati (cropped Denzel Dumfries).jpg",
+   "author": "Erjonallaraj",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Edison_ndreca_inter_egnati_(cropped_Denzel_Dumfries).jpg",
+   "width": 900,
+   "height": 1121,
+   "origWidth": 313,
+   "origHeight": 390
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4649,
+   "cy": 0.2628,
+   "s": 0.5751
+  },
+  "file": "assets/media/img/players/denzel-dumfries.jpg"
+ },
+ {
+  "id": "patrick-kluivert",
+  "name": "Patrick Kluivert",
+  "nationality": "Nederland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Patrick_Kluivert_at_Web_Summit_2024_%28cropped_2%29.jpg/960px-Patrick_Kluivert_at_Web_Summit_2024_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Patrick Kluivert at Web Summit 2024 (cropped 2).jpg",
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Patrick_Kluivert_at_Web_Summit_2024_(cropped_2).jpg",
+   "width": 900,
+   "height": 1206,
+   "origWidth": 1334,
+   "origHeight": 1788
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3862,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/patrick-kluivert.jpg"
+ },
+ {
+  "id": "youri-tielemans",
+  "name": "Youri Tielemans",
+  "nationality": "Belgia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20_%28cropped%29.jpg/960px-Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Youri Tielemans USMNT v Belgium Mar 28 2026-20 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20_(cropped).jpg",
+   "width": 900,
+   "height": 1199,
+   "origWidth": 3035,
+   "origHeight": 4044
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3753,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/youri-tielemans.jpg"
+ },
+ {
+  "id": "axel-witsel",
+  "name": "Axel Witsel",
+  "nationality": "Belgia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Axel_Witsel_USMNT_v_Belgium_Mar_28_2026-34_%28cropped%29.jpg/960px-Axel_Witsel_USMNT_v_Belgium_Mar_28_2026-34_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Axel Witsel USMNT v Belgium Mar 28 2026-34 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Axel_Witsel_USMNT_v_Belgium_Mar_28_2026-34_(cropped).jpg",
+   "width": 900,
+   "height": 1199,
+   "origWidth": 2446,
+   "origHeight": 3259
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.4386,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/axel-witsel.jpg"
+ },
+ {
+  "id": "leandro-trossard",
+  "name": "Leandro Trossard",
+  "nationality": "Belgia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Leandro_Trossard_Belgium_v_USA_6_July_2026-258.jpg/960px-Leandro_Trossard_Belgium_v_USA_6_July_2026-258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Leandro Trossard Belgium v USA 6 July 2026-258.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Trossard_Belgium_v_USA_6_July_2026-258.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5542,
+   "cy": 0.3007,
+   "s": 0.8611
+  },
+  "file": "assets/media/img/players/leandro-trossard.jpg"
+ },
+ {
+  "id": "julian-ryerson",
+  "name": "Julian Ryerson",
+  "nationality": "Norge",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Julian_Ryerson_Morocco_v_Norway_7_June_2026-200_%28cropped%29.jpg/960px-Julian_Ryerson_Morocco_v_Norway_7_June_2026-200_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Julian Ryerson Morocco v Norway 7 June 2026-200 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Julian_Ryerson_Morocco_v_Norway_7_June_2026-200_(cropped).jpg",
+   "width": 900,
+   "height": 1199,
+   "origWidth": 2071,
+   "origHeight": 2760
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4948,
+   "cy": 0.3301,
+   "s": 0.8796
+  },
+  "file": "assets/media/img/players/julian-ryerson.jpg"
+ },
+ {
+  "id": "kristoffer-ajer",
+  "name": "Kristoffer Ajer",
+  "nationality": "Norge",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Kristoffer_Vassbakk_Ajer_France_v_Norway_26_June_26-013.jpg/960px-Kristoffer_Vassbakk_Ajer_France_v_Norway_26_June_26-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Kristoffer Vassbakk Ajer France v Norway 26 June 26-013.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Kristoffer_Vassbakk_Ajer_France_v_Norway_26_June_26-013.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5682,
+   "cy": 0.2927,
+   "s": 0.8403
+  },
+  "file": "assets/media/img/players/kristoffer-ajer.jpg"
+ },
+ {
+  "id": "patrick-berg",
+  "name": "Patrick Berg",
+  "nationality": "Norge",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Patrick_Berg_France_v_Norway_26_June_26-018.jpg/960px-Patrick_Berg_France_v_Norway_26_June_26-018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Patrick Berg France v Norway 26 June 26-018.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Patrick_Berg_France_v_Norway_26_June_26-018.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5451,
+   "cy": 0.3087,
+   "s": 0.9097
+  },
+  "file": "assets/media/img/players/patrick-berg.jpg"
+ },
+ {
+  "id": "andreas-schjelderup",
+  "name": "Andreas Schjelderup",
+  "nationality": "Norge",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Andreas_Schjelderup_France_v_Norway_26_June_26-111_%28cropped%29.jpg/960px-Andreas_Schjelderup_France_v_Norway_26_June_26-111_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Andreas Schjelderup France v Norway 26 June 26-111 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Andreas_Schjelderup_France_v_Norway_26_June_26-111_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 2667,
+   "origHeight": 4000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4333,
+   "cy": 0.2886,
+   "s": 0.8657
+  },
+  "file": "assets/media/img/players/andreas-schjelderup.jpg"
+ },
+ {
+  "id": "morten-thorsby",
+  "name": "Morten Thorsby",
+  "nationality": "Norge",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Morten_Thorsby_France_v_Norway_26_June_26-027.jpg/960px-Morten_Thorsby_France_v_Norway_26_June_26-027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Morten Thorsby France v Norway 26 June 26-027.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Morten_Thorsby_France_v_Norway_26_June_26-027.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5776,
+   "cy": 0.2684,
+   "s": 0.6366
+  },
+  "file": "assets/media/img/players/morten-thorsby.jpg"
+ },
+ {
+  "id": "anthony-elanga",
+  "name": "Anthony Elanga",
+  "nationality": "Sverige",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Anthony_Elanga_France_v_Sweden_6.30.26-040.jpg/960px-Anthony_Elanga_France_v_Sweden_6.30.26-040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Anthony Elanga France v Sweden 6.30.26-040.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Elanga_France_v_Sweden_6.30.26-040.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.6481,
+   "cy": 0.4132,
+   "s": 0.7037
+  },
+  "file": "assets/media/img/players/anthony-elanga.jpg"
+ },
+ {
+  "id": "victor-lindelöf",
+  "name": "Victor Lindelöf",
+  "nationality": "Sverige",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Victor_Lindelof_France_v_Sweden_6.30.26-236.jpg/960px-Victor_Lindelof_France_v_Sweden_6.30.26-236.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Victor Lindelof France v Sweden 6.30.26-236.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Victor_Lindelof_France_v_Sweden_6.30.26-236.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5542,
+   "cy": 0.2146,
+   "s": 0.6065
+  },
+  "file": "assets/media/img/players/victor-lindelof.jpg"
+ },
+ {
+  "id": "simon-kjær",
+  "name": "Simon Kjær",
+  "nationality": "Danmark",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Simon_Kj%C3%A6r_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Simon Kjær 2017 (cropped).jpg",
+   "author": "Дмитрий Садовников",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Simon_Kj%C3%A6r_2017_(cropped).jpg",
+   "width": 900,
+   "height": 1519,
+   "origWidth": 221,
+   "origHeight": 373
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.25,
+   "s": 0.7
+  },
+  "file": "assets/media/img/players/simon-kjaer.jpg"
+ },
+ {
+  "id": "mikkel-damsgaard",
+  "name": "Mikkel Damsgaard",
+  "nationality": "Danmark",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mikkel_Damsgaard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Mikkel Damsgaard.jpg",
+   "author": "Timmy96",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Mikkel_Damsgaard.jpg",
+   "width": 900,
+   "height": 1613,
+   "origWidth": 683,
+   "origHeight": 1224
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.6757,
+   "cy": 0.1597,
+   "s": 0.5368
+  },
+  "file": "assets/media/img/players/mikkel-damsgaard.jpg"
+ },
+ {
+  "id": "dominik-szoboszlai",
+  "name": "Dominik Szoboszlai",
+  "nationality": "Ungarn",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Dominik_Szoboszlai_04012026_%281%29.jpg/960px-Dominik_Szoboszlai_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Dominik Szoboszlai 04012026 (1).jpg",
+   "author": "Timmy96",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Dominik_Szoboszlai_04012026_(1).jpg",
+   "width": 900,
+   "height": 1151,
+   "origWidth": 1796,
+   "origHeight": 2297
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5641,
+   "cy": 0.2993,
+   "s": 0.5949
+  },
+  "file": "assets/media/img/players/dominik-szoboszlai.jpg"
+ },
+ {
+  "id": "piotr-zieliński",
+  "name": "Piotr Zieliński",
+  "nationality": "Polen",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Piotr_Zielinski_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Piotr Zielinski 2018 (cropped).jpg",
+   "author": "Екатерина Лаут",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Piotr_Zielinski_2018_(cropped).jpg",
+   "width": 900,
+   "height": 1271,
+   "origWidth": 296,
+   "origHeight": 418
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.6503,
+   "cy": 0.2366,
+   "s": 0.6682
+  },
+  "file": "assets/media/img/players/piotr-zielinski.jpg"
+ },
+ {
+  "id": "marcel-sabitzer",
+  "name": "Marcel Sabitzer",
+  "nationality": "Østerrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Marcel_Sabitzer_2020_%28cropped%29.jpg/960px-Marcel_Sabitzer_2020_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Marcel Sabitzer 2020 (cropped).jpg",
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Marcel_Sabitzer_2020_(cropped).jpg",
+   "width": 900,
+   "height": 1235,
+   "origWidth": 1907,
+   "origHeight": 2616
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4722,
+   "cy": 0.3442,
+   "s": 0.9444
+  },
+  "file": "assets/media/img/players/marcel-sabitzer.jpg"
+ },
+ {
+  "id": "marko-arnautović",
+  "name": "Marko Arnautović",
+  "nationality": "Østerrike",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg/960px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "20180610 FIFA Friendly Match Austria vs. Brazil Marko Arnautović 850 1633.jpg",
+   "author": "Granada",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 1333,
+   "origHeight": 2000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3812,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/marko-arnautovic.jpg"
+ },
+ {
+  "id": "scott-mctominay",
+  "name": "Scott McTominay",
+  "nationality": "Skottland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg/960px-Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Scott McTominay Scotland v Bolivia 6 June 2026-41.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4444,
+   "cy": 0.2963,
+   "s": 0.8889
+  },
+  "file": "assets/media/img/players/scott-mctominay.jpg"
+ },
+ {
+  "id": "john-mcginn",
+  "name": "John McGinn",
+  "nationality": "Skottland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/John_McGinn_Scotland_v_Bolivia_6_June_2026-2.jpg/960px-John_McGinn_Scotland_v_Bolivia_6_June_2026-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "John McGinn Scotland v Bolivia 6 June 2026-2.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:John_McGinn_Scotland_v_Bolivia_6_June_2026-2.jpg",
+   "width": 900,
+   "height": 1200,
+   "origWidth": 3750,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5474,
+   "cy": 0.3116,
+   "s": 0.831
+  },
+  "file": "assets/media/img/players/john-mcginn.jpg"
+ },
+ {
+  "id": "aaron-ramsey",
+  "name": "Aaron Ramsey",
+  "nationality": "Wales",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2022_FIFA_World_Cup_United_States_1%E2%80%931_Wales_-_%2836%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "2022 FIFA World Cup United States 1–1 Wales - (36) (cropped).jpg",
+   "author": "حسین ظهروند",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_FIFA_World_Cup_United_States_1%E2%80%931_Wales_-_(36)_(cropped).jpg",
+   "width": 900,
+   "height": 1256,
+   "origWidth": 362,
+   "origHeight": 505
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5649,
+   "cy": 0.2442,
+   "s": 0.6814
+  },
+  "file": "assets/media/img/players/aaron-ramsey.jpg"
+ },
+ {
+  "id": "evan-ferguson",
+  "name": "Evan Ferguson",
+  "nationality": "Irland",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Evan_Ferguson_YantsImages_-_Asatur_Yesayants_626_%28cropped%29.jpg/960px-Evan_Ferguson_YantsImages_-_Asatur_Yesayants_626_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Evan Ferguson YantsImages - Asatur Yesayants 626 (cropped).jpg",
+   "author": "YantsImages",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Evan_Ferguson_YantsImages_-_Asatur_Yesayants_626_(cropped).jpg",
+   "width": 900,
+   "height": 1406,
+   "origWidth": 2346,
+   "origHeight": 3664
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.275,
+   "cy": 0.1156,
+   "s": 0.3611
+  },
+  "file": "assets/media/img/players/evan-ferguson.jpg"
+ },
+ {
+  "id": "benjamin-šeško",
+  "name": "Benjamin Šeško",
+  "nationality": "Slovenia",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29_38_%28cropped%29.jpg/960px-FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29_38_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28) 38 (cropped).jpg",
+   "author": "Werner100359",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_(2023-05-28)_38_(cropped).jpg",
+   "width": 900,
+   "height": 1201,
+   "origWidth": 2318,
+   "origHeight": 3093
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3747,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/benjamin-sesko.jpg"
+ },
+ {
+  "id": "mykhailo-mudryk",
+  "name": "Mykhailo Mudryk",
+  "nationality": "Ukraina",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%9C%D1%83%D0%B4%D1%80%D0%B8%D0%BA._26_%D0%BC%D0%B0%D1%8F_2021_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1233123_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Михаил Мудрик. 26 мая 2021 года — 1233123 (cropped).jpg",
+   "author": "Dynamomania.com",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%9C%D1%83%D0%B4%D1%80%D0%B8%D0%BA._26_%D0%BC%D0%B0%D1%8F_2021_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1233123_(cropped).jpg",
+   "width": 900,
+   "height": 1242,
+   "origWidth": 424,
+   "origHeight": 585
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.37,
+   "cy": 0.29,
+   "s": 0.6
+  },
+  "file": "assets/media/img/players/mykhailo-mudryk.jpg"
+ },
+ {
+  "id": "omar-marmoush",
+  "name": "Omar Marmoush",
+  "nationality": "Egypt",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg/960px-Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Omar Marmoush Argentina v Egypt 7 July 2026-018.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5266,
+   "cy": 0.3156,
+   "s": 0.9468
+  },
+  "file": "assets/media/img/players/omar-marmoush.jpg"
+ },
+ {
+  "id": "nicolas-jackson",
+  "name": "Nicolas Jackson",
+  "nationality": "Senegal",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Nicolas_Jackson_France_v_Senegal_16_June_2026-369_%28cropped%29.jpg/960px-Nicolas_Jackson_France_v_Senegal_16_June_2026-369_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Nicolas Jackson France v Senegal 16 June 2026-369 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Jackson_France_v_Senegal_16_June_2026-369_(cropped).jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 1169,
+   "origHeight": 1753
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.43,
+   "cy": 0.22,
+   "s": 0.5
+  },
+  "file": "assets/media/img/players/nicolas-jackson.jpg"
+ },
+ {
+  "id": "serhou-guirassy",
+  "name": "Serhou Guirassy",
+  "nationality": "Guinea",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Serhou_Guirassy_2024_%28cropped%29.jpg/960px-Serhou_Guirassy_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Serhou Guirassy 2024 (cropped).jpg",
+   "author": "feguifoot",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_2024_(cropped).jpg",
+   "width": 900,
+   "height": 1264,
+   "origWidth": 1063,
+   "origHeight": 1493
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.4896,
+   "cy": 0.2308,
+   "s": 0.6481
+  },
+  "file": "assets/media/img/players/serhou-guirassy.jpg"
+ },
+ {
+  "id": "ademola-lookman",
+  "name": "Ademola Lookman",
+  "nationality": "Nigeria",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ademola_Lookman_%282019%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Ademola Lookman (2019) (cropped).jpg",
+   "author": "Willibald11",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Ademola_Lookman_(2019)_(cropped).jpg",
+   "width": 900,
+   "height": 1336,
+   "origWidth": 518,
+   "origHeight": 769
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.3996,
+   "cy": 0.2081,
+   "s": 0.6092
+  },
+  "file": "assets/media/img/players/ademola-lookman.jpg"
+ },
+ {
+  "id": "thomas-partey",
+  "name": "Thomas Partey",
+  "nationality": "Ghana",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Thomas_Partey_5_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_02_%28cropped%29.jpg/960px-Thomas_Partey_5_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Thomas Partey 5 England v Ghana at 2026 Fifa World Cup by YantsImages 02 (cropped).jpg",
+   "author": "YantsImages",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Partey_5_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_02_(cropped).jpg",
+   "width": 900,
+   "height": 1382,
+   "origWidth": 1877,
+   "origHeight": 2882
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5463,
+   "cy": 0.3256,
+   "s": 0.9074
+  },
+  "file": "assets/media/img/players/thomas-partey.jpg"
+ },
+ {
+  "id": "hirving-lozano",
+  "name": "Hirving Lozano",
+  "nationality": "Mexico",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hirving_Lozano.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Hirving Lozano.png",
+   "author": "Selección Nacional de México",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Hirving_Lozano.png",
+   "width": 900,
+   "height": 1126,
+   "origWidth": 502,
+   "origHeight": 628
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3997,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/hirving-lozano.jpg"
+ },
+ {
+  "id": "raúl-jiménez",
+  "name": "Raúl Jiménez",
+  "nationality": "Mexico",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg/960px-Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Raúl Jiménez 04032026 (1).jpg",
+   "author": "Timmy96",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Jim%C3%A9nez_04032026_(1).jpg",
+   "width": 900,
+   "height": 1154,
+   "origWidth": 2964,
+   "origHeight": 3802
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3899,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/raul-jimenez.jpg"
+ },
+ {
+  "id": "weston-mckennie",
+  "name": "Weston McKennie",
+  "nationality": "USA",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Weston_McKennie_Australia_v_USA_19_June_2026-219.jpg/960px-Weston_McKennie_Australia_v_USA_19_June_2026-219.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Weston McKennie Australia v USA 19 June 2026-219.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Weston_McKennie_Australia_v_USA_19_June_2026-219.jpg",
+   "width": 900,
+   "height": 1350,
+   "origWidth": 3333,
+   "origHeight": 5000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.524,
+   "cy": 0.2114,
+   "s": 0.6343
+  },
+  "file": "assets/media/img/players/weston-mckennie.jpg"
+ },
+ {
+  "id": "jonathan-david",
+  "name": "Jonathan David",
+  "nationality": "Canada",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Jonathan_David_Canada_v_Qatar_18_June_2026-242_%28cropped%29.jpg/960px-Jonathan_David_Canada_v_Qatar_18_June_2026-242_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Jonathan David Canada v Qatar 18 June 2026-242 (cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Jonathan_David_Canada_v_Qatar_18_June_2026-242_(cropped).jpg",
+   "width": 900,
+   "height": 1349,
+   "origWidth": 1742,
+   "origHeight": 2612
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.3336,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/jonathan-david.jpg"
+ },
+ {
+  "id": "wataru-endo",
+  "name": "Wataru Endo",
+  "nationality": "Japan",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Wataru_Endo_at_Iran-Japan_pre-match_conference.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Wataru Endo at Iran-Japan pre-match conference.jpg",
+   "author": "Hadi Abyar",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Wataru_Endo_at_Iran-Japan_pre-match_conference.jpg",
+   "width": 900,
+   "height": 1189,
+   "origWidth": 467,
+   "origHeight": 617
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.47,
+   "cy": 0.29,
+   "s": 0.55
+  },
+  "file": "assets/media/img/players/wataru-endo.jpg"
+ },
+ {
+  "id": "hwang-hee-chan",
+  "name": "Hwang Hee-chan",
+  "nationality": "Sør-Korea",
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/240622_%ED%99%A9%ED%9D%AC%EC%B0%AC_%ED%92%8B%EB%B3%BC_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C.jpg/960px-240622_%ED%99%A9%ED%9D%AC%EC%B0%AC_%ED%92%8B%EB%B3%BC_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "240622 황희찬 풋볼 페스티벌.jpg",
+   "author": "Explicit",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:240622_%ED%99%A9%ED%9D%AC%EC%B0%AC_%ED%92%8B%EB%B3%BC_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C.jpg",
+   "width": 900,
+   "height": 1125,
+   "origWidth": 1600,
+   "origHeight": 2000
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.5,
+   "cy": 0.4,
+   "s": 1.0
+  },
+  "file": "assets/media/img/players/hwang-hee-chan.jpg"
+ },
+ {
+  "id": "manuel-ugarte",
+  "name": "Manuel Ugarte",
+  "nationality": "Uruguay",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/M.UGARTE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "M.UGARTE.jpg",
+   "author": "Atmedia25",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:M.UGARTE.jpg",
+   "width": 900,
+   "height": 1433,
+   "origWidth": 584,
+   "origHeight": 930
+  },
+  "pos": "UT",
+  "crop": {
+   "cx": 0.6327,
+   "cy": 0.2586,
+   "s": 0.6431
+  },
+  "file": "assets/media/img/players/manuel-ugarte.jpg"
  }
 ]

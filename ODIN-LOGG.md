@@ -535,3 +535,10 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 
 ## 2026-12-02 (bygg 22 gitt ut)
 - Jon sa «Gi ut». Bygg 22 til Android og nett: «Laget av» nederst i Innstillinger. 161 tester grønne.
+
+## 2026-12-04
+- Mot repetisjon (#277), utgitt i bygg 23: 107 nye spørsmål (700 totalt), 11. tema «Dommer og VAR» (40 spørsmål) i regler-quiz og spill sammen, oversatt til alle språkene.
+- 139 nye spillerbilder (395 totalt) og 41 nye stadionbilder (171 totalt) fra Wikimedia Commons, kontrollert for utsnitt, logoer og navn som røper svaret.
+- Serverdata i supabase/content_2026_12_04.sql (kjøres i Supabase sammen med utgivelsen). Rekkefølgen på gamle sorteringsspørsmål er låst, så poengberegningen stemmer.
+- Dommer/VAR-spørsmålene er skrevet fra IFAB-reglene etter hukommelsen og bør faktasjekkes.
+- Neste: faktasjekk av dommer/VAR-spørsmålene.

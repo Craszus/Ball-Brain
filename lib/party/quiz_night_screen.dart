@@ -148,7 +148,7 @@ class QuizNightSetupScreen extends StatefulWidget {
   final QuizNightApi api;
 
   static const themes = [
-    'Regler', 'VM-historie', 'EM-historie', 'Klubbfotball', 'Ligaer', 'Spillere og rekorder',
+    'Regler', 'Dommer og VAR', 'VM-historie', 'EM-historie', 'Klubbfotball', 'Ligaer', 'Spillere og rekorder',
     'Trenere', 'Stadioner', 'Norge', 'Visste du at?',
   ];
 

@@ -203,6 +203,7 @@ class HomeScreen extends ConsumerWidget {
                           'Ti spørsmål fra alle temaer – nye hver dag, like for alle', dailyChallenge),
                       Choice('Alt', 'Blandet fra alle temaer', null),
                       Choice('Regler', 'Offside, frispark og kortene', 'Regler'),
+                      Choice('Dommer og VAR', 'Hva ville du dømt?', 'Dommer og VAR'),
                       Choice('VM-historie', 'Verdensmesterskapene', 'VM-historie'),
                       Choice('EM-historie', 'Europamesterskapene', 'EM-historie'),
                       Choice('Klubbfotball', 'Klubber og ligaer', 'Klubbfotball'),

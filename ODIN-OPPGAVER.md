@@ -17,9 +17,8 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] (#250) Implementer 1v1-modus med tidsbegrensning og real-time scoring (Supabase Realtime) (frist 2026-11-27)
 
 ## Fase 3: Polering, Testing & Lansering
-- [ ] (#251) Beta-test med 50–100 brukere, samle bugger og fikse UX (frist 2026-11-26)
-- [ ] (#252) Oppsett personvern (GDPR), vilkår, datadeling og monetisering (annonser/premium) (frist 2026-11-25)
-- [ ] (#253) App Store Connect / Google Play Console oppsett og lansering (frist 2026-11-24)
+- [ ] (#252) Oppsett personvern (GDPR), vilkår, datadeling og monetisering (annonser/premium) (frist 2027-01-31)
+- [ ] (#253) App Store Connect / Google Play Console oppsett og lansering (frist 2027-01-31)
 
 ## Fra Claude
 - [x] (#269) Personvernerklæring, vilkår og «Slett all min data» i appen (del av #252)
@@ -28,7 +27,7 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] (#272) Språkstøtte etter land: norsk, engelsk, svensk, dansk, tysk, spansk, fransk (menyer og seed-spørsmål)
 - [ ] (#273) Språk: juridisk tekst (personvern/vilkår) på sv/da/de/es/fr, og fagspråk gjennomgått av morsmålsbrukere
 - [ ] (#274) Språk: spørsmål og stedsnavn fra Supabase/nye spørsmål må få oversettelser
-- [ ] (#277) Flere spørsmål (over 600, 11 temaer) og flere bilder (spillere/målvakter/stadioner) mot repetisjon
+- [x] (#277) Flere spørsmål (over 600, 11 temaer) og flere bilder (spillere/målvakter/stadioner) mot repetisjon
 - [x] (#278) Mindre repetisjon: husk viste spørsmål/bilder lokalt, stokk svar og startrekkefølge
 - [x] (#279) Mer spenning: dagens utfordring, «på rad»-merke, vanskelighetsprogresjon og nye bildespørsmål
 - [ ] (#280) Faktasjekk av de nye spørsmålene (særlig 2025–26-fakta) av en fotballkyndig før lansering

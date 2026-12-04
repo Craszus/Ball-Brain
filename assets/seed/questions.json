@@ -7804,6 +7804,1478 @@
   "key": "a78212d8a344"
  },
  {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En forsvarer holder en angriper i trøya inne i eget straffefelt. Hva dømmes?",
+  "options": [
+   "Direkte frispark",
+   "Dommerball",
+   "Indirekte frispark",
+   "Straffespark"
+  ],
+  "correct": 3,
+  "difficulty": 2,
+  "key": "d751ec56034f"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Keeperen rører ballen igjen med hånden etter å ha sluppet den, før noen andre har rørt den. Hva dømmes?",
+  "options": [
+   "Hjørnespark",
+   "Indirekte frispark",
+   "Straffespark",
+   "Dommerball"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "e6289c3c0788"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En angriper står i offside-posisjon, men rører ikke ballen og påvirker ingen. Hva skjer?",
+  "options": [
+   "Spillet fortsetter",
+   "Indirekte frispark",
+   "Gult kort",
+   "Dommerball"
+  ],
+  "correct": 0,
+  "difficulty": 2,
+  "key": "c330d9e94d9b"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En angriper i offside-posisjon står rett foran keeperen og sperrer sikten når det blir scoret. Hva skjer?",
+  "options": [
+   "Målet godkjennes",
+   "Målet annulleres",
+   "Sparket tas på nytt"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "92da5a8d9f1a"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En angriper er helt på linje med nest siste motspiller idet ballen spilles. Er det offside?",
+  "options": [
+   "Ja",
+   "Nei"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "fe7071699b3c"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En angriper får ballen bak alle forsvarerne etter en pasning bakover fra en medspiller. Er det offside?",
+  "options": [
+   "Ja",
+   "Nei"
+  ],
+  "correct": 1,
+  "difficulty": 2,
+  "key": "237f4505680f"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En forsvarer spiller ballen bevisst og kontrollert til en angriper som sto i offside-posisjon. Hva skjer?",
+  "options": [
+   "Spillet fortsetter",
+   "Indirekte frispark",
+   "Direkte frispark",
+   "Dommerball"
+  ],
+  "correct": 0,
+  "difficulty": 4,
+  "key": "1e50443624dd"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Dommeren ser en stygg takling, men det angrepne laget har en stor sjanse. Hva er riktig?",
+  "options": [
+   "Se bort fra taklingen",
+   "Fordel, og så vurdere kort",
+   "Alltid blåse med en gang",
+   "Dommerball"
+  ],
+  "correct": 1,
+  "difficulty": 2,
+  "key": "babbb43a3b48"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En spiller går hardt inn med strake bein og setter motstanderens helse i fare. Hva er straffen?",
+  "options": [
+   "Gult kort",
+   "Ingenting",
+   "Rødt kort"
+  ],
+  "correct": 2,
+  "difficulty": 2,
+  "key": "922e993cce85"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En spiller stopper bevisst et lovende angrep ved å holde igjen motstanderen på midtbanen. Hva er riktig?",
+  "options": [
+   "Ingenting",
+   "Rødt kort",
+   "Gult kort"
+  ],
+  "correct": 2,
+  "difficulty": 2,
+  "key": "99695c1fdadb"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En spiller protesterer høylytt og viftende mot dommerens avgjørelse. Hva kan dommeren gi?",
+  "options": [
+   "Straffespark",
+   "Ingenting",
+   "Gult kort"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "fcc41f868f74"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En spiller skjeller ut dommeren med grove ord. Hva er straffen?",
+  "options": [
+   "Ingenting",
+   "Gult kort",
+   "Rødt kort"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "d8e6315e1bc8"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Et rødt kort for å ødelegge en klar målsjanse: kan VAR se på det?",
+  "options": [
+   "Ja",
+   "Nei"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "855b4fffa3ab"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Dommeren har gitt gult kort til feil spiller. Kan VAR rette det?",
+  "options": [
+   "Ja",
+   "Nei"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "788dc2862346"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Det scores etter at ballen var ute over sidelinjen tidligere i samme angrep. Hva kan VAR føre til?",
+  "options": [
+   "Straffespark",
+   "Målet godkjennes",
+   "Målet annulleres"
+  ],
+  "correct": 2,
+  "difficulty": 2,
+  "key": "6cd0e262d0be"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Hvem kan se videoen og anbefale en endring til hoveddommeren?",
+  "options": [
+   "Lagkapteinen",
+   "Videodommeren (VAR)",
+   "Kampdelegaten",
+   "Treneren"
+  ],
+  "correct": 1,
+  "difficulty": 4,
+  "key": "32eebe4ed867"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Et mål skal sjekkes av VAR, men spillet er allerede startet igjen med avspark. Kan målet annulleres for offside?",
+  "options": [
+   "Ja",
+   "Nei"
+  ],
+  "correct": 1,
+  "difficulty": 2,
+  "key": "520aad7957a4"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En spiller tar straffesparket og stopper opp helt for å lure keeperen etter at tilløpet er ferdig. Hva dømmes?",
+  "options": [
+   "Sparket tas på nytt",
+   "Målet godkjennes",
+   "Indirekte frispark",
+   "Dommerball"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "be7f8912ecb5"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Ved straffespark sparkes ballen mot mål av en annen spiller enn den dommeren har fått oppgitt. Hva skjer?",
+  "options": [
+   "Sparket tas på nytt",
+   "Målet godkjennes",
+   "Spillet fortsetter",
+   "Indirekte frispark"
+  ],
+  "correct": 3,
+  "difficulty": 3,
+  "key": "ef91fbef667b"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Ved et direkte frispark sparkes ballen rett i motstanderens mål. Hva dømmes?",
+  "options": [
+   "Målspark",
+   "Sparket tas på nytt",
+   "Målet godkjennes"
+  ],
+  "correct": 2,
+  "difficulty": 2,
+  "key": "fc70e8dcfa4e"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Et indirekte frispark skytes rett i motstanderens mål uten at noen rører ballen. Hva dømmes?",
+  "options": [
+   "Målet godkjennes",
+   "Hjørnespark",
+   "Målspark",
+   "Sparket tas på nytt"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "ddd3a79f6fac"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Et hjørnespark skrus rett i eget mål uten å berøre noen. Hva dømmes?",
+  "options": [
+   "Målspark",
+   "Målet godkjennes",
+   "Dommerball",
+   "Hjørnespark"
+  ],
+  "correct": 3,
+  "difficulty": 4,
+  "key": "31ff7af20fb0"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En motspiller stiller seg tett på et innkast og forstyrrer. Hva er minste tillatte avstand?",
+  "options": [
+   "2 meter",
+   "9,15 meter",
+   "1 meter",
+   "5 meter"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "3d05dd52961f"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En spiller tar et frispark og rører ballen igjen før noen andre har rørt den. Hva dømmes?",
+  "options": [
+   "Dommerball",
+   "Spillet fortsetter",
+   "Indirekte frispark",
+   "Sparket tas på nytt"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "7943566aea70"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En ekstra ball på banen forstyrrer spillet. Hva gjør dommeren?",
+  "options": [
+   "Straffespark",
+   "Lar alltid spillet gå",
+   "Stanser spillet",
+   "Avblåser kampen"
+  ],
+  "correct": 2,
+  "difficulty": 4,
+  "key": "527ecfc9e999"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Ballen sprekker mens spillet pågår. Hvordan settes spillet i gang igjen?",
+  "options": [
+   "Indirekte frispark",
+   "Dommerball",
+   "Målspark",
+   "Innkast"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "784802cb4365"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En spiller blør. Hva må skje?",
+  "options": [
+   "Spilleren kan fortsette hvis han vil",
+   "Gult kort",
+   "Spilleren må byttes ut",
+   "Spilleren må forlate banen til blødningen er stoppet"
+  ],
+  "correct": 3,
+  "difficulty": 2,
+  "key": "148ec4120d69"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En innbytter går inn på banen uten tillatelse og stopper ballen. Hva får innbytteren?",
+  "options": [
+   "Gult kort",
+   "Karantene i en hel sesong",
+   "Ingenting"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "9afe22ed7ed5"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Hvor mange røde kort må til før kampen avbrytes fordi ett lag har for få spillere?",
+  "options": [
+   "5",
+   "3",
+   "6",
+   "4"
+  ],
+  "correct": 0,
+  "difficulty": 4,
+  "key": "5751cd3b382f"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Hvem bestemmer hvor mye tid som legges til?",
+  "options": [
+   "Kampdelegaten",
+   "Videodommeren (VAR)",
+   "Fjerdedommeren",
+   "Hoveddommeren"
+  ],
+  "correct": 3,
+  "difficulty": 2,
+  "key": "238ff0bcd3b8"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Hva skjer hvis det må tas et straffespark helt på slutten av omgangen?",
+  "options": [
+   "Det tas i neste omgang",
+   "Laget får et hjørnespark i stedet",
+   "Straffesparket faller bort",
+   "Omgangen forlenges til straffesparket er ferdig"
+  ],
+  "correct": 3,
+  "difficulty": 2,
+  "key": "ffa2135a022b"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Hvilken spiller har et visst ansvar for lagets oppførsel overfor dommeren?",
+  "options": [
+   "Keeperen",
+   "Toppscoreren",
+   "Den eldste spilleren",
+   "Lagkapteinen"
+  ],
+  "correct": 3,
+  "difficulty": 3,
+  "key": "bb5320db9698"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Ballen treffer hjørneflagget og går tilbake på banen. Hva skjer?",
+  "options": [
+   "Målspark",
+   "Hjørnespark",
+   "Spillet fortsetter",
+   "Innkast"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "bbd1fd1255c7"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Spilles det dommerball i eget straffefelt: hvem får ballen?",
+  "options": [
+   "Angriperen",
+   "Keeperen",
+   "En spiller fra hvert lag",
+   "Lagkapteinen"
+  ],
+  "correct": 1,
+  "difficulty": 4,
+  "key": "f169b2c9bb67"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Kan en spiller bruke ringer og halskjeder hvis de er teipet over?",
+  "options": [
+   "Ja",
+   "Nei"
+  ],
+  "correct": 1,
+  "difficulty": 2,
+  "key": "50935042166c"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "En spiller sparker etter en motstander uten å treffe. Kan det likevel straffes?",
+  "options": [
+   "Ja",
+   "Nei"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "f9e478f47af5"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "To medspillere krangler og den ene slår den andre på banen. Hva dømmes når spillet stanses?",
+  "options": [
+   "Innkast",
+   "Dommerball",
+   "Direkte frispark",
+   "Indirekte frispark"
+  ],
+  "correct": 2,
+  "difficulty": 4,
+  "key": "53e776e31ec2"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Keeperen kaster ballen rett i motstanderens mål. Hva skjer?",
+  "options": [
+   "Målet godkjennes",
+   "Direkte frispark",
+   "Dommerball",
+   "Målspark"
+  ],
+  "correct": 3,
+  "difficulty": 3,
+  "key": "8c0be05dde66"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Må dommeren fløyte for at et straffespark skal kunne tas?",
+  "options": [
+   "Ja",
+   "Nei"
+  ],
+  "correct": 0,
+  "difficulty": 2,
+  "key": "8af3e78fe2ad"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Dommer og VAR",
+  "prompt": "Kan det scores direkte mål på dommerball uten at en annen spiller har rørt ballen?",
+  "options": [
+   "Ja",
+   "Nei"
+  ],
+  "correct": 1,
+  "difficulty": 4,
+  "key": "7fb41b943a87"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Spillere og rekorder",
+  "prompt": "Hvem vant Ballon d'Or i 1996?",
+  "options": [
+   "Alessandro Del Piero",
+   "Ronaldo",
+   "Matthias Sammer",
+   "Alan Shearer"
+  ],
+  "correct": 2,
+  "difficulty": 4,
+  "key": "de9334719966"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Spillere og rekorder",
+  "prompt": "Hvem vant Ballon d'Or i 1994?",
+  "options": [
+   "Hristo Stoichkov",
+   "Roberto Baggio",
+   "Paolo Maldini",
+   "Romário"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "2c23c5ee6eda"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Spillere og rekorder",
+  "prompt": "Hvem vant Ballon d'Or i 1993?",
+  "options": [
+   "Franco Baresi",
+   "Roberto Baggio",
+   "Dennis Bergkamp",
+   "Eric Cantona"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "1ff04c58e6c7"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Spillere og rekorder",
+  "prompt": "Hvem vant Ballon d'Or i 1991?",
+  "options": [
+   "Lothar Matthäus",
+   "Marco van Basten",
+   "Darko Pančev",
+   "Jean-Pierre Papin"
+  ],
+  "correct": 3,
+  "difficulty": 4,
+  "key": "bf004915e690"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Spillere og rekorder",
+  "prompt": "Hvem vant Ballon d'Or i 1990?",
+  "options": [
+   "Andreas Brehme",
+   "Salvatore Schillaci",
+   "Lothar Matthäus",
+   "Paul Gascoigne"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "16b01c0bb884"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Spillere og rekorder",
+  "prompt": "Hvem vant Ballon d'Or i 1987?",
+  "options": [
+   "Ruud Gullit",
+   "Paulo Futre",
+   "Marco van Basten",
+   "Emilio Butragueño"
+  ],
+  "correct": 0,
+  "difficulty": 4,
+  "key": "98fdfa7f377e"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Spillere og rekorder",
+  "prompt": "Hvem vant Ballon d'Or i 1986?",
+  "options": [
+   "Igor Belanov",
+   "Emilio Butragueño",
+   "Gary Lineker",
+   "Diego Maradona"
+  ],
+  "correct": 0,
+  "difficulty": 5,
+  "key": "525a9e3c61cf"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Spillere og rekorder",
+  "prompt": "Hvem vant Ballon d'Or i 1982?",
+  "options": [
+   "Alain Giresse",
+   "Zbigniew Boniek",
+   "Zico",
+   "Paolo Rossi"
+  ],
+  "correct": 3,
+  "difficulty": 4,
+  "key": "44c44892884b"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Spillere og rekorder",
+  "prompt": "Hvem vant Ballon d'Or i 1966?",
+  "options": [
+   "Bobby Moore",
+   "Bobby Charlton",
+   "Franz Beckenbauer",
+   "Eusébio"
+  ],
+  "correct": 1,
+  "difficulty": 4,
+  "key": "c040176e9067"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvilket land arrangerte VM i 1930?",
+  "options": [
+   "Brasil",
+   "Uruguay",
+   "Italia",
+   "Argentina"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "b66ceb35fa7e"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvilket land arrangerte VM i 1938?",
+  "options": [
+   "Italia",
+   "Brasil",
+   "Frankrike",
+   "Sveits"
+  ],
+  "correct": 2,
+  "difficulty": 4,
+  "key": "85da2f61ab94"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvilket land arrangerte VM i 1966?",
+  "options": [
+   "Spania",
+   "England",
+   "Vest-Tyskland",
+   "Sverige"
+  ],
+  "correct": 1,
+  "difficulty": 2,
+  "key": "0ad9d385add6"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvilket land arrangerte VM i 1986?",
+  "options": [
+   "Italia",
+   "Argentina",
+   "Spania",
+   "Mexico"
+  ],
+  "correct": 3,
+  "difficulty": 2,
+  "key": "5d35f537055d"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvem ble toppscorer i VM 1978?",
+  "options": [
+   "Teófilo Cubillas",
+   "Rob Rensenbrink",
+   "Hans Krankl",
+   "Mario Kempes"
+  ],
+  "correct": 3,
+  "difficulty": 4,
+  "key": "9fca020fe7e9"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvem ble toppscorer i VM 1974?",
+  "options": [
+   "Andrzej Szarmach",
+   "Gerd Müller",
+   "Johan Neeskens",
+   "Grzegorz Lato"
+  ],
+  "correct": 3,
+  "difficulty": 5,
+  "key": "09e4069e2b0f"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvem ble toppscorer i VM 1958?",
+  "options": [
+   "Pelé",
+   "Vavá",
+   "Just Fontaine",
+   "Helmut Rahn"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "85c6a3bb0d02"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvem ble toppscorer i VM 1954?",
+  "options": [
+   "Max Morlock",
+   "Sándor Kocsis",
+   "Ferenc Puskás",
+   "Josef Hügi"
+  ],
+  "correct": 1,
+  "difficulty": 5,
+  "key": "cd5eccbbac89"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvem scoret vinnermålet i VM-finalen 1974?",
+  "options": [
+   "Johan Cruyff",
+   "Franz Beckenbauer",
+   "Gerd Müller",
+   "Paul Breitner"
+  ],
+  "correct": 2,
+  "difficulty": 4,
+  "key": "3b2fadac8bed"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "VM-historie",
+  "prompt": "Hvem scoret vinnermålet i VM-finalen 1954?",
+  "options": [
+   "Max Morlock",
+   "Ferenc Puskás",
+   "Helmut Rahn",
+   "Fritz Walter"
+  ],
+  "correct": 2,
+  "difficulty": 5,
+  "key": "527a8076fc99"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "EM-historie",
+  "prompt": "Hvilket land arrangerte EM i 1960?",
+  "options": [
+   "Frankrike",
+   "Sovjetunionen",
+   "Italia",
+   "Spania"
+  ],
+  "correct": 0,
+  "difficulty": 5,
+  "key": "f526c29965ef"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "EM-historie",
+  "prompt": "Hvilket land arrangerte EM i 1968?",
+  "options": [
+   "England",
+   "Frankrike",
+   "Jugoslavia",
+   "Italia"
+  ],
+  "correct": 3,
+  "difficulty": 4,
+  "key": "3d46f75e8a07"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "EM-historie",
+  "prompt": "Hvilket land arrangerte EM i 1972?",
+  "options": [
+   "Nederland",
+   "Vest-Tyskland",
+   "Belgia",
+   "England"
+  ],
+  "correct": 2,
+  "difficulty": 4,
+  "key": "085ac1cd9bec"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "EM-historie",
+  "prompt": "Hvilket land arrangerte EM i 1980?",
+  "options": [
+   "Frankrike",
+   "Italia",
+   "Spania",
+   "Vest-Tyskland"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "dde0f65aee19"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Champions League i 1996?",
+  "options": [
+   "Borussia Dortmund",
+   "Juventus",
+   "AC Milan",
+   "Ajax"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "9c0175952a42"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Champions League i 1998?",
+  "options": [
+   "AS Monaco",
+   "Dynamo Kyiv",
+   "Real Madrid",
+   "Juventus"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "07428aa3e2ae"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Champions League i 1999?",
+  "options": [
+   "Dynamo Kyiv",
+   "Juventus",
+   "Bayern München",
+   "Manchester United"
+  ],
+  "correct": 3,
+  "difficulty": 1,
+  "key": "644746113d70"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Champions League i 2001?",
+  "options": [
+   "Valencia",
+   "Bayern München",
+   "Leeds United",
+   "Real Madrid"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "b0292ede9e47"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Champions League i 2005?",
+  "options": [
+   "Liverpool",
+   "AC Milan",
+   "Chelsea",
+   "PSV Eindhoven"
+  ],
+  "correct": 0,
+  "difficulty": 1,
+  "key": "f1521af91647"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Champions League i 2007?",
+  "options": [
+   "Manchester United",
+   "AC Milan",
+   "Chelsea",
+   "Liverpool"
+  ],
+  "correct": 1,
+  "difficulty": 2,
+  "key": "158d8baabb7b"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Champions League i 2009?",
+  "options": [
+   "Manchester United",
+   "Arsenal",
+   "Chelsea",
+   "Barcelona"
+  ],
+  "correct": 3,
+  "difficulty": 1,
+  "key": "f88f5a96429a"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Champions League i 2011?",
+  "options": [
+   "Manchester United",
+   "Barcelona",
+   "Real Madrid",
+   "Schalke 04"
+  ],
+  "correct": 1,
+  "difficulty": 2,
+  "key": "da1a1805dab1"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Europa League i 2023?",
+  "options": [
+   "Sevilla",
+   "Roma",
+   "Bayer Leverkusen",
+   "Juventus"
+  ],
+  "correct": 0,
+  "difficulty": 2,
+  "key": "4c5828f4a462"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Europa League i 2022?",
+  "options": [
+   "Eintracht Frankfurt",
+   "Rangers",
+   "West Ham",
+   "RB Leipzig"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "7baa17940796"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Europa League i 2021?",
+  "options": [
+   "Villarreal",
+   "Arsenal",
+   "Manchester United",
+   "Roma"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "16cc252addbd"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Europa League i 2019?",
+  "options": [
+   "Chelsea",
+   "Arsenal",
+   "Valencia",
+   "Eintracht Frankfurt"
+  ],
+  "correct": 0,
+  "difficulty": 2,
+  "key": "a4efca112452"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Europa League i 2018?",
+  "options": [
+   "Marseille",
+   "Arsenal",
+   "RB Salzburg",
+   "Atlético Madrid"
+  ],
+  "correct": 3,
+  "difficulty": 3,
+  "key": "649cd53707b4"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "Hvem vant Europa League i 2017?",
+  "options": [
+   "Ajax",
+   "Celta Vigo",
+   "Lyon",
+   "Manchester United"
+  ],
+  "correct": 3,
+  "difficulty": 2,
+  "key": "635114b0d1cf"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant Premier League i sesongen 1995–96?",
+  "options": [
+   "Newcastle United",
+   "Blackburn Rovers",
+   "Liverpool",
+   "Manchester United"
+  ],
+  "correct": 3,
+  "difficulty": 3,
+  "key": "6a1f8e4ac570"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant Premier League i sesongen 2003–04?",
+  "options": [
+   "Liverpool",
+   "Manchester United",
+   "Arsenal",
+   "Chelsea"
+  ],
+  "correct": 2,
+  "difficulty": 1,
+  "key": "26d881e9bf5c"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant Premier League i sesongen 2015–16?",
+  "options": [
+   "Manchester City",
+   "Arsenal",
+   "Leicester City",
+   "Tottenham"
+  ],
+  "correct": 2,
+  "difficulty": 1,
+  "key": "ff0dccdd0a43"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant Premier League i sesongen 2017–18?",
+  "options": [
+   "Manchester City",
+   "Tottenham",
+   "Manchester United",
+   "Liverpool"
+  ],
+  "correct": 0,
+  "difficulty": 1,
+  "key": "fad21c859064"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant La Liga i sesongen 2001–02?",
+  "options": [
+   "Deportivo La Coruña",
+   "Barcelona",
+   "Real Madrid",
+   "Valencia"
+  ],
+  "correct": 3,
+  "difficulty": 4,
+  "key": "13bb43d664e1"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant La Liga i sesongen 2006–07?",
+  "options": [
+   "Real Madrid",
+   "Barcelona",
+   "Sevilla",
+   "Valencia"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "4a6b43597e26"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant La Liga i sesongen 2019–20?",
+  "options": [
+   "Barcelona",
+   "Atlético Madrid",
+   "Real Madrid",
+   "Sevilla"
+  ],
+  "correct": 2,
+  "difficulty": 2,
+  "key": "557a1871432b"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant Serie A i sesongen 2003–04?",
+  "options": [
+   "AC Milan",
+   "Inter",
+   "Roma",
+   "Juventus"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "6671150b9794"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant Serie A i sesongen 2020–21?",
+  "options": [
+   "Atalanta",
+   "AC Milan",
+   "Inter",
+   "Juventus"
+  ],
+  "correct": 2,
+  "difficulty": 2,
+  "key": "f55d8785653d"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant Bundesliga i sesongen 1991–92?",
+  "options": [
+   "VfB Stuttgart",
+   "Eintracht Frankfurt",
+   "Borussia Dortmund",
+   "Bayern München"
+  ],
+  "correct": 0,
+  "difficulty": 5,
+  "key": "395a42370cff"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Ligaer",
+  "prompt": "Hvem vant Bundesliga i sesongen 2001–02?",
+  "options": [
+   "Bayern München",
+   "Schalke 04",
+   "Borussia Dortmund",
+   "Bayer Leverkusen"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "c28d8d5b9f25"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Norge",
+  "prompt": "Hvem ble norsk seriemester for herrer i 2021?",
+  "options": [
+   "Bodø/Glimt",
+   "Rosenborg",
+   "Viking",
+   "Molde"
+  ],
+  "correct": 0,
+  "difficulty": 1,
+  "key": "02c2d62cc0ab"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Norge",
+  "prompt": "Hvem ble norsk seriemester for herrer i 2019?",
+  "options": [
+   "Rosenborg",
+   "Bodø/Glimt",
+   "Molde",
+   "Odd"
+  ],
+  "correct": 2,
+  "difficulty": 2,
+  "key": "dc62ed6467f7"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Norge",
+  "prompt": "Hvem ble norsk seriemester for herrer i 2014?",
+  "options": [
+   "Odd",
+   "Rosenborg",
+   "Strømsgodset",
+   "Molde"
+  ],
+  "correct": 3,
+  "difficulty": 3,
+  "key": "342cb7affa22"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Norge",
+  "prompt": "Hvem ble norsk seriemester for herrer i 2012?",
+  "options": [
+   "Viking",
+   "Rosenborg",
+   "Molde",
+   "Strømsgodset"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "305c5cf9c671"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Stadioner",
+  "prompt": "Hvilken klubb spiller på Hillsborough?",
+  "options": [
+   "Barnsley",
+   "Leeds United",
+   "Sheffield Wednesday",
+   "Sheffield United"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "cd7854bf4cfc"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Stadioner",
+  "prompt": "Hvilken klubb spiller på Bramall Lane?",
+  "options": [
+   "Sheffield United",
+   "Derby County",
+   "Sheffield Wednesday",
+   "Rotherham"
+  ],
+  "correct": 0,
+  "difficulty": 3,
+  "key": "7d91c439ff90"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Stadioner",
+  "prompt": "Hvilken klubb spiller på Portman Road?",
+  "options": [
+   "Portsmouth",
+   "Ipswich Town",
+   "Southampton",
+   "Norwich City"
+  ],
+  "correct": 1,
+  "difficulty": 3,
+  "key": "caf434932f47"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Stadioner",
+  "prompt": "Hvilken klubb spiller på Carrow Road?",
+  "options": [
+   "Ipswich Town",
+   "Watford",
+   "Norwich City",
+   "Cardiff City"
+  ],
+  "correct": 2,
+  "difficulty": 3,
+  "key": "d5c87a325c9d"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Stadioner",
+  "prompt": "Hvilken klubb spiller på Ewood Park?",
+  "options": [
+   "Blackburn Rovers",
+   "Burnley",
+   "Bolton Wanderers",
+   "Preston North End"
+  ],
+  "correct": 0,
+  "difficulty": 4,
+  "key": "4517464b1531"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Stadioner",
+  "prompt": "Hvilken klubb spiller på Vicarage Road?",
+  "options": [
+   "Brentford",
+   "Luton Town",
+   "Reading",
+   "Watford"
+  ],
+  "correct": 3,
+  "difficulty": 4,
+  "key": "05dfab6ead5c"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Stadioner",
+  "prompt": "Hvilken klubb spiller på An der Alten Försterei?",
+  "options": [
+   "Hansa Rostock",
+   "St. Pauli",
+   "Hertha Berlin",
+   "Union Berlin"
+  ],
+  "correct": 3,
+  "difficulty": 4,
+  "key": "e1ff91f4def7"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Stadioner",
+  "prompt": "Hvilken klubb spiller på Åråsen stadion?",
+  "options": [
+   "Lillestrøm",
+   "Strømsgodset",
+   "Sarpsborg 08",
+   "HamKam"
+  ],
+  "correct": 0,
+  "difficulty": 2,
+  "key": "1cdd64445ffe"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Stadioner",
+  "prompt": "Hvilken klubb spiller på Color Line Stadion?",
+  "options": [
+   "Kristiansund",
+   "Molde",
+   "Sogndal",
+   "Aalesund"
+  ],
+  "correct": 3,
+  "difficulty": 3,
+  "key": "f43186fa27a9"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "I hvilket land spiller klubben Anderlecht?",
+  "options": [
+   "Frankrike",
+   "Nederland",
+   "Belgia",
+   "Sveits"
+  ],
+  "correct": 2,
+  "difficulty": 2,
+  "key": "965c59d2b273"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "I hvilket land spiller klubben River Plate?",
+  "options": [
+   "Uruguay",
+   "Paraguay",
+   "Chile",
+   "Argentina"
+  ],
+  "correct": 3,
+  "difficulty": 2,
+  "key": "da47da1cd5f0"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "I hvilket land spiller klubben Fenerbahçe?",
+  "options": [
+   "Hellas",
+   "Tyrkia",
+   "Bulgaria",
+   "Romania"
+  ],
+  "correct": 1,
+  "difficulty": 1,
+  "key": "b3d9a82f7e9a"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "I hvilket land spiller klubben RB Salzburg?",
+  "options": [
+   "Sveits",
+   "Østerrike",
+   "Tyskland",
+   "Ungarn"
+  ],
+  "correct": 1,
+  "difficulty": 1,
+  "key": "992c3f60819e"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "I hvilket land spiller klubben Legia Warszawa?",
+  "options": [
+   "Hellas",
+   "Polen",
+   "Ungarn",
+   "Tsjekkia"
+  ],
+  "correct": 1,
+  "difficulty": 1,
+  "key": "b5042bd50611"
+ },
+ {
+  "type": "rules_quiz",
+  "era": "Klubbfotball",
+  "prompt": "I hvilket land spiller klubben Santos?",
+  "options": [
+   "Portugal",
+   "Colombia",
+   "Argentina",
+   "Brasil"
+  ],
+  "correct": 3,
+  "difficulty": 2,
+  "key": "2e1f28e5cf7b"
+ },
+ {
   "type": "image_sort",
   "era": "VM-historie",
   "prompt": "Sorter VM-finalene fra eldst til nyest",

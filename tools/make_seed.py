@@ -12,7 +12,11 @@ sort-format: (oppgave, [elementer i RIKTIG rekkefølge], vanskelighet, kategori)
 import hashlib
 import json
 import random
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import questions_new  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -755,13 +759,16 @@ def question_key(q):
 
 def build():
     rng = random.Random(42)
+    # Egen stokking for nye spørsmål, så gamle spørsmål beholder rekkefølgen (serveren har den).
+    rng_new = random.Random(43)
     out = []
-    for prompt, right, wrong, diff, era in QUIZ + QUIZ2:
+    new = questions_new.seed_rows()
+    for prompt, right, wrong, diff, era in QUIZ + QUIZ2 + new:
         options = [right] + wrong
         if set(options) == {"Ja", "Nei"}:
             options = ["Ja", "Nei"]
         else:
-            rng.shuffle(options)
+            (rng_new if len(out) >= len(QUIZ) + len(QUIZ2) else rng).shuffle(options)
         out.append({"type": "rules_quiz", "era": era, "prompt": prompt,
                     "options": options, "correct": options.index(right), "difficulty": diff})
     for prompt, ordered, diff, era in SORT + SORT2:

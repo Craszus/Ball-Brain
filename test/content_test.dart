@@ -11,7 +11,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// Temaene som finnes i valgmenyen til regler-quizen (lib/home_screen.dart).
 const categories = {
   'Regler', 'VM-historie', 'EM-historie', 'Klubbfotball', 'Ligaer', 'Spillere og rekorder',
-  'Trenere', 'Stadioner', 'Norge', 'Visste du at?',
+  'Trenere', 'Stadioner', 'Norge', 'Visste du at?', 'Dommer og VAR',
 };
 
 List<Map<String, dynamic>> _json(String path) =>
