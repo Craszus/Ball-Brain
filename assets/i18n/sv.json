@@ -1635,8 +1635,8 @@
 "En angriper er helt på linje med nest siste motspiller idet ballen spilles. Er det offside?": "En anfallare är exakt i linje med näst sista motspelaren när bollen spelas. Är det offside?",
 "En angriper får ballen bak alle forsvarerne etter en pasning bakover fra en medspiller. Er det offside?": "En anfallare får bollen bakom alla försvarare efter en passning bakåt från en medspelare. Är det offside?",
 "En forsvarer spiller ballen bevisst og kontrollert til en angriper som sto i offside-posisjon. Hva skjer?": "En försvarare spelar medvetet och kontrollerat bollen till en anfallare som stod i offsideposition. Vad händer?",
-"Dommeren ser en stygg takling, men det angrepne laget har en stor sjanse. Hva er riktig?": "Domaren ser en ful tackling, men det utsatta laget har ett jätteläge. Vad är rätt?",
-"Fordel, og så vurdere kort": "Fördel, och sedan överväga kort",
+"Dommeren ser en takling til gult kort, men det angrepne laget har en stor sjanse. Hva er riktig?": "Domaren ser en tackling värd gult kort, men det utsatta laget har ett jätteläge. Vad är rätt?",
+"Fordel, og gult kort ved neste stans": "Fördel, och gult kort vid nästa avbrott",
 "Alltid blåse med en gang": "Alltid blåsa direkt",
 "Se bort fra taklingen": "Bortse från tacklingen",
 "En spiller går hardt inn med strake bein og setter motstanderens helse i fare. Hva er straffen?": "En spelare går in hårt med sträckt ben och äventyrar motståndarens säkerhet. Vad blir straffet?",
@@ -1688,5 +1688,5 @@
 "To medspillere krangler og den ene slår den andre på banen. Hva dømmes når spillet stanses?": "En spelare slår en medspelare på planen. Hur återupptas spelet?",
 "Keeperen kaster ballen rett i motstanderens mål. Hva skjer?": "Målvakten kastar bollen direkt i motståndarnas mål. Vad händer?",
 "Må dommeren fløyte for at et straffespark skal kunne tas?": "Måste domaren blåsa innan en straff får slås?",
-"Kan det scores direkte mål på dommerball uten at en annen spiller har rørt ballen?": "Kan man göra mål direkt på domarboll utan att en andra spelare rört bollen?"
+"En dommerball går i mål uten å ha berørt minst to spillere. Blir det mål?": "En domarboll går i mål utan att ha rört minst två spelare. Blir det mål?"
 }

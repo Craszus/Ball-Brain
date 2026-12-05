@@ -7899,16 +7899,16 @@
  {
   "type": "rules_quiz",
   "era": "Dommer og VAR",
-  "prompt": "Dommeren ser en stygg takling, men det angrepne laget har en stor sjanse. Hva er riktig?",
+  "prompt": "Dommeren ser en takling til gult kort, men det angrepne laget har en stor sjanse. Hva er riktig?",
   "options": [
    "Se bort fra taklingen",
-   "Fordel, og så vurdere kort",
+   "Fordel, og gult kort ved neste stans",
    "Alltid blåse med en gang",
    "Dommerball"
   ],
   "correct": 1,
   "difficulty": 2,
-  "key": "babbb43a3b48"
+  "key": "e757e693b275"
  },
  {
   "type": "rules_quiz",
@@ -8328,14 +8328,14 @@
  {
   "type": "rules_quiz",
   "era": "Dommer og VAR",
-  "prompt": "Kan det scores direkte mål på dommerball uten at en annen spiller har rørt ballen?",
+  "prompt": "En dommerball går i mål uten å ha berørt minst to spillere. Blir det mål?",
   "options": [
    "Ja",
    "Nei"
   ],
   "correct": 1,
   "difficulty": 4,
-  "key": "7fb41b943a87"
+  "key": "f68b269f4dae"
  },
  {
   "type": "rules_quiz",

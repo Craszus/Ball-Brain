@@ -1635,8 +1635,8 @@
 "En angriper er helt på linje med nest siste motspiller idet ballen spilles. Er det offside?": "Un atacante está en línea con el penúltimo rival cuando se juega el balón. ¿Es fuera de juego?",
 "En angriper får ballen bak alle forsvarerne etter en pasning bakover fra en medspiller. Er det offside?": "Un atacante recibe tras todos los defensas un pase hacia atrás de un compañero. ¿Es fuera de juego?",
 "En forsvarer spiller ballen bevisst og kontrollert til en angriper som sto i offside-posisjon. Hva skjer?": "Un defensor juega deliberadamente y con control el balón a un atacante que estaba adelantado. ¿Qué ocurre?",
-"Dommeren ser en stygg takling, men det angrepne laget har en stor sjanse. Hva er riktig?": "El árbitro ve una entrada fea, pero el equipo agredido tiene una gran ocasión. ¿Qué es correcto?",
-"Fordel, og så vurdere kort": "Ley de la ventaja y después valorar tarjeta",
+"Dommeren ser en takling til gult kort, men det angrepne laget har en stor sjanse. Hva er riktig?": "El árbitro ve una entrada de amarilla, pero el equipo agredido tiene una gran ocasión. ¿Qué es correcto?",
+"Fordel, og gult kort ved neste stans": "Ventaja y amarilla en la siguiente interrupción",
 "Alltid blåse med en gang": "Pitar siempre de inmediato",
 "Se bort fra taklingen": "Ignorar la entrada",
 "En spiller går hardt inn med strake bein og setter motstanderens helse i fare. Hva er straffen?": "Un jugador entra con la pierna estirada y pone en peligro al rival. ¿Cuál es la sanción?",
@@ -1688,5 +1688,5 @@
 "To medspillere krangler og den ene slår den andre på banen. Hva dømmes når spillet stanses?": "Un jugador golpea a un compañero en el campo. ¿Cómo se reanuda?",
 "Keeperen kaster ballen rett i motstanderens mål. Hva skjer?": "El portero lanza el balón con la mano a la portería rival. ¿Qué ocurre?",
 "Må dommeren fløyte for at et straffespark skal kunne tas?": "¿Debe pitar el árbitro antes de lanzar un penalti?",
-"Kan det scores direkte mål på dommerball uten at en annen spiller har rørt ballen?": "¿Puede marcarse directamente de un balón a tierra sin que lo toque un segundo jugador?"
+"En dommerball går i mål uten å ha berørt minst to spillere. Blir det mål?": "Un balón a tierra entra en la portería sin haber tocado al menos a dos jugadores. ¿Es gol?"
 }

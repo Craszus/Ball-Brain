@@ -543,3 +543,10 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Dommer/VAR-spørsmålene er skrevet fra IFAB-reglene etter hukommelsen og bør faktasjekkes.
 - SQL-en er kjørt i Supabase og kontrollert: 700 aktive spørsmål (40 i «Dommer og VAR»), 1309 bildesvar, 173 steder.
 - Neste: faktasjekk av dommer/VAR-spørsmålene.
+- Faktasjekk gjort mot theifab.com: ingen feil fasitsvar funnet i de 40. Foreslått presisering av nr. 8 (fordel) og nr. 40 (dommerball). Nr. 39 (fløyte ved straffespark) er ikke bekreftet, fordi fløyteveiledningen ikke lot seg hente. Spørsmålene er ikke endret.
+
+## 2026-12-05
+- Spørsmål 8 (fordel) og 40 (dommerball) i «Dommer og VAR» er presisert og oversatt. Databaseendringen ligger i supabase/content_2026_12_05.sql. 
+- Jon sa ja: bygg 24 gitt ut for Android og nett. 161 tester grønne.
+- SQL-en er ikke kjørt ennå (Supabase var logget ut i nettleserpanelet).
+- Neste: kjør supabase/content_2026_12_05.sql og kontroller.

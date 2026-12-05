@@ -1635,8 +1635,8 @@
 "En angriper er helt på linje med nest siste motspiller idet ballen spilles. Er det offside?": "Ein Angreifer steht beim Abspiel auf gleicher Höhe mit dem vorletzten Gegner. Ist das Abseits?",
 "En angriper får ballen bak alle forsvarerne etter en pasning bakover fra en medspiller. Er det offside?": "Ein Angreifer erhält hinter allen Verteidigern einen Rückpass eines Mitspielers. Ist das Abseits?",
 "En forsvarer spiller ballen bevisst og kontrollert til en angriper som sto i offside-posisjon. Hva skjer?": "Ein Verteidiger spielt den Ball absichtlich und kontrolliert zu einem Angreifer, der im Abseits stand. Was passiert?",
-"Dommeren ser en stygg takling, men det angrepne laget har en stor sjanse. Hva er riktig?": "Der Schiedsrichter sieht ein hartes Foul, doch das gefoulte Team hat eine Großchance. Was ist richtig?",
-"Fordel, og så vurdere kort": "Vorteil laufen lassen, dann über eine Karte entscheiden",
+"Dommeren ser en takling til gult kort, men det angrepne laget har en stor sjanse. Hva er riktig?": "Der Schiedsrichter sieht ein gelbwürdiges Foul, doch das gefoulte Team hat eine Großchance. Was ist richtig?",
+"Fordel, og gult kort ved neste stans": "Vorteil, dann Gelb bei der nächsten Unterbrechung",
 "Alltid blåse med en gang": "Immer sofort pfeifen",
 "Se bort fra taklingen": "Das Foul ignorieren",
 "En spiller går hardt inn med strake bein og setter motstanderens helse i fare. Hva er straffen?": "Ein Spieler grätscht mit gestrecktem Bein und gefährdet die Gesundheit des Gegners. Was ist die Strafe?",
@@ -1688,5 +1688,5 @@
 "To medspillere krangler og den ene slår den andre på banen. Hva dømmes når spillet stanses?": "Ein Spieler schlägt auf dem Feld einen Mitspieler. Wie wird das Spiel fortgesetzt?",
 "Keeperen kaster ballen rett i motstanderens mål. Hva skjer?": "Der Torwart wirft den Ball direkt ins gegnerische Tor. Was passiert?",
 "Må dommeren fløyte for at et straffespark skal kunne tas?": "Muss der Schiedsrichter pfeifen, bevor ein Elfmeter ausgeführt wird?",
-"Kan det scores direkte mål på dommerball uten at en annen spiller har rørt ballen?": "Kann aus einem Schiedsrichterball direkt ein Tor fallen, ohne dass ein zweiter Spieler den Ball berührt?"
+"En dommerball går i mål uten å ha berørt minst to spillere. Blir det mål?": "Ein Schiedsrichterball geht ins Tor, ohne mindestens zwei Spieler berührt zu haben. Zählt das Tor?"
 }

@@ -1635,8 +1635,8 @@
 "En angriper er helt på linje med nest siste motspiller idet ballen spilles. Er det offside?": "Un attaquant est à la hauteur de l’avant-dernier adversaire au départ du ballon. Est-il hors-jeu ?",
 "En angriper får ballen bak alle forsvarerne etter en pasning bakover fra en medspiller. Er det offside?": "Un attaquant reçoit derrière tous les défenseurs une passe en retrait d’un coéquipier. Est-il hors-jeu ?",
 "En forsvarer spiller ballen bevisst og kontrollert til en angriper som sto i offside-posisjon. Hva skjer?": "Un défenseur joue délibérément et en maîtrise le ballon vers un attaquant en position de hors-jeu. Que se passe-t-il ?",
-"Dommeren ser en stygg takling, men det angrepne laget har en stor sjanse. Hva er riktig?": "L’arbitre voit un vilain tacle, mais l’équipe victime a une grosse occasion. Que faire ?",
-"Fordel, og så vurdere kort": "Laisser l’avantage, puis envisager un carton",
+"Dommeren ser en takling til gult kort, men det angrepne laget har en stor sjanse. Hva er riktig?": "L’arbitre voit un tacle passible d’un jaune, mais l’équipe victime a une grosse occasion. Que faire ?",
+"Fordel, og gult kort ved neste stans": "Avantage, puis carton jaune au prochain arrêt de jeu",
 "Alltid blåse med en gang": "Toujours siffler immédiatement",
 "Se bort fra taklingen": "Ignorer le tacle",
 "En spiller går hardt inn med strake bein og setter motstanderens helse i fare. Hva er straffen?": "Un joueur tacle jambe tendue et met l’adversaire en danger. Quelle est la sanction ?",
@@ -1688,5 +1688,5 @@
 "To medspillere krangler og den ene slår den andre på banen. Hva dømmes når spillet stanses?": "Un joueur frappe un coéquipier sur le terrain. Comment reprend-on ?",
 "Keeperen kaster ballen rett i motstanderens mål. Hva skjer?": "Le gardien lance le ballon directement dans le but adverse. Que se passe-t-il ?",
 "Må dommeren fløyte for at et straffespark skal kunne tas?": "L’arbitre doit-il siffler avant un penalty ?",
-"Kan det scores direkte mål på dommerball uten at en annen spiller har rørt ballen?": "Peut-on marquer directement sur une balle à terre sans qu’un second joueur ait touché le ballon ?"
+"En dommerball går i mål uten å ha berørt minst to spillere. Blir det mål?": "Une balle à terre entre dans le but sans avoir touché au moins deux joueurs. Le but compte-t-il ?"
 }
