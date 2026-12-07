@@ -66,7 +66,7 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] (#497) Lettere sortering: velg 3 kort eller 4–5 kort (gitt ut i bygg 17)
 - [x] (#498) Ukas quiz: første ukes spørsmål lagt inn og slått på (bygg 18)
 - [x] (#499) Nytt utseende på småmeldinger og utfordringsvindu med grafikk og animasjon (bygg 18)
-- [ ] (#500) Ukas quiz: nye spørsmål mandag 7. desember (docs/UKASQUIZ.md)
+- [x] (#500) Ukas quiz: nye spørsmål mandag 7. desember (docs/UKASQUIZ.md)
 - [x] (#501) Ryddigere spillerkort med tre pokaler og «Vis alle» (ikke gitt ut ennå)
 - [x] (#502) Oppdatering inne i appen (ikke gitt ut ennå)
 - [x] (#503) Prøv oppdatering inne i appen på en telefon
@@ -77,3 +77,4 @@ Kryss av `[x]` når noe er ferdig. Nye oppgaver legges nederst som `- [ ] tekst`
 - [x] (#546) Bildequiz: ⓘ avslørte svaret, skjules nå til man har svart
 - [x] (#547) Gi ut rettingen av ⓘ i bildequizen
 - [ ] (#549) «Laget av» nederst i innstillingene (ikke gitt ut ennå)
+- [ ] Ukas quiz: nye spørsmål mandag 14. desember (docs/UKASQUIZ.md)

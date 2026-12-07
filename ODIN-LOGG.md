@@ -553,3 +553,5 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 
 ## 2026-12-07
 - supabase/content_2026_12_05.sql er kjørt og kontrollert: 700 aktive spørsmål, 40 i «Dommer og VAR», de to nye aktive og de to gamle slått av.
+- Ukas quiz (#500) for uka 30. november – 6. desember lagt inn (10 spørsmål), kontrollert og åpen til søndag 13. desember kl. 23.59. Ikke spilt i appen.
+- Neste: nye spørsmål mandag 14. desember.
