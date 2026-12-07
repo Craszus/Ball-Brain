@@ -550,3 +550,6 @@ Claude: legg til en oppføring etter hver arbeidsøkt (`## ÅÅÅÅ-MM-DD`, så 
 - Jon sa ja: bygg 24 gitt ut for Android og nett. 161 tester grønne.
 - SQL-en er ikke kjørt ennå (Supabase var logget ut i nettleserpanelet).
 - Neste: kjør supabase/content_2026_12_05.sql og kontroller.
+
+## 2026-12-07
+- supabase/content_2026_12_05.sql er kjørt og kontrollert: 700 aktive spørsmål, 40 i «Dommer og VAR», de to nye aktive og de to gamle slått av.
